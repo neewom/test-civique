@@ -1,5 +1,5 @@
 /**
- * Animations preference, « Affichage » panel of the header. Stored under the
+ * Animations preference, « Réglages » panel of the header. Stored under the
  * `motion` key of localStorage (`on` | `off`); without a usable stored value, it
  * follows the device (`prefers-reduced-motion: reduce` → `off`). Applied on the
  * root element as `data-motion`.

@@ -1,5 +1,5 @@
 import { themeLabel } from '@/lib/themes'
-import { render, screen, fireEvent, within } from '@testing-library/react'
+import { render, screen, fireEvent, within, cleanup } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import Revision from './Revision'
@@ -282,7 +282,7 @@ describe('Revision — lien source', () => {
 })
 
 describe('Revision — en-tête', () => {
-  it.each([true, false])('un seul bouton « Affichage » et aucun interrupteur de thème (grand écran : %s)', (wide) => {
+  it.each([true, false])('un seul bouton « Réglages » et aucun interrupteur de thème (grand écran : %s)', (wide) => {
     stubWideScreen(wide)
     render(
       <ThemeProvider>
@@ -291,7 +291,7 @@ describe('Revision — en-tête', () => {
         </MemoryRouter>
       </ThemeProvider>,
     )
-    expect(screen.getAllByRole('button', { name: 'Affichage' })).toHaveLength(1)
+    expect(screen.getAllByRole('button', { name: 'Réglages' })).toHaveLength(1)
     expect(screen.queryByRole('switch')).toBeNull()
   })
 })
@@ -822,5 +822,118 @@ describe('Revision — masquer les réponses : position et mémoire', () => {
     fireEvent.click(screen.getByLabelText('Masquer les réponses'))
     fireEvent.click(screen.getByLabelText('Masquer les réponses'))
     expect(scrollTo).not.toHaveBeenCalled()
+  })
+})
+
+describe('Revision — « Vos thèmes »', () => {
+  const [theme0, theme1] = themes
+  const of = (theme: string) => official.filter((q) => q.theme === theme)
+  // An exam with every question of theme0 right and every question of theme1 wrong: 100 % and 0 %
+  function seedThemes() {
+    setHistory([
+      ...of(theme0).map((q) => ({ questionId: q.id, correct: true })),
+      ...of(theme1).map((q) => ({ questionId: q.id, correct: false })),
+    ])
+  }
+  const card = () => screen.getByRole('region', { name: 'Vos thèmes' })
+  const themeButton = (theme: string) => within(card()).getByRole('button', { name: `Réviser le thème ${shownTheme(theme)}` })
+
+  it('est absente sans examen exploitable', () => {
+    renderRevision()
+    expect(screen.queryByRole('region', { name: 'Vos thèmes' })).toBeNull()
+    cleanup()
+    localStorage.setItem('quiz-history', JSON.stringify([{ id: 'a', date: '2026-11-01T10:00:00.000Z', score: 35, total: 40 }]))
+    renderRevision()
+    expect(screen.queryByRole('region', { name: 'Vos thèmes' })).toBeNull()
+  })
+
+  it('est absente pour un examen d\'un autre titre', () => {
+    localStorage.setItem(
+      'quiz-history',
+      JSON.stringify([
+        {
+          id: 'r', date: '2026-11-01T10:00:00.000Z', score: 20, total: 40, title: 'resident',
+          answers: [{ questionId: official[0].id, chosen: 'x', correct: true }],
+        },
+      ]),
+    )
+    renderRevision()
+    expect(screen.queryByRole('region', { name: 'Vos thèmes' })).toBeNull()
+  })
+
+  it('apparaît en tête de la liste, avec les pourcentages du plus faible au plus fort', () => {
+    seedThemes()
+    renderRevision()
+    const rows = within(card()).getAllByRole('listitem').map((li) => li.textContent?.replace(/\u00a0/g, ' '))
+    expect(rows).toEqual([
+      `Réviser le thème ${shownTheme(theme1)}0 %À travailler`,
+      `Réviser le thème ${shownTheme(theme0)}100 %`,
+    ])
+    const firstCard = document.querySelector('li[data-question-id]')!
+    expect(card().compareDocumentPosition(firstCard) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    const checkbox = screen.getByLabelText('Masquer les réponses')
+    expect(checkbox.compareDocumentPosition(card()) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+  })
+
+  it('ajoute un seul bouton de thème de plus aux pastilles, sans en changer l\'état', () => {
+    seedThemes()
+    renderRevision()
+    expect(pill(theme1)).toHaveAttribute('aria-pressed', 'false')
+    expect(within(card()).getAllByRole('button')).toHaveLength(2)
+  })
+
+  it('toucher un thème choisit ce filtre comme la pastille, et le mémorise', () => {
+    seedThemes()
+    renderRevision()
+    fireEvent.click(themeButton(theme0))
+    expect(pill(theme0)).toHaveAttribute('aria-pressed', 'true')
+    expect(pill('Tous les thèmes')).toHaveAttribute('aria-pressed', 'false')
+    expect(shownCards()).toHaveLength(of(theme0).length + questions.filter((q) => q.theme === theme0 && q.notion === 'mise-en-situation').length)
+    expect(JSON.parse(localStorageMock.getItem('revision-view:pluriannuelle') ?? 'null')).toMatchObject({
+      filter: { kind: 'theme', theme: theme0 },
+    })
+    // The card stays, and the same filter is found again on the next visit
+    expect(screen.getByRole('region', { name: 'Vos thèmes' })).toBeInTheDocument()
+    cleanup()
+    renderRevision()
+    expect(pill(theme0)).toHaveAttribute('aria-pressed', 'true')
+  })
+
+  it('toucher un thème depuis le bas de la liste remonte au haut des cartes', () => {
+    seedThemes()
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {})
+    Object.defineProperty(window, 'scrollY', { configurable: true, value: 20000 })
+    vi.spyOn(Element.prototype, 'getBoundingClientRect').mockImplementation(
+      () => ({ top: 300 - 20000, height: 0, bottom: 0, left: 0, right: 0, width: 0, x: 0, y: 0, toJSON: () => ({}) }) as DOMRect,
+    )
+    try {
+      renderRevision()
+      fireEvent.click(themeButton(theme1))
+      expect(scrollTo).toHaveBeenCalledWith(0, 300)
+    } finally {
+      vi.restoreAllMocks()
+      // @ts-expect-error restore the jsdom default (own property removed)
+      delete window.scrollY
+    }
+  })
+
+  it('toucher un thème recentre sa pastille dans la bande qui défile sur le côté', () => {
+    seedThemes()
+    // jsdom has no layout: a band 1000 px wide in a 390 px window, the pressed pill 700 px from the left
+    const prop = (name: 'scrollWidth' | 'clientWidth' | 'offsetLeft' | 'offsetWidth', value: number) =>
+      vi.spyOn(HTMLElement.prototype, name, 'get').mockReturnValue(value)
+    prop('scrollWidth', 1000)
+    prop('clientWidth', 390)
+    prop('offsetLeft', 700)
+    prop('offsetWidth', 100)
+    try {
+      renderRevision()
+      const band = document.querySelector<HTMLElement>('[data-sticky-band]')!
+      band.scrollLeft = 0
+      fireEvent.click(themeButton(theme1))
+      expect(band.scrollLeft).toBe(700 - (390 - 100) / 2)
+    } finally {
+      vi.restoreAllMocks()
+    }
   })
 })

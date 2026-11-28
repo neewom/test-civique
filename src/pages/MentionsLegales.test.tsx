@@ -1,6 +1,7 @@
 import { render, screen, fireEvent } from '@testing-library/react'
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { describe, it, expect } from 'vitest'
+import { OFFICIAL_SITE_URL } from '@/lib/official-site'
 import MentionsLegales, { CNIL_URL, CONTACT_EMAIL, LAST_UPDATED } from './MentionsLegales'
 
 function LocationProbe() {
@@ -33,6 +34,15 @@ describe('Page « Mentions légales et confidentialité »', () => {
     expect(screen.getByText('Directeur de la publication : V. Boulom')).toBeInTheDocument()
     expect(screen.getByRole('heading', { level: 2, name: 'Hébergement' })).toBeInTheDocument()
     expect(screen.getByText('Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis')).toBeInTheDocument()
+  })
+
+  it('rappelle que le site est indépendant, avec le lien vers le site officiel', () => {
+    renderPage()
+    expect(screen.getByText(/Site indépendant, non officiel/)).toBeInTheDocument()
+    const link = screen.getByRole('link', { name: 'formation-civique.interieur.gouv.fr (nouvel onglet)' })
+    expect(link).toHaveAttribute('href', OFFICIAL_SITE_URL)
+    expect(link).toHaveAttribute('target', '_blank')
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer')
   })
 
   it('détaille les données dans des sections de niveau 3', () => {

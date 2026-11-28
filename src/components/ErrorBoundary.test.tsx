@@ -51,7 +51,7 @@ describe('ErrorBoundary', () => {
 
   it("garde l'en-tête de l'appli sur la page de secours", () => {
     renderBoundary(true)
-    expect(screen.getByRole('button', { name: /Affichage/ })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Réglages/ })).toBeInTheDocument()
   })
 
   it("se réarme après une navigation", () => {

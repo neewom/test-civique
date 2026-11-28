@@ -26,16 +26,18 @@ test('page « Trouver un centre d\'examen », liens externes non suivis', async 
   await expect(page).toHaveURL(/\/$/)
 })
 
-test('« En savoir plus » de l\'accueil mène à la section « Vos données »', async ({ page }) => {
+test('le pied de l\'accueil mène aux mentions légales, qui renvoient au site officiel', async ({ page }) => {
   await page.goto('/')
   await expectPage(page, 'Examen civique : entraînement gratuit · Futur Citoyen')
-  const official = page.getByRole('link', { name: 'formation-civique.interieur.gouv.fr' })
-  await expect(official).toHaveAttribute('href', 'https://formation-civique.interieur.gouv.fr')
+  // The home page itself no longer carries the link to the official site
+  await expect(page.getByRole('link', { name: /formation-civique\.interieur\.gouv\.fr/ })).toHaveCount(0)
 
-  await page.getByRole('link', { name: 'En savoir plus' }).click()
-  await expect(page).toHaveURL(/\/mentions-legales#vos-donnees$/)
-  await expect(page.getByRole('heading', { level: 2, name: 'Vos données' })).toBeInViewport()
+  await page.getByRole('link', { name: 'Mentions légales' }).click()
+  await expect(page).toHaveURL(/\/mentions-legales$/)
   await expectPage(page, 'Mentions légales et confidentialité · Futur Citoyen')
+  const official = page.getByRole('link', { name: /formation-civique\.interieur\.gouv\.fr/ })
+  await expect(official).toHaveAttribute('href', 'https://formation-civique.interieur.gouv.fr')
+  await expect(official).toHaveAttribute('target', '_blank')
 })
 
 test('adresse directe /mentions-legales#vos-donnees', async ({ page }) => {
@@ -49,14 +51,14 @@ test('le thème sombre reste après un rechargement', async ({ page }) => {
   await page.goto('/')
   const html = page.locator('html')
   await expect(html).not.toHaveClass(/(^|\s)dark(\s|$)/)
-  // The theme is set in the « Affichage » panel of the header
-  await page.getByRole('button', { name: 'Affichage' }).click()
+  // The theme is set in the « Réglages » panel of the header
+  await page.getByRole('button', { name: 'Réglages' }).click()
   await page.getByRole('button', { name: 'Sombre', exact: true }).click()
   await expect(html).toHaveClass(/(^|\s)dark(\s|$)/)
 
   await page.reload()
   await expect(html).toHaveClass(/(^|\s)dark(\s|$)/)
-  await page.getByRole('button', { name: 'Affichage' }).click()
+  await page.getByRole('button', { name: 'Réglages' }).click()
   await expect(page.getByRole('button', { name: 'Sombre', exact: true })).toHaveAttribute('aria-pressed', 'true')
   expect(await page.evaluate(() => localStorage.getItem('theme'))).toBe('dark')
   await expectPage(page, 'Examen civique : entraînement gratuit · Futur Citoyen')

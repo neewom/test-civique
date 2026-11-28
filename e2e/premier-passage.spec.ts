@@ -1,3 +1,4 @@
+import type { Page } from '@playwright/test'
 import { test, expect, expectPage, RESIDENT_QUESTIONS, NATURALISATION_QUESTIONS, EXAM_SIZE, SITUATION_COUNT } from './fixtures'
 
 test('premier passage : choix du titre, accueil, choix gardé au rechargement', async ({ page }) => {
@@ -41,7 +42,7 @@ test('premier passage : choix du titre, accueil, choix gardé au rechargement', 
   const journey = page.getByRole('navigation', { name: 'Votre parcours' })
   await expect(journey.getByRole('listitem')).toHaveCount(4)
   await expect(journey.getByRole('link', { name: /1 · Réviser les thèmes/ })).toBeVisible()
-  await expect(journey.getByRole('button', { name: /2 · Réussir 3 examens blancs/ })).toBeVisible()
+  await expect(journey.getByRole('link', { name: /2 · Réussir 3 examens blancs/ })).toBeVisible()
   await expect(journey.getByText(/3 · Trouver un centre d'examen/)).toBeVisible()
   await expect(journey.getByText('4 · Le jour J')).toBeVisible()
   await expectPage(page, 'Examen civique : entraînement gratuit · Futur Citoyen')
@@ -49,7 +50,10 @@ test('premier passage : choix du titre, accueil, choix gardé au rechargement', 
   await page.reload()
   await expect(page).toHaveURL(/\/$/)
   await expect(page.getByRole('heading', { level: 1, name: 'Votre chemin vers le jour J' })).toBeVisible()
-  await expect(page.getByRole('link', { name: /Carte de séjour pluriannuelle/ })).toBeVisible()
+  // The chosen title is in the « Réglages » panel, with the way to change it
+  await page.getByRole('button', { name: 'Réglages' }).click()
+  await expect(page.getByRole('group', { name: 'Réglages' }).getByText('Carte de séjour pluriannuelle')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Changer' })).toHaveAttribute('href', '/titre')
   expect(await page.evaluate(() => localStorage.getItem('target-title'))).toBe('pluriannuelle')
 
   // Back from the home page never shows the change of title: the first visit's entries lead to the home page
@@ -57,6 +61,22 @@ test('premier passage : choix du titre, accueil, choix gardé au rechargement', 
   await expect(page).toHaveURL(/\/$/)
   await expect(page.getByRole('heading', { level: 1, name: 'Votre chemin vers le jour J' })).toBeVisible()
 })
+
+/** The chosen title is named in the « Réglages » panel, with the way to change it. */
+async function expectTitleInSettings(page: Page, label: string) {
+  await page.getByRole('button', { name: 'Réglages' }).click()
+  await expect(page.getByRole('group', { name: 'Réglages' }).getByText(label)).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Changer' })).toHaveAttribute('href', '/titre')
+}
+
+/** From the home page: « Réglages » → « Changer » → « En savoir plus » of the given sheet. */
+async function openSheetFromTitleScreen(page: Page, href: string) {
+  const change = page.getByRole('link', { name: 'Changer' })
+  if (!(await change.isVisible())) await page.getByRole('button', { name: 'Réglages' }).click()
+  await change.click()
+  await expect(page).toHaveURL(/\/titre$/)
+  await page.locator(`a[href="${href}"]`).click()
+}
 
 test('premier passage : choix de la carte de résident, accueil et révision sur ce titre', async ({ page }) => {
   await page.goto('/')
@@ -71,7 +91,7 @@ test('premier passage : choix de la carte de résident, accueil et révision sur
   await page.getByRole('button', { name: 'Continuer' }).click()
 
   await expect(page).toHaveURL(/\/$/)
-  await expect(page.getByRole('link', { name: /Carte de résident/ })).toBeVisible()
+  await expectTitleInSettings(page, 'Carte de résident')
   expect(await page.evaluate(() => localStorage.getItem('target-title'))).toBe('resident')
 
   await page.goto('/revision')
@@ -95,7 +115,7 @@ test('premier passage : choix de la naturalisation, accueil, révision et examen
   await page.getByRole('button', { name: 'Continuer' }).click()
 
   await expect(page).toHaveURL(/\/$/)
-  await expect(page.getByRole('link', { name: /Naturalisation/ })).toBeVisible()
+  await expectTitleInSettings(page, 'Naturalisation')
   expect(await page.evaluate(() => localStorage.getItem('target-title'))).toBe('naturalisation')
 
   await page.goto('/revision')
@@ -136,7 +156,7 @@ test('premier passage : « En savoir plus » sur la naturalisation, puis « M\'e
   await page.getByRole('button', { name: "M'entraîner pour ce titre" }).click()
   await expect(page).toHaveURL(/\/$/)
   expect(await page.evaluate(() => localStorage.getItem('target-title'))).toBe('naturalisation')
-  await page.getByRole('link', { name: /Tout savoir sur ce titre/ }).click()
+  await openSheetFromTitleScreen(page, '/titres/naturalisation')
   await expect(page).toHaveURL(/\/titres\/naturalisation$/)
   await expect(page.getByRole('button', { name: 'Continuer mon entraînement' })).toBeVisible()
 })
@@ -152,11 +172,11 @@ test('premier passage : « En savoir plus » sur la carte de résident, puis « 
   await page.getByRole('button', { name: "M'entraîner pour ce titre" }).click()
   await expect(page).toHaveURL(/\/$/)
   await expect(page.getByRole('heading', { level: 1, name: 'Votre chemin vers le jour J' })).toBeVisible()
-  await expect(page.getByRole('link', { name: /Carte de résident/ }).first()).toBeVisible()
+  await expectTitleInSettings(page, 'Carte de résident')
   expect(await page.evaluate(() => localStorage.getItem('target-title'))).toBe('resident')
 
-  // The home page links back to the sheet of the chosen title, whose button now continues
-  await page.getByRole('link', { name: /Tout savoir sur ce titre/ }).click()
+  // « Réglages » → « Changer » → the title screen links back to the sheet of the chosen title, whose button now continues
+  await openSheetFromTitleScreen(page, '/titres/carte-de-resident')
   await expect(page).toHaveURL(/\/titres\/carte-de-resident$/)
   await expect(page.getByRole('button', { name: 'Continuer mon entraînement' })).toBeVisible()
 })

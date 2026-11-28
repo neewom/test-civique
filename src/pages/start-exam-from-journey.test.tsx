@@ -12,7 +12,7 @@ import { buildExam, EXAM_SIZE } from '@/lib/exam'
 import { questionsForTitle } from '@/test/questions'
 import type { TitleKey } from '@/lib/target-title'
 
-// Home step 2 and « M'entraîner maintenant » on /examen-civique must resume the exam in progress
+// Home step 2 (through « Examen blanc ») and « M'entraîner maintenant » on /examen-civique must resume the exam in progress
 // of the chosen title instead of erasing it, and draw a new exam only when there is none.
 
 function makeProgress(title: TitleKey, answered: number, timeLeft: number): ExamInProgress {
@@ -42,11 +42,13 @@ function renderAt(path: string) {
   )
 }
 
-const entries: { name: string; path: string; click: () => void }[] = [
+const entries: { name: string; path: string; click: () => void; resume?: () => void }[] = [
   {
     name: 'l\'étape 2 de l\'accueil',
     path: '/',
-    click: () => fireEvent.click(screen.getByRole('button', { name: /2 · Réussir 3 examens blancs/ })),
+    click: () => fireEvent.click(screen.getByRole('link', { name: /2 · Réussir 3 examens blancs/ })),
+    // Step 2 always goes through « Examen blanc », which offers the resume of the exam in progress
+    resume: () => fireEvent.click(screen.getByRole('link', { name: /^Reprendre l'examen/ })),
   },
   {
     name: '« M\'entraîner maintenant » sur /examen-civique',
@@ -55,7 +57,7 @@ const entries: { name: string; path: string; click: () => void }[] = [
   },
 ]
 
-describe.each(entries)('$name', ({ path, click }) => {
+describe.each(entries)('$name', ({ path, click, resume }) => {
   beforeEach(() => {
     localStorage.clear()
     localStorage.setItem('target-title', 'pluriannuelle')
@@ -66,6 +68,7 @@ describe.each(entries)('$name', ({ path, click }) => {
     saveProgress(progress)
     renderAt(path)
     click()
+    resume?.()
     expect(screen.getByText(`Question 4 sur ${EXAM_SIZE}`)).toBeInTheDocument()
     expect(loadProgress('pluriannuelle')?.questions.map((q) => q.id)).toEqual(progress.questions.map((q) => q.id))
     expect(loadProgress('pluriannuelle')?.answers).toHaveLength(3)

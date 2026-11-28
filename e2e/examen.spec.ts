@@ -13,7 +13,7 @@ test('examen blanc complet, reprise après rechargement, résultat et détail', 
   await withTitleChosen(page)
 
   await page.goto('/')
-  await page.getByRole('button', { name: /2 · Réussir 3 examens blancs/ }).click()
+  await page.getByRole('link', { name: /2 · Réussir 3 examens blancs/ }).click()
   // Page before the exam, then the exam itself
   await expect(page).toHaveURL(/\/examen-blanc$/)
   await expectPage(page, "Examen blanc de l'examen civique · Futur Citoyen")
@@ -102,13 +102,16 @@ test('examen blanc complet, reprise après rechargement, résultat et détail', 
   await page.getByRole('link', { name: 'Retour à mon parcours' }).click()
   await expect(page).toHaveURL(/\/$/)
   await expectPage(page, 'Examen civique : entraînement gratuit · Futur Citoyen')
+  const step2 = page.getByRole('link', { name: /2 · Réussir 3 examens blancs/ })
+  await expect(step2).toContainText(`${passed ? 1 : 0} sur 3`)
+
+  // The last exams are on the page before the exam
+  await step2.click()
+  await expect(page).toHaveURL(/\/examen-blanc$/)
   const recent = page.getByRole('region', { name: 'Derniers examens' })
   await expect(recent.getByRole('listitem')).toHaveCount(1)
   await expect(recent.getByRole('link')).toContainText(`${EXPECTED_SCORE}/${EXAM_SIZE}`)
   await expect(recent.getByRole('link')).toContainText(passed ? /Réussi/ : /Pas encore réussi/)
-  await expect(page.getByRole('button', { name: /2 · Réussir 3 examens blancs/ })).toContainText(
-    `${passed ? 1 : 0} sur 3`,
-  )
 
   // Detail of the exam
   await recent.getByRole('link').click()

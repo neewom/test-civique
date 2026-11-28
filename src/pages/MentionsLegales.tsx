@@ -3,10 +3,11 @@ import { ArrowUpRight } from 'lucide-react'
 import { PageFrame } from '@/components/PageFrame'
 import { BackLink } from '@/components/BackLink'
 import { OrganicBackground } from '@/components/OrganicBackground'
+import { OFFICIAL_SITE_URL } from '@/lib/official-site'
 import { useRouteTitle } from '@/lib/use-document-title'
 
 // To keep up to date whenever the data collected by the site changes (ads, payment, new events)
-export const LAST_UPDATED = '27 novembre 2026'
+export const LAST_UPDATED = '28 novembre 2026'
 export const CONTACT_EMAIL = 'contact@futurcitoyen.fr'
 export const CNIL_URL = 'https://www.cnil.fr'
 
@@ -126,6 +127,13 @@ export default function MentionsLegales() {
         </InfoCard>
 
         <InfoCard title="Éditeur du site" level={2} className="mt-[1.125rem]">
+          <p>
+            Site indépendant, non officiel. Informations officielles sur{' '}
+            <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
+              formation-civique.interieur.gouv.fr
+              <span className="sr-only"> (nouvel onglet)</span>
+            </a>
+          </p>
           <div className="flex flex-col gap-1.5 break-words">
             <p>CHITHDA, EURL au capital de 1 000 €</p>
             <p>9 Grande Allée de la Faisanderie, 77185 Lognes</p>

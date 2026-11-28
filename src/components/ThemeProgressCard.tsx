@@ -8,11 +8,20 @@ function subtitle(examCount: number): string {
 }
 
 /**
- * « Vos thèmes » on the home page: right answers per official theme over the last practice exams,
+ * « Vos thèmes » at the top of the revision list: right answers per official theme over the last practice exams,
  * weakest first. A theme under 80 % is flagged three ways (coral bar, bold label, « À travailler »
  * written out), never by colour alone.
  */
-export function ThemeProgressCard({ summary, className }: { summary: ThemeProgressSummary; className?: string }) {
+export function ThemeProgressCard({
+  summary,
+  className,
+  onSelectTheme,
+}: {
+  summary: ThemeProgressSummary
+  className?: string
+  /** When given, the name of every theme becomes a button that picks that theme as the filter */
+  onSelectTheme?: (theme: string) => void
+}) {
   return (
     <section aria-labelledby="theme-progress" className={cn('flex flex-col gap-2.5', className)}>
       <div className="flex flex-col gap-0.5">
@@ -25,7 +34,21 @@ export function ThemeProgressCard({ summary, className }: { summary: ThemeProgre
         {summary.themes.map((t) => (
           <li key={t.theme} className="flex flex-col gap-1.5">
             <div className="flex items-baseline justify-between gap-3">
-              <span className={cn('min-w-0 leading-snug break-words hyphens-auto', t.toWork && 'font-bold')}>{themeLabel(t.theme)}</span>
+              {onSelectTheme ? (
+                <button
+                  type="button"
+                  onClick={() => onSelectTheme(t.theme)}
+                  className={cn(
+                    'min-h-11 min-w-0 rounded-sm text-left leading-snug break-words hyphens-auto underline underline-offset-4',
+                    t.toWork && 'font-bold',
+                  )}
+                >
+                  <span className="sr-only">Réviser le thème </span>
+                  {themeLabel(t.theme)}
+                </button>
+              ) : (
+                <span className={cn('min-w-0 leading-snug break-words hyphens-auto', t.toWork && 'font-bold')}>{themeLabel(t.theme)}</span>
+              )}
               <span className="shrink-0 font-bold tabular-nums">{t.percent}&nbsp;%</span>
             </div>
             <div aria-hidden="true" className="h-2.5 overflow-hidden rounded-full bg-muted">

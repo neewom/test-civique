@@ -281,11 +281,11 @@ describe('Page de première visite', () => {
     expect(screen.queryByRole('link', { name: 'Retour' })).toBeNull()
   })
 
-  it.each(['welcome', 'choice'] as const)('l\'en-tête (%s) ne montre pas le nom du site, seul « Affichage » reste', (step) => {
+  it.each(['welcome', 'choice'] as const)('l\'en-tête (%s) ne montre pas le nom du site, seul « Réglages » reste', (step) => {
     renderTitre(step)
     const header = document.querySelector('[data-app-header]') as HTMLElement
     expect(within(header).queryByRole('link')).toBeNull()
-    expect(within(header).getByRole('button', { name: 'Affichage' })).toBeInTheDocument()
+    expect(within(header).getByRole('button', { name: 'Réglages' })).toBeInTheDocument()
   })
 
   it('propose les trois titres, la naturalisation comprise, sans « Bientôt »', () => {
