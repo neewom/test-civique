@@ -110,4 +110,65 @@ describe('/examen-blanc', () => {
     expect(screen.getByText(`Question 1 sur ${EXAM_SIZE}`)).toBeInTheDocument()
     expect(loadProgress('resident')?.answers ?? []).toHaveLength(0)
   })
+
+  describe('« Derniers examens »', () => {
+    const entry = (score: number, id: string | undefined, date: string, title?: string) => ({
+      ...(id ? { id, answers: [] } : {}),
+      date,
+      score,
+      total: 40,
+      ...(title ? { title } : {}),
+    })
+    const seed = (...entries: unknown[]) => localStorage.setItem('quiz-history', JSON.stringify(entries))
+
+    it('n\'apparaît pas sans historique', () => {
+      renderPage()
+      expect(screen.queryByRole('region', { name: 'Derniers examens' })).toBeNull()
+    })
+
+    it('liste les 3 derniers examens du titre choisi, le plus récent en premier, sous « Tout savoir sur l\'examen »', () => {
+      seed(
+        entry(30, 'old', '2026-11-01T10:00:00.000Z', 'resident'),
+        entry(36, 'b', '2026-11-02T10:00:00.000Z', 'resident'),
+        entry(20, 'c', '2026-11-03T10:00:00.000Z', 'resident'),
+        entry(33, 'd', '2026-11-04T10:00:00.000Z', 'resident'),
+        // Other titles are not listed
+        entry(40, 'nat', '2026-11-05T10:00:00.000Z', 'naturalisation'),
+        entry(40, 'plu', '2026-11-06T10:00:00.000Z'),
+      )
+      renderPage()
+      const section = screen.getByRole('region', { name: 'Derniers examens' })
+      expect(within(section).getAllByRole('link').map((l) => l.getAttribute('href'))).toEqual([
+        '/examen/d',
+        '/examen/c',
+        '/examen/b',
+      ])
+      const more = screen.getByRole('link', { name: "Tout savoir sur l'examen" })
+      expect(more.compareDocumentPosition(section) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    })
+
+    it('indique « Réussi » à partir de 32/40 et « Pas encore réussi » en dessous', () => {
+      seed(entry(32, 'a', '2026-11-01T10:00:00.000Z', 'resident'), entry(31, 'b', '2026-11-02T10:00:00.000Z', 'resident'))
+      renderPage()
+      const items = within(screen.getByRole('region', { name: 'Derniers examens' })).getAllByRole('listitem')
+      expect(items[0]).toHaveTextContent('Pas encore réussi')
+      expect(items[1]).toHaveTextContent('Réussi')
+      expect(items[1]).not.toHaveTextContent('Pas encore')
+    })
+
+    it('un ancien examen sans id reste listé, sans lien', () => {
+      seed(entry(35, undefined, '2026-11-01T10:00:00.000Z', 'resident'))
+      renderPage()
+      const section = screen.getByRole('region', { name: 'Derniers examens' })
+      expect(within(section).getAllByRole('listitem')).toHaveLength(1)
+      expect(within(section).queryByRole('link')).toBeNull()
+    })
+
+    it('un historique illisible n\'empêche pas la page', () => {
+      localStorage.setItem('quiz-history', 'pas du json')
+      renderPage()
+      expect(screen.getByRole('heading', { level: 1, name: 'Examen blanc' })).toBeInTheDocument()
+      expect(screen.queryByRole('region', { name: 'Derniers examens' })).toBeNull()
+    })
+  })
 })

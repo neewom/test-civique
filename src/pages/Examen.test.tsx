@@ -385,7 +385,7 @@ describe('Examen', () => {
   it('le logo de l\'en-tête fin ouvre la fenêtre « Quitter l\'examen ? » au lieu de sortir', async () => {
     renderExamen()
     const header = document.querySelector('[data-app-header]') as HTMLElement
-    expect(within(header).getByRole('button', { name: 'Affichage' })).toBeInTheDocument()
+    expect(within(header).getByRole('button', { name: 'Réglages' })).toBeInTheDocument()
     await act(async () => {
       fireEvent.click(within(header).getByRole('button', { name: /Futur Citoyen/ }))
     })

@@ -1,5 +1,5 @@
 import { Eye } from 'lucide-react'
-import { useEffect, useId, useRef, useState } from 'react'
+import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { AnswerBox } from '@/components/AnswerBox'
 import { BackLink } from '@/components/BackLink'
@@ -7,7 +7,9 @@ import { SourceLink } from '@/components/SourceLink'
 import { PageFrame } from '@/components/PageFrame'
 import { QuestionPackStatus } from '@/components/QuestionPackStatus'
 import { questionsForTitle, type ListedQuestion, type Question } from '@/lib/exam'
-import { OFFICIAL_THEMES } from '@/lib/exam-review'
+import { OFFICIAL_THEMES, recentThemeProgress } from '@/lib/exam-review'
+import { loadHistoryForTitle } from '@/lib/history'
+import { ThemeProgressCard } from '@/components/ThemeProgressCard'
 import { loadQuestionsToReview, parseReviewIds } from '@/lib/review-queue'
 import { loadRevisionView, saveRevisionView, type RevisionView } from '@/lib/revision-memory'
 import { DEFAULT_TITLE, isTitleKey, loadTargetTitle, TARGET_TITLE_LABELS, type TitleKey } from '@/lib/target-title'
@@ -221,6 +223,11 @@ function RevisionContent({ title, pack }: { title: TitleKey; pack: ListedQuestio
       saveRevisionView(title, { ...base, hideAnswers: next })
     }
   }
+  // « Vos thèmes »: the last exams of the title, with the theme of each question read from the pack at hand
+  const themeSummary = useMemo(() => {
+    const byId = new Map(pack.map((q) => [q.id, q.theme]))
+    return recentThemeProgress(loadHistoryForTitle(title), (id) => byId.get(id))
+  }, [pack, title])
   const bandRef = useRef<HTMLDivElement>(null)
   const cardsRef = useRef<HTMLDivElement>(null)
   const scrollY = useRef(restored?.scrollY ?? 0)
@@ -391,50 +398,59 @@ function RevisionContent({ title, pack }: { title: TitleKey; pack: ListedQuestio
         </div>
 
         {/* Cards on one reading column */}
-        <div ref={cardsRef} className="flex flex-col gap-3.5 lg:max-w-[40rem] lg:pt-[7.25rem]">
-          <p aria-live="polite" className="sr-only">
-            {shown.length} question{shown.length > 1 ? 's' : ''} affichée{shown.length > 1 ? 's' : ''}
-          </p>
-
-          {sections.length === 0 ? (
-            <div className="flex flex-col gap-1.5 rounded-2xl bg-card p-4 text-card-foreground">
-              {filter.kind === 'review' && reviewIds.length === 0 ? (
-                <>
-                  <p className="text-base font-bold">Aucune question à revoir pour l'instant.</p>
-                  <p className="text-[0.9375rem] leading-normal">
-                    Les questions ratées à vos examens blancs s'affichent ici, jusqu'à ce que vous les réussissiez.
-                  </p>
-                </>
-              ) : (
-                <>
-                  <p className="text-base font-bold">Aucune question avec ces filtres.</p>
-                  {excludeSituational && (
-                    <p className="text-[0.9375rem] leading-normal">
-                      Décochez « Sans les mises en situation » pour les afficher.
-                    </p>
-                  )}
-                </>
-              )}
-            </div>
-          ) : (
-            sections.map(({ theme, items }) => (
-              <section key={theme} aria-label={`Thème : ${themeLabel(theme)}`} className="flex flex-col gap-3 pt-2">
-                <h2 className="text-base font-bold">
-                  {themeLabel(theme)} <span className="font-normal tabular-nums">({items.length})</span>
-                </h2>
-                <ul className="flex flex-col gap-3">
-                  {items.map((q) => (
-                    <QuestionCard
-                      key={q.id}
-                      question={q}
-                      hidden={hideAnswers && !revealed.has(q.id)}
-                      onReveal={() => setRevealed((prev) => new Set(prev).add(q.id))}
-                    />
-                  ))}
-                </ul>
-              </section>
-            ))
+        <div className="flex flex-col gap-3.5 lg:max-w-[40rem] lg:pt-[7.25rem]">
+          {themeSummary && (
+            <ThemeProgressCard
+              summary={themeSummary}
+              onSelectTheme={(theme) => themes.includes(theme) && setFilter({ kind: 'theme', theme })}
+            />
           )}
+
+          <div ref={cardsRef} className="flex flex-col gap-3.5">
+            <p aria-live="polite" className="sr-only">
+              {shown.length} question{shown.length > 1 ? 's' : ''} affichée{shown.length > 1 ? 's' : ''}
+            </p>
+
+            {sections.length === 0 ? (
+              <div className="flex flex-col gap-1.5 rounded-2xl bg-card p-4 text-card-foreground">
+                {filter.kind === 'review' && reviewIds.length === 0 ? (
+                  <>
+                    <p className="text-base font-bold">Aucune question à revoir pour l'instant.</p>
+                    <p className="text-[0.9375rem] leading-normal">
+                      Les questions ratées à vos examens blancs s'affichent ici, jusqu'à ce que vous les réussissiez.
+                    </p>
+                  </>
+                ) : (
+                  <>
+                    <p className="text-base font-bold">Aucune question avec ces filtres.</p>
+                    {excludeSituational && (
+                      <p className="text-[0.9375rem] leading-normal">
+                        Décochez « Sans les mises en situation » pour les afficher.
+                      </p>
+                    )}
+                  </>
+                )}
+              </div>
+            ) : (
+              sections.map(({ theme, items }) => (
+                <section key={theme} aria-label={`Thème : ${themeLabel(theme)}`} className="flex flex-col gap-3 pt-2">
+                  <h2 className="text-base font-bold">
+                    {themeLabel(theme)} <span className="font-normal tabular-nums">({items.length})</span>
+                  </h2>
+                  <ul className="flex flex-col gap-3">
+                    {items.map((q) => (
+                      <QuestionCard
+                        key={q.id}
+                        question={q}
+                        hidden={hideAnswers && !revealed.has(q.id)}
+                        onReveal={() => setRevealed((prev) => new Set(prev).add(q.id))}
+                      />
+                    ))}
+                  </ul>
+                </section>
+              ))
+            )}
+          </div>
         </div>
       </div>
     </PageFrame>

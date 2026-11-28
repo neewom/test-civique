@@ -57,30 +57,15 @@ describe('focus kept when the screen crosses 1024 px', () => {
       </ThemeProvider>,
     )
     const names: (string | RegExp)[] = [
-      /Titre visé/,
-      'Tout savoir sur ce titre',
       /^1 · Réviser/,
       /^2 · Réussir/,
-      /Reprendre l'examen en cours/,
-      "Supprimer l'examen en cours",
-      "Comment se passe l'examen ?",
-      /36 sur 40/,
-      'En savoir plus',
-      /formation-civique/,
-      'Mentions légales et confidentialité',
+      /^3 · Trouver/,
+      /^4 · Le jour J/,
+      'Mentions légales',
     ]
     const find = (name: string | RegExp) =>
       (screen.queryAllByRole('link', { name }).concat(screen.queryAllByRole('button', { name })))[0]
     for (const name of names) {
-      if (name === "Comment se passe l'examen ?") {
-        // Accepted (retour de relecture #149): its place in the DOM follows `wide` so that Tab follows the
-        // visual order; crossing 1024 px while it has the focus may lose the focus. It must still exist.
-        setWide(true)
-        expect(find(name), String(name)).toBeDefined()
-        setWide(false)
-        expect(find(name), String(name)).toBeDefined()
-        continue
-      }
       const before = find(name)
       expect(before, String(name)).toBeDefined()
       before.focus()

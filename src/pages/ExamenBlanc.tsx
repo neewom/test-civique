@@ -16,6 +16,8 @@ import {
 } from '@/components/ui/dialog'
 import { EXAM_MINUTES, EXAM_SIZE, passThreshold } from '@/lib/exam'
 import { loadProgressForTitle, resumeIndex } from '@/lib/exam-types'
+import { loadHistoryForTitle } from '@/lib/history'
+import { RecentExam } from '@/components/RecentExam'
 import { loadTargetTitle, DEFAULT_TITLE, TARGET_TITLE_LABELS } from '@/lib/target-title'
 import { useRouteTitle } from '@/lib/use-document-title'
 import { cn } from '@/lib/utils'
@@ -30,6 +32,7 @@ export default function ExamenBlanc() {
   const navigate = useNavigate()
   const [title] = useState(() => loadTargetTitle() ?? DEFAULT_TITLE)
   const [inProgress] = useState(() => loadProgressForTitle(title))
+  const [recent] = useState(() => loadHistoryForTitle(title).slice(-3).reverse())
   const [confirmNew, setConfirmNew] = useState(false)
 
   const resumeQuestion = inProgress
@@ -158,6 +161,19 @@ export default function ExamenBlanc() {
               Tout savoir sur l'examen
             </Link>
           </div>
+
+          {recent.length > 0 && (
+            <section aria-labelledby="recent-exams" className="mt-2 flex flex-col gap-2.5">
+              <h2 id="recent-exams" className="text-[1.0625rem] font-bold">
+                Derniers examens
+              </h2>
+              <ul className="flex flex-col gap-2">
+                {recent.map((entry, i) => (
+                  <RecentExam key={entry.id ?? `${entry.date}-${i}`} entry={entry} />
+                ))}
+              </ul>
+            </section>
+          )}
         </div>
       </PageFrame>
     </>

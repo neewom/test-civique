@@ -245,7 +245,7 @@
   }
 }
 
-/* « Animations : Désactivées » (panneau Affichage) : plus aucun mouvement, y compris
+/* « Animations : Désactivées » (panneau Réglages) : plus aucun mouvement, y compris
    les animations et transitions CSS des composants */
 :root[data-motion='off'] *,
 :root[data-motion='off'] *::before,

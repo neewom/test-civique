@@ -76,12 +76,12 @@ describe('App routing', () => {
     expect(screen.getByRole('heading', { level: 1, name: "L'examen civique\u00a0: ce qu'il faut savoir" })).toBeInTheDocument()
   })
 
-  // Le bouton « Affichage » remplace l'interrupteur de thème fixe
+  // Le bouton « Réglages » remplace l'interrupteur de thème fixe
   it.each(['/', '/examen', '/revision', '/examen-civique', '/titre', '/mentions-legales', '/examen/inconnu'])(
-    'affiche un seul en-tête (logo et bouton « Affichage ») sur %s, sans interrupteur de thème',
+    'affiche un seul en-tête (logo et bouton « Réglages ») sur %s, sans interrupteur de thème',
     (path) => {
       renderAt(path)
-      expect(screen.getAllByRole('button', { name: 'Affichage' })).toHaveLength(1)
+      expect(screen.getAllByRole('button', { name: 'Réglages' })).toHaveLength(1)
       expect(screen.queryByRole('switch')).not.toBeInTheDocument()
       expect(document.querySelectorAll('[data-app-header]')).toHaveLength(1)
       // En-tête de premier niveau : avant <main>, pas dedans, donc un repère « banner » valide

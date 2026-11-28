@@ -75,13 +75,4 @@ describe('liens vers les fiches des titres', () => {
       expect(within(button).queryByRole('link')).not.toBeInTheDocument()
     }
   })
-
-  it.each([
-    ['pluriannuelle', '/titres/carte-de-sejour-pluriannuelle'],
-    ['resident', '/titres/carte-de-resident'],
-  ])('accueil (%s) : « Tout savoir sur ce titre » mène à la fiche du titre préparé', (title, href) => {
-    ls.setItem('target-title', title)
-    renderAt('/')
-    expect(screen.getByRole('link', { name: /Tout savoir sur ce titre/ })).toHaveAttribute('href', href)
-  })
 })
