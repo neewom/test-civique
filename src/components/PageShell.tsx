@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { flushSync } from 'react-dom'
-import { useLocation, useNavigationType, type Location } from 'react-router-dom'
+import { useLocation, useNavigate, useNavigationType, type Location } from 'react-router-dom'
 import { ScrollToTop } from '@/components/ScrollToTop'
-import { shouldAnimateNavigation, transitionDirection } from '@/lib/page-transition'
+import { isFirstVisit } from '@/lib/first-visit'
+import { isStaleFirstVisitEntry, screenOf, shouldAnimateNavigation, transitionDirection } from '@/lib/page-transition'
 
 /**
  * Holds the page on screen (`shown`) and swaps it for the new location inside a view
@@ -14,6 +15,7 @@ import { shouldAnimateNavigation, transitionDirection } from '@/lib/page-transit
 export function PageShell({ children }: { children: (location: Location) => ReactNode }) {
   const location = useLocation()
   const navigationType = useNavigationType()
+  const navigate = useNavigate()
   const [shown, setShown] = useState<Location>(location)
   const startedKey = useRef<string>(location.key)
 
@@ -21,13 +23,20 @@ export function PageShell({ children }: { children: (location: Location) => Reac
   // (decided once per navigation, kept in state: the decision consumes the in-app-back mark)
   const [decision, setDecision] = useState<{ key: string; animate: boolean } | null>(null)
   const pending = location.key !== shown.key
-  if (pending && decision?.key !== location.key) {
+  // An entry of the first visit reached after it ended (back from the home page): not shown, not
+  // animated; the page stays and is replaced by the home page (a replacement of the home page by itself:
+  // no transition), so nothing blinks
+  const stale = pending && isStaleFirstVisitEntry(location, isFirstVisit())
+  useEffect(() => {
+    if (stale) navigate('/', { replace: true })
+  }, [stale, navigate])
+  if (pending && !stale && decision?.key !== location.key) {
     setDecision({
       key: location.key,
-      animate: shouldAnimateNavigation(shown.pathname, location.pathname, navigationType),
+      animate: shouldAnimateNavigation(screenOf(shown), screenOf(location), navigationType),
     })
   }
-  const decided = pending && decision?.key === location.key
+  const decided = pending && !stale && decision?.key === location.key
   const animate = decided && decision.animate
   if (decided && !animate) setShown(location)
 
@@ -36,7 +45,7 @@ export function PageShell({ children }: { children: (location: Location) => Reac
     startedKey.current = location.key
     const previous = shown
     const root = document.documentElement
-    root.dataset.direction = transitionDirection(previous.pathname, location.pathname, navigationType)
+    root.dataset.direction = transitionDirection(screenOf(previous), screenOf(location), navigationType)
     root.classList.add('page-transition')
     const clear = () => {
       root.classList.remove('page-transition')

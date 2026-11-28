@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, CircleAlert, WifiOff } from 'lucide-react'
+import { markInAppBack } from '@/lib/page-transition'
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { AppHeader } from '@/components/AppHeader'
 import { PageFrame } from '@/components/PageFrame'
@@ -9,8 +10,7 @@ import { OrganicBackground } from '@/components/OrganicBackground'
 import { PillButton } from '@/components/PillButton'
 import { ficheUrl, FICHE_LABELS } from '@/lib/fiches'
 import { EXAM_MINUTES, EXAM_SIZE } from '@/lib/exam'
-import { hasProgress } from '@/lib/exam-types'
-import { loadHistory } from '@/lib/history'
+import { isFirstVisit } from '@/lib/first-visit'
 import { loadTargetTitle, saveTargetTitle, TARGET_TITLE_LABELS, TARGET_TITLES, type TargetTitle, type TitleKey } from '@/lib/target-title'
 import { TITLE_COUNTS } from '@/lib/title-counts'
 import { useDocumentTitle } from '@/lib/use-document-title'
@@ -298,7 +298,7 @@ interface ChoiceProps {
  */
 export default function TitreVise() {
   // Same rule as the home page's: nothing chosen, no history, no exam in progress
-  const [firstVisit] = useState(() => loadTargetTitle() === null && loadHistory().length === 0 && !hasProgress())
+  const [firstVisit] = useState(isFirstVisit)
   const navigate = useNavigate()
   const location = useLocation()
   // The unsaved selection is kept in the history entry, so a round trip to a sheet
@@ -363,7 +363,10 @@ export default function TitreVise() {
 
   function handleBack() {
     // Same as the back button when there is an entry to go back to (this page was reached by « Commencer »)
-    if (typeof window.history.state?.idx === 'number' && window.history.state.idx > 0) navigate(-1)
+    if (typeof window.history.state?.idx === 'number' && window.history.state.idx > 0) {
+      markInAppBack()
+      navigate(-1)
+    }
     else navigate('/titre', { replace: true, state: { selected } })
   }
 

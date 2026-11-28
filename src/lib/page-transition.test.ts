@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
-import { markInAppBack, pageDepth, shouldAnimateNavigation, transitionDirection } from '@/lib/page-transition'
+import { isStaleFirstVisitEntry, markInAppBack, pageDepth, screenOf, shouldAnimateNavigation, transitionDirection } from '@/lib/page-transition'
 
 const PAGES = ['/titre', '/', '/revision', '/examen-civique', '/mentions-legales', '/examen-blanc', '/examen', '/examen/abc']
 
@@ -127,5 +127,61 @@ describe('pages des fiches des titres', () => {
     expect(pageDepth('/titres/naturalisation')).toBe(2)
     expect(transitionDirection('/titre', '/titres/carte-de-resident', 'PUSH')).toBe('forward')
     expect(transitionDirection('/titres/carte-de-resident', '/', 'PUSH')).toBe('back')
+  })
+})
+
+describe('écrans de la première visite', () => {
+  const at = (step?: string) => ({ pathname: '/titre', state: step ? { step } : null })
+  beforeEach(() => {
+    localStorage.clear()
+    vi.stubGlobal('matchMedia', (q: string) => ({ matches: false, media: q, addEventListener: () => {}, removeEventListener: () => {} }))
+    document.startViewTransition = vi.fn() as unknown as typeof document.startViewTransition
+  })
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    // @ts-expect-error the API is absent in jsdom: restore that state
+    delete document.startViewTransition
+  })
+
+  it('screenOf distingue la bienvenue et le choix par le step ; le changement de titre reste /titre', () => {
+    expect(screenOf(at('welcome'))).toBe('/titre:welcome')
+    expect(screenOf(at('choice'))).toBe('/titre:choice')
+    expect(screenOf(at())).toBe('/titre')
+    expect(screenOf(at('autre'))).toBe('/titre')
+    expect(screenOf({ pathname: '/', state: { step: 'choice' } })).toBe('/')
+  })
+
+  it('profondeurs : bienvenue avant le choix, le choix avant l\'accueil', () => {
+    expect(pageDepth('/titre:welcome')).toBeLessThan(pageDepth('/titre:choice'))
+    expect(pageDepth('/titre:choice')).toBeLessThan(pageDepth('/'))
+    expect(pageDepth('/titre:choice')).toBe(pageDepth('/titre'))
+  })
+
+  it('sens : bienvenue → choix en avant, choix → bienvenue en arrière (bouton ou navigateur), choix → accueil en avant', () => {
+    expect(transitionDirection('/titre:welcome', '/titre:choice', 'PUSH')).toBe('forward')
+    expect(transitionDirection('/titre:choice', '/titre:welcome', 'POP')).toBe('back')
+    expect(transitionDirection('/titre:choice', '/', 'REPLACE')).toBe('forward')
+    expect(transitionDirection('/', '/titre:welcome', 'POP')).toBe('back')
+  })
+
+  it('une transition entre les deux écrans, qui partagent pourtant /titre', () => {
+    vi.stubGlobal('navigator', { ...navigator, userAgent: 'Mozilla/5.0 (Windows NT 10.0) Chrome/130' })
+    expect(shouldAnimateNavigation('/titre:welcome', '/titre:choice', 'PUSH')).toBe(true)
+    expect(shouldAnimateNavigation('/titre:choice', '/titre:welcome', 'POP')).toBe(true)
+    expect(shouldAnimateNavigation('/titre:choice', '/', 'REPLACE')).toBe(true)
+  })
+
+  it('les entrées remplacées sans changer d\'écran n\'animent pas (step posé au montage, sélection gardée)', () => {
+    expect(shouldAnimateNavigation('/titre', '/titre:welcome', 'REPLACE')).toBe(false)
+    expect(shouldAnimateNavigation('/titre:choice', '/titre:choice', 'REPLACE')).toBe(false)
+    expect(shouldAnimateNavigation('/titre:choice', '/titre:welcome', 'REPLACE')).toBe(false)
+  })
+
+  it('une entrée de première visite alors que la première visite est finie est « périmée »', () => {
+    expect(isStaleFirstVisitEntry(at('welcome'), false)).toBe(true)
+    expect(isStaleFirstVisitEntry(at('choice'), false)).toBe(true)
+    expect(isStaleFirstVisitEntry(at('welcome'), true)).toBe(false)
+    expect(isStaleFirstVisitEntry(at(), false)).toBe(false)
+    expect(isStaleFirstVisitEntry({ pathname: '/', state: null }, false)).toBe(false)
   })
 })
