@@ -138,4 +138,88 @@ describe('PageShell', () => {
       Element.prototype.scrollIntoView = original
     }
   })
+
+  describe('première visite', () => {
+    function Probe() {
+      const navigate = useNavigate()
+      return (
+        <>
+          <button onClick={() => navigate('/titre', { state: { step: 'choice' } })}>commencer</button>
+          <button onClick={() => navigate(-1)}>précédent</button>
+          <button onClick={() => navigate('/', { replace: true })}>continuer</button>
+        </>
+      )
+    }
+    function renderFirstVisit() {
+      return render(
+        <MemoryRouter initialEntries={[{ pathname: '/titre', state: { step: 'welcome' } }]}>
+          <Probe />
+          <PageShell>
+            {(location) => (
+              <Routes location={location}>
+                <Route path="/titre" element={<p>{(location.state as { step?: string } | null)?.step === 'choice' ? 'Choix' : 'Bienvenue'}</p>} />
+                <Route path="/" element={<p>Accueil</p>} />
+              </Routes>
+            )}
+          </PageShell>
+        </MemoryRouter>,
+      )
+    }
+    function stubTransitions() {
+      const start = vi.fn((cb: () => void) => {
+        cb()
+        return { finished: Promise.resolve() }
+      })
+      document.startViewTransition = start as unknown as typeof document.startViewTransition
+      return start
+    }
+
+    it('bienvenue → choix : une transition en avant ; choix → bienvenue : une transition en arrière', async () => {
+      const start = stubTransitions()
+      renderFirstVisit()
+      fireEvent.click(screen.getByText('commencer'))
+      expect(start).toHaveBeenCalledTimes(1)
+      expect(document.documentElement.dataset.direction).toBe('forward')
+      expect(screen.getByText('Choix')).toBeInTheDocument()
+      await act(async () => {})
+      fireEvent.click(screen.getByText('précédent'))
+      expect(start).toHaveBeenCalledTimes(2)
+      expect(document.documentElement.dataset.direction).toBe('back')
+      expect(screen.getByText('Bienvenue')).toBeInTheDocument()
+    })
+
+    it('choix → accueil (entrée remplacée) : une transition en avant', async () => {
+      const start = stubTransitions()
+      renderFirstVisit()
+      fireEvent.click(screen.getByText('commencer'))
+      await act(async () => {})
+      fireEvent.click(screen.getByText('continuer'))
+      expect(start).toHaveBeenCalledTimes(2)
+      expect(document.documentElement.dataset.direction).toBe('forward')
+      expect(screen.getByText('Accueil')).toBeInTheDocument()
+    })
+
+    it('retour depuis l\'accueil vers une entrée périmée : aucune transition, l\'accueil reste affiché, puis remplacé sans bruit', async () => {
+      localStorage.setItem('target-title', 'resident')
+      const start = stubTransitions()
+      render(
+        <MemoryRouter initialEntries={[{ pathname: '/titre', state: { step: 'welcome' } }, '/']} initialIndex={1}>
+          <Probe />
+          <PageShell>
+            {(location) => (
+              <Routes location={location}>
+                <Route path="/titre" element={<p>Écran titre</p>} />
+                <Route path="/" element={<p>Accueil</p>} />
+              </Routes>
+            )}
+          </PageShell>
+        </MemoryRouter>,
+      )
+      fireEvent.click(screen.getByText('précédent'))
+      await act(async () => {})
+      expect(start).not.toHaveBeenCalled()
+      expect(screen.queryByText('Écran titre')).toBeNull()
+      expect(screen.getByText('Accueil')).toBeInTheDocument()
+    })
+  })
 })

@@ -50,7 +50,10 @@ describe('App routing', () => {
     localStorageMock.clear()
     renderAt('/')
     expect(window.location.pathname).toBe('/titre')
-    expect(screen.getByRole('heading', { level: 1, name: "Préparez l'examen civique" })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeInTheDocument()
+    await act(async () => {
+      fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    })
     await act(async () => {
       fireEvent.click(screen.getByRole('button', { name: /Carte de séjour pluriannuelle/ }))
     })
@@ -98,6 +101,9 @@ describe('App routing', () => {
     vi.stubGlobal('localStorage', storage)
     renderAt('/')
     expect(window.location.pathname).toBe('/titre')
+    await act(async () => {
+      fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    })
     await act(async () => {
       fireEvent.click(screen.getByRole('button', { name: /Carte de séjour pluriannuelle/ }))
     })
