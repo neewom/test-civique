@@ -51,6 +51,11 @@ test('premier passage : choix du titre, accueil, choix gardé au rechargement', 
   await expect(page.getByRole('heading', { level: 1, name: 'Votre chemin vers le jour J' })).toBeVisible()
   await expect(page.getByRole('link', { name: /Carte de séjour pluriannuelle/ })).toBeVisible()
   expect(await page.evaluate(() => localStorage.getItem('target-title'))).toBe('pluriannuelle')
+
+  // Back from the home page never shows the change of title: the first visit's entries lead to the home page
+  await page.goBack()
+  await expect(page).toHaveURL(/\/$/)
+  await expect(page.getByRole('heading', { level: 1, name: 'Votre chemin vers le jour J' })).toBeVisible()
 })
 
 test('premier passage : choix de la carte de résident, accueil et révision sur ce titre', async ({ page }) => {

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, CircleAlert, WifiOff } from 'lucide-react'
-import { Link, useLocation, useNavigate } from 'react-router-dom'
+import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { AppHeader } from '@/components/AppHeader'
 import { PageFrame } from '@/components/PageFrame'
 import { BrandSymbol } from '@/components/BrandLogo'
@@ -208,9 +208,9 @@ function Welcome({ onStart, returned }: { onStart: () => void; returned: boolean
           <p className="max-w-[16rem] text-[1.0625rem] leading-[1.4] md:max-w-[24rem]">
             Préparez l'examen civique, gratuitement.
           </p>
-          <p className="max-w-[16rem] text-[0.9375rem] leading-snug font-bold">
-            {EXAM_SIZE} questions · {EXAM_MINUTES} minutes ·<br />
-            réponses expliquées
+          <p className="max-w-[16rem] text-[0.9375rem] leading-snug font-bold text-balance">
+            {/* non-breaking space before each dot: a line never starts with a dot */}
+            {EXAM_SIZE} questions&nbsp;· {EXAM_MINUTES} minutes&nbsp;· réponses expliquées
           </p>
         </div>
       </div>
@@ -312,7 +312,19 @@ export default function TitreVise() {
   const [showError, setShowError] = useState(false)
   // First visit has two screens, told apart by the history entry (so that the phone's back button
   // goes from the choice to the welcome, and a reload on the choice stays on the choice)
-  const step: 'welcome' | 'choice' = (location.state as { step?: unknown } | null)?.step === 'choice' ? 'choice' : 'welcome'
+  const stateStep = (location.state as { step?: unknown } | null)?.step
+  const step: 'welcome' | 'choice' = stateStep === 'choice' ? 'choice' : 'welcome'
+  // Every entry of the first visit carries its step: the welcome gets its own at mount
+  useEffect(() => {
+    if (firstVisit && stateStep === undefined) {
+      navigate('.', { replace: true, state: { ...(location.state as object | null), step: 'welcome' } })
+    }
+  }, [firstVisit, stateStep, navigate, location.state])
+  // « Commencer » pressed twice before the page changes must push one entry only
+  const started = useRef(false)
+  useEffect(() => {
+    started.current = false
+  }, [step])
   useDocumentTitle(firstVisit && step === 'welcome' ? "Préparez l'examen civique" : 'Quel titre préparez-vous ?')
   // Back on the welcome from the choice (button or back key): the welcome puts the focus on « Commencer »
   const [seen, setSeen] = useState({ step, returned: false })
@@ -343,6 +355,8 @@ export default function TitreVise() {
   }
 
   function handleStart() {
+    if (started.current) return
+    started.current = true
     // A new history entry: the phone's back button comes back to the welcome
     navigate('/titre', { state: { step: 'choice', selected } })
   }
@@ -352,6 +366,10 @@ export default function TitreVise() {
     if (typeof window.history.state?.idx === 'number' && window.history.state.idx > 0) navigate(-1)
     else navigate('/titre', { replace: true, state: { selected } })
   }
+
+  // An entry of the first visit (welcome or choice) reached once a title is saved, e.g. by the back
+  // button from the home page: not the change of title, straight to the home page
+  if (!firstVisit && (stateStep === 'welcome' || stateStep === 'choice')) return <Navigate to="/" replace />
 
   if (firstVisit && step === 'welcome') return <Welcome onStart={handleStart} returned={returned} />
   if (firstVisit) {

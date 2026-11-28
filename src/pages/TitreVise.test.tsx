@@ -1,4 +1,4 @@
-import { render, screen, fireEvent, within } from '@testing-library/react'
+import { render, screen, fireEvent, within, act } from '@testing-library/react'
 import { MemoryRouter, Route, Routes, useNavigate } from 'react-router-dom'
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import TitreVise from './TitreVise'
@@ -28,11 +28,11 @@ const EXISTING_USER_HISTORY = JSON.stringify([{ date: '2026-11-20T10:00:00.000Z'
 // Opened from the home page by someone who already has exams: the change-of-title page
 function renderChangeOfTitle() {
   localStorageMock.setItem('quiz-history', EXISTING_USER_HISTORY)
-  renderTitre()
+  renderTitre('none')
 }
 
 // First visit: the welcome (no state), or the title choice (the history entry « Commencer » creates)
-function renderTitre(step: 'welcome' | 'choice' = 'choice') {
+function renderTitre(step: 'welcome' | 'choice' | 'none' = 'choice') {
   render(
     <MemoryRouter initialEntries={[step === 'choice' ? { pathname: '/titre', state: { step: 'choice' } } : '/titre']}>
       <Routes>
@@ -148,7 +148,7 @@ describe('Page de première visite', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeInTheDocument()
     expect(document.title).toBe("Préparez l'examen civique · Futur Citoyen")
     expect(screen.getByText("Préparez l'examen civique, gratuitement.")).toBeInTheDocument()
-    expect(screen.getByText(/40 questions · 45 minutes/)).toHaveTextContent('réponses expliquées')
+    expect(screen.getByText(/40 questions\s·\s45 minutes/)).toHaveTextContent('réponses expliquées')
     expect(screen.getByText('Site indépendant, non officiel')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Commencer' })).toBeInTheDocument()
     expect(screen.queryByRole('group', { name: 'Titre visé' })).toBeNull()
@@ -201,6 +201,61 @@ describe('Page de première visite', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Précédent' }))
     expect(screen.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeInTheDocument()
     expect(screen.queryByText('Avant')).toBeNull()
+  })
+
+  it('« Commencer » pressé deux fois de suite n\'empile qu\'une entrée : un seul retour ramène à la bienvenue', () => {
+    function Rewind() {
+      const navigate = useNavigate()
+      return <button onClick={() => navigate(-1)}>Précédent</button>
+    }
+    render(
+      <MemoryRouter initialEntries={['/titre']}>
+        <Routes>
+          <Route path="/titre" element={<><TitreVise /><Rewind /></>} />
+        </Routes>
+      </MemoryRouter>,
+    )
+    const start = screen.getByRole('button', { name: 'Commencer' })
+    act(() => {
+      start.click()
+      start.click()
+    })
+    expect(screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Précédent' }))
+    expect(screen.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeInTheDocument()
+  })
+
+  it('retour arrière depuis l\'accueil après « Continuer » : jamais le changement de titre', () => {
+    function Accueil() {
+      const navigate = useNavigate()
+      return <><p>Accueil</p><button onClick={() => navigate(-1)}>Précédent</button></>
+    }
+    render(
+      <MemoryRouter initialEntries={['/avant', '/titre']} initialIndex={1}>
+        <Routes>
+          <Route path="/avant" element={<p>Avant</p>} />
+          <Route path="/titre" element={<TitreVise />} />
+          <Route path="/" element={<Accueil />} />
+        </Routes>
+      </MemoryRouter>,
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    fireEvent.click(screen.getByRole('button', { name: /Carte de résident/ }))
+    fireEvent.click(screen.getByRole('button', { name: 'Continuer' }))
+    expect(screen.getByText('Accueil')).toBeInTheDocument()
+    // Back from the home page: the welcome entry, now redirected to the home page
+    fireEvent.click(screen.getByRole('button', { name: 'Précédent' }))
+    expect(screen.getByText('Accueil')).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeNull()
+    // And once more: out of the first visit altogether
+    fireEvent.click(screen.getByRole('button', { name: 'Précédent' }))
+    expect(screen.getByText('Avant')).toBeInTheDocument()
+  })
+
+  it('le changement de titre sans étape reste le changement de titre', () => {
+    renderChangeOfTitle()
+    expect(screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Retour' })).toBeInTheDocument()
   })
 
   it('un titre choisi puis « Retour » et « Commencer » : le choix est gardé', () => {
@@ -265,9 +320,9 @@ describe('Page de première visite', () => {
     fireEvent.click(screen.getByRole('button', { name: /Carte de résident/ }))
     fireEvent.click(screen.getByRole('button', { name: 'Continuer' }))
     expect(localStorageMock.getItem('target-title')).toBe('resident')
-    // The choice was replaced by the home page; the entry before it is the welcome (the title is saved by now: change of title)
+    // The choice was replaced by the home page; the entry before it (the welcome) now sends to the home page
     fireEvent.click(screen.getByRole('button', { name: 'Précédent' }))
-    expect(screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeNull()
   })
 
   it('un examen en cours sans titre enregistré compte comme un utilisateur existant : « Retour »', () => {
@@ -280,7 +335,7 @@ describe('Page de première visite', () => {
       timeLeft: 900,
       startedAt: '2026-11-23T10:00:00.000Z',
     }))
-    renderTitre()
+    renderTitre('none')
     expect(screen.getByRole('link', { name: 'Retour' })).toBeInTheDocument()
   })
 })
@@ -319,7 +374,7 @@ describe('Première visite : aucun titre présélectionné', () => {
   it('le changement de titre ne montre ni message ni barre d\'erreur et garde le titre actuel coché', () => {
     localStorageMock.setItem('quiz-history', EXISTING_USER_HISTORY)
     localStorageMock.setItem('target-title', 'naturalisation')
-    renderTitre()
+    renderTitre('none')
     expect(screen.getByRole('button', { name: /Naturalisation/ })).toHaveAttribute('aria-pressed', 'true')
     expect(screen.queryByRole('alert')).toBeNull()
   })
