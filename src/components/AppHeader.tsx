@@ -172,7 +172,7 @@ interface AppHeaderProps {
  * Permanent header, on every page, rendered by `PageFrame` before <main> (outside the page's
  * column): same maximum width, gutters and position everywhere, whatever the page grid, so the
  * logo and the « Réglages » button never move from one page to the next. Holds the
- * logo (a link to the home page) and the « Réglages » button (theme, animations).
+ * logo (a link to the home page) and the « Réglages » button (target title, theme, animations).
  */
 export function AppHeader({ thin = false, hideBrand = false, onLogoClick }: AppHeaderProps) {
   const logoClass = cn(

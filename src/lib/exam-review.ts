@@ -63,7 +63,7 @@ export function weakestThemesLabel(themes: ReadonlyArray<string>): string | null
   return shown ? `À travailler : ${shown.join(' | ')}` : null
 }
 
-// « Vos thèmes » on the home page: the last practice exams that can be read
+// « Vos thèmes » at the top of the revision list: the last practice exams that can be read
 export const THEME_PROGRESS_EXAMS = 3
 
 export interface ThemeProgress {

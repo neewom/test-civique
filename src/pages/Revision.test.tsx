@@ -916,4 +916,24 @@ describe('Revision — « Vos thèmes »', () => {
       delete window.scrollY
     }
   })
+
+  it('toucher un thème recentre sa pastille dans la bande qui défile sur le côté', () => {
+    seedThemes()
+    // jsdom has no layout: a band 1000 px wide in a 390 px window, the pressed pill 700 px from the left
+    const prop = (name: 'scrollWidth' | 'clientWidth' | 'offsetLeft' | 'offsetWidth', value: number) =>
+      vi.spyOn(HTMLElement.prototype, name, 'get').mockReturnValue(value)
+    prop('scrollWidth', 1000)
+    prop('clientWidth', 390)
+    prop('offsetLeft', 700)
+    prop('offsetWidth', 100)
+    try {
+      renderRevision()
+      const band = document.querySelector<HTMLElement>('[data-sticky-band]')!
+      band.scrollLeft = 0
+      fireEvent.click(themeButton(theme1))
+      expect(band.scrollLeft).toBe(700 - (390 - 100) / 2)
+    } finally {
+      vi.restoreAllMocks()
+    }
+  })
 })

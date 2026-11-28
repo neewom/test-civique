@@ -229,6 +229,8 @@ function RevisionContent({ title, pack }: { title: TitleKey; pack: ListedQuestio
     return recentThemeProgress(loadHistoryForTitle(title), (id) => byId.get(id))
   }, [pack, title])
   const bandRef = useRef<HTMLDivElement>(null)
+  // Set by « Vos thèmes »: the pressed pill is centred in the band once the new filter is rendered
+  const pendingCenter = useRef(false)
   const cardsRef = useRef<HTMLDivElement>(null)
   const scrollY = useRef(restored?.scrollY ?? 0)
   const anchor = useRef<{ id: number; offset: number } | null>(
@@ -248,6 +250,16 @@ function RevisionContent({ title, pack }: { title: TitleKey; pack: ListedQuestio
     }
     saveRevisionView(title, { filter, excludeSituational, hideAnswers, scrollY: scrollY.current, ...withAnchor() })
   }, [title, filter, excludeSituational, hideAnswers])
+
+  useEffect(() => {
+    if (!pendingCenter.current) return
+    pendingCenter.current = false
+    const band = bandRef.current
+    const pressed = band?.querySelector<HTMLElement>('[aria-pressed="true"]')
+    if (band && pressed && band.scrollWidth > band.clientWidth) {
+      band.scrollLeft = pressed.offsetLeft - (band.clientWidth - pressed.offsetWidth) / 2
+    }
+  }, [filter])
 
   // A new list starts at its top: from further down, go back to the top of the cards column (under the stuck band)
   useEffect(() => {
@@ -402,7 +414,12 @@ function RevisionContent({ title, pack }: { title: TitleKey; pack: ListedQuestio
           {themeSummary && (
             <ThemeProgressCard
               summary={themeSummary}
-              onSelectTheme={(theme) => themes.includes(theme) && setFilter({ kind: 'theme', theme })}
+              onSelectTheme={(theme) => {
+                if (!themes.includes(theme)) return
+                setFilter({ kind: 'theme', theme })
+                // On a phone the pills scroll sideways: bring the chosen one into view, as the restoration does
+                pendingCenter.current = true
+              }}
             />
           )}
 
