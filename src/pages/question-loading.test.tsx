@@ -268,7 +268,7 @@ describe('Les écrans sans questions n’en téléchargent aucune', () => {
     const loaders = spyLoaders()
     render(
       <ThemeProvider>
-        <MemoryRouter initialEntries={['/titre']}>
+        <MemoryRouter initialEntries={[{ pathname: '/titre', state: { step: 'choice' } }]}>
           <Routes>
             <Route path="/titre" element={<TitreVise />} />
             <Route path="/titres/:slug" element={<FicheTitre />} />

@@ -1,4 +1,4 @@
-import { render, screen, fireEvent, within, cleanup } from '@testing-library/react'
+import { render, screen, fireEvent, within } from '@testing-library/react'
 import { MemoryRouter, Route, Routes, useNavigate } from 'react-router-dom'
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import TitreVise from './TitreVise'
@@ -31,9 +31,10 @@ function renderChangeOfTitle() {
   renderTitre()
 }
 
-function renderTitre() {
+// First visit: the welcome (no state), or the title choice (the history entry « Commencer » creates)
+function renderTitre(step: 'welcome' | 'choice' = 'choice') {
   render(
-    <MemoryRouter initialEntries={['/titre']}>
+    <MemoryRouter initialEntries={[step === 'choice' ? { pathname: '/titre', state: { step: 'choice' } } : '/titre']}>
       <Routes>
         <Route path="/titre" element={<TitreVise />} />
         <Route path="/" element={<p>Accueil</p>} />
@@ -142,29 +143,91 @@ describe('Changer de titre (« Quel titre préparez-vous ? »)', () => {
 })
 
 describe('Page de première visite', () => {
-  it('annonce que tout est gratuit pendant le lancement, absent du changement de titre', () => {
-    renderTitre()
-    expect(screen.getByTestId('launch-notice')).toHaveTextContent(
-      "Tout est gratuit pendant le lancement. L'examen blanc restera toujours gratuit.",
-    )
-    cleanup()
+  it('l\'écran de bienvenue : titre, accroche, chiffres de l\'examen, « Commencer », sans message de lancement', () => {
+    renderTitre('welcome')
+    expect(screen.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeInTheDocument()
+    expect(document.title).toBe("Préparez l'examen civique · Futur Citoyen")
+    expect(screen.getByText("Préparez l'examen civique, gratuitement.")).toBeInTheDocument()
+    expect(screen.getByText(/40 questions · 45 minutes/)).toHaveTextContent('réponses expliquées')
+    expect(screen.getByText('Site indépendant, non officiel')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Commencer' })).toBeInTheDocument()
+    expect(screen.queryByRole('group', { name: 'Titre visé' })).toBeNull()
+    expect(screen.queryByRole('link', { name: 'Retour' })).toBeNull()
+    expect(screen.queryByTestId('launch-notice')).toBeNull()
+    expect(document.activeElement === document.body).toBe(true)
+  })
+
+  it('le changement de titre n\'a ni bienvenue ni message de lancement', () => {
     renderChangeOfTitle()
+    expect(screen.queryByTestId('launch-notice')).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Commencer' })).toBeNull()
+  })
+
+  it('« Commencer » mène au choix du titre : « Retour », titre, focus sur le titre, sans « En savoir plus »', () => {
+    renderTitre('welcome')
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    const h1 = screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })
+    expect(h1).toHaveFocus()
+    expect(document.title).toBe('Quel titre préparez-vous ? · Futur Citoyen')
+    expect(screen.getByRole('button', { name: 'Retour' })).toBeInTheDocument()
+    expect(screen.getByText('Vous pourrez changer plus tard.')).toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: /En savoir plus/ })).toBeNull()
     expect(screen.queryByTestId('launch-notice')).toBeNull()
   })
 
-  it('accueil, choix du titre, sans « Retour »', () => {
+  it('« Retour » ramène à la bienvenue, focus sur « Commencer »', () => {
+    renderTitre('welcome')
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Retour' }))
+    expect(screen.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Commencer' })).toHaveFocus()
+  })
+
+  it('le retour arrière du navigateur ramène du choix à la bienvenue sans quitter la page', () => {
+    function Rewind() {
+      const navigate = useNavigate()
+      return <button onClick={() => navigate(-1)}>Précédent</button>
+    }
+    render(
+      <MemoryRouter initialEntries={['/avant', '/titre']} initialIndex={1}>
+        <Routes>
+          <Route path="/avant" element={<p>Avant</p>} />
+          <Route path="/titre" element={<><TitreVise /><Rewind /></>} />
+        </Routes>
+      </MemoryRouter>,
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    expect(screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Précédent' }))
+    expect(screen.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeInTheDocument()
+    expect(screen.queryByText('Avant')).toBeNull()
+  })
+
+  it('un titre choisi puis « Retour » et « Commencer » : le choix est gardé', () => {
+    renderTitre('welcome')
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    fireEvent.click(screen.getByRole('button', { name: /Carte de résident/ }))
+    fireEvent.click(screen.getByRole('button', { name: 'Retour' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    expect(screen.getByRole('button', { name: /Carte de résident/ })).toHaveAttribute('aria-pressed', 'true')
+  })
+
+  it('choisir un titre garde l\'écran du choix (un rechargement reste sur le choix)', () => {
+    renderTitre('choice')
+    fireEvent.click(screen.getByRole('button', { name: /Carte de résident/ }))
+    expect(screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Commencer' })).toBeNull()
+  })
+
+  it('le choix du titre : titre, mention, sans « Retour » de lien', () => {
     renderTitre()
-    expect(screen.getByRole('heading', { level: 1, name: "Préparez l'examen civique" })).toBeInTheDocument()
-    expect(document.title).toBe("Préparez l'examen civique · Futur Citoyen")
-    expect(screen.getByText('Entraînez-vous gratuitement, avec les questions officielles. Sans inscription.')).toBeInTheDocument()
-    expect(screen.getByText('Site indépendant, non officiel')).toBeInTheDocument()
-    expect(screen.getByRole('heading', { level: 2, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
     expect(screen.getByText('Vous pourrez changer plus tard.')).toBeInTheDocument()
     expect(screen.queryByRole('link', { name: 'Retour' })).toBeNull()
   })
 
-  it('l\'en-tête ne montre pas le nom du site, seul « Affichage » reste', () => {
-    renderTitre()
+  it.each(['welcome', 'choice'] as const)('l\'en-tête (%s) ne montre pas le nom du site, seul « Affichage » reste', (step) => {
+    renderTitre(step)
     const header = document.querySelector('[data-app-header]') as HTMLElement
     expect(within(header).queryByRole('link')).toBeNull()
     expect(within(header).getByRole('button', { name: 'Affichage' })).toBeInTheDocument()
@@ -184,7 +247,7 @@ describe('Page de première visite', () => {
     expect(localStorageMock.getItem('target-title')).toBe('naturalisation')
   })
 
-  it('« Continuer » enregistre le choix et remplace la page (le retour arrière ne ramène pas ici)', () => {
+  it('« Continuer » enregistre le choix et remplace le choix du titre par l\'accueil', () => {
     function Accueil() {
       const navigate = useNavigate()
       return <button onClick={() => navigate(-1)}>Précédent</button>
@@ -198,11 +261,13 @@ describe('Page de première visite', () => {
         </Routes>
       </MemoryRouter>,
     )
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
     fireEvent.click(screen.getByRole('button', { name: /Carte de résident/ }))
     fireEvent.click(screen.getByRole('button', { name: 'Continuer' }))
     expect(localStorageMock.getItem('target-title')).toBe('resident')
+    // The choice was replaced by the home page; the entry before it is the welcome (the title is saved by now: change of title)
     fireEvent.click(screen.getByRole('button', { name: 'Précédent' }))
-    expect(screen.getByText('Avant')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeInTheDocument()
   })
 
   it('un examen en cours sans titre enregistré compte comme un utilisateur existant : « Retour »', () => {
@@ -290,18 +355,9 @@ describe('Sélection gardée pendant un aller-retour vers une fiche', () => {
       </MemoryRouter>,
     )
   }
+  // (first visit has no « En savoir plus »: see « Page de première visite »)
   const openSheet = () =>
     fireEvent.click(screen.getByRole('link', { name: /En savoir plus sur : Carte de séjour pluriannuelle/ }))
-
-  it('première visite : le titre choisi reste choisi au retour', () => {
-    renderWithFiche()
-    fireEvent.click(screen.getByRole('button', { name: /Carte de résident/ }))
-    openSheet()
-    fireEvent.click(screen.getByRole('button', { name: 'Retour navigateur' }))
-    expect(screen.getByRole('button', { name: /Carte de résident/ })).toHaveAttribute('aria-pressed', 'true')
-    fireEvent.click(screen.getByRole('button', { name: 'Continuer' }))
-    expect(localStorageMock.getItem('target-title')).toBe('resident')
-  })
 
   it('changement de titre : le titre choisi reste choisi au retour, pas le titre enregistré', () => {
     localStorageMock.setItem('quiz-history', EXISTING_USER_HISTORY)
@@ -323,7 +379,8 @@ describe('Sélection gardée pendant un aller-retour vers une fiche', () => {
         </Routes>
       </MemoryRouter>,
     )
-    // First visit: nothing is preselected, and an unknown state does not choose either
+    // First visit (welcome, then choice): nothing is preselected, and an unknown state does not choose either
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
     for (const b of screen.getAllByRole('button', { name: /questions officielles/ })) {
       expect(b).toHaveAttribute('aria-pressed', 'false')
     }

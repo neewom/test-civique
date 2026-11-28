@@ -181,3 +181,20 @@ describe('Changement de titre hors ligne', () => {
     expect(screen.queryByText('Accueil')).not.toBeInTheDocument()
   })
 })
+
+describe('Première visite hors ligne', () => {
+  it('le choix du titre garde l\'avertissement et les titres grisés, sans « En savoir plus »', async () => {
+    localStorageMock.clear()
+    online = false
+    render(
+      <MemoryRouter initialEntries={[{ pathname: '/titre', state: { step: 'choice' } }]}>
+        <Routes>
+          <Route path="/titre" element={<TitreVise />} />
+        </Routes>
+      </MemoryRouter>,
+    )
+    expect(screen.getByText(OFFLINE_NOTICE)).toBeInTheDocument()
+    await waitFor(() => expect(option(/résident/)).toHaveAttribute('aria-disabled', 'true'))
+    expect(screen.queryByRole('link', { name: /En savoir plus/ })).toBeNull()
+  })
+})

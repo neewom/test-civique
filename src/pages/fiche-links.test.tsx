@@ -46,11 +46,15 @@ const ADDRESS = {
 }
 
 describe('liens vers les fiches des titres', () => {
-  it.each([
-    ['première visite', () => undefined],
-    ['changement de titre', () => ls.setItem('quiz-history', JSON.stringify([{ date: '2026-11-20T10:00:00.000Z', score: 30, total: 40 }]))],
-  ])('%s : « En savoir plus » sous chaque titre, distinct de la sélection', (_name, setup) => {
-    setup()
+  it('première visite : aucun « En savoir plus » sur le choix du titre', () => {
+    renderAt('/titre')
+    fireEvent.click(screen.getByRole('button', { name: 'Commencer' }))
+    expect(screen.getByRole('group', { name: 'Titre visé' })).toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: /En savoir plus/ })).toBeNull()
+  })
+
+  it('changement de titre : « En savoir plus » sous chaque titre, distinct de la sélection', () => {
+    ls.setItem('quiz-history', JSON.stringify([{ date: '2026-11-20T10:00:00.000Z', score: 30, total: 40 }]))
     renderAt('/titre')
     for (const [label, href] of Object.entries(ADDRESS)) {
       const link = screen.getByRole('link', { name: new RegExp(`En savoir plus sur : ${label}`) })
@@ -64,6 +68,7 @@ describe('liens vers les fiches des titres', () => {
   })
 
   it('le lien « En savoir plus » est hors du bouton de sélection', () => {
+    ls.setItem('quiz-history', JSON.stringify([{ date: '2026-11-20T10:00:00.000Z', score: 30, total: 40 }]))
     renderAt('/titre')
     const group = screen.getByRole('group', { name: 'Titre visé' })
     for (const button of within(group).getAllByRole('button')) {

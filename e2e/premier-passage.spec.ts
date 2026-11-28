@@ -3,10 +3,28 @@ import { test, expect, expectPage, RESIDENT_QUESTIONS, NATURALISATION_QUESTIONS,
 test('premier passage : choix du titre, accueil, choix gardé au rechargement', async ({ page }) => {
   await page.goto('/')
   await expect(page).toHaveURL(/\/titre$/)
-  await expect(page.getByRole('heading', { level: 1, name: "Préparez l'examen civique" })).toBeVisible()
+  // Welcome: one button, nothing else to read
+  await expect(page.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeVisible()
   await expect(page.getByText('Site indépendant, non officiel')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Commencer' })).toBeInViewport()
   await expect(page.getByRole('link', { name: 'Retour' })).toHaveCount(0)
   await expectPage(page, "Préparez l'examen civique")
+
+  // « Commencer » opens the choice; the browser's back button comes back to the welcome, forward to the choice
+  await page.getByRole('button', { name: 'Commencer' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeFocused()
+  await expect(page.getByRole('link', { name: /En savoir plus/ })).toHaveCount(0)
+  await page.goBack()
+  await expect(page.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Commencer' })).toBeFocused()
+  await page.goForward()
+  // A reload stays on the choice; « Retour » goes back to the welcome
+  await page.reload()
+  await expect(page.getByRole('heading', { level: 1, name: 'Quel titre préparez-vous ?' })).toBeVisible()
+  await page.getByRole('button', { name: 'Retour' }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Bienvenue sur Futur Citoyen' })).toBeVisible()
+  await page.getByRole('button', { name: 'Commencer' }).click()
+  await expectPage(page, 'Quel titre préparez-vous ?')
 
   // Nothing is preselected: « Continuer » is visible and, without a choice, says so
   await expect(page.getByRole('button', { name: 'Continuer' })).toBeInViewport()
@@ -38,6 +56,7 @@ test('premier passage : choix du titre, accueil, choix gardé au rechargement', 
 test('premier passage : choix de la carte de résident, accueil et révision sur ce titre', async ({ page }) => {
   await page.goto('/')
   await expect(page).toHaveURL(/\/titre$/)
+  await page.getByRole('button', { name: 'Commencer' }).click()
   const resident = page.getByRole('button', { name: /Carte de résident/ })
   await expect(resident).toBeEnabled()
   await expect(page.getByRole('button', { name: /Naturalisation/ })).toBeEnabled()
@@ -62,6 +81,7 @@ test('premier passage : choix de la carte de résident, accueil et révision sur
 test('premier passage : choix de la naturalisation, accueil, révision et examen sur ce titre', async ({ page }, testInfo) => {
   await page.goto('/')
   await expect(page).toHaveURL(/\/titre$/)
+  await page.getByRole('button', { name: 'Commencer' }).click()
   const nat = page.getByRole('button', { name: /Naturalisation/ })
   await expect(nat).toBeEnabled()
   await expect(nat).toContainText('258 questions officielles')
@@ -101,8 +121,8 @@ test('premier passage : choix de la naturalisation, accueil, révision et examen
 })
 
 test('premier passage : « En savoir plus » sur la naturalisation, puis « M\'entraîner pour ce titre »', async ({ page }) => {
-  await page.goto('/')
-  await page.getByRole('link', { name: /En savoir plus sur : Naturalisation/ }).click()
+  // The first visit has no « En savoir plus »: the sheet is opened by its address
+  await page.goto('/titres/naturalisation')
   await expect(page).toHaveURL(/\/titres\/naturalisation$/)
   await expect(page.getByRole('heading', { level: 1, name: 'Naturalisation' })).toBeVisible()
   await expectPage(page, 'Naturalisation et examen civique · Futur Citoyen')
@@ -117,10 +137,7 @@ test('premier passage : « En savoir plus » sur la naturalisation, puis « M\'e
 })
 
 test('premier passage : « En savoir plus » sur la carte de résident, puis « M\'entraîner pour ce titre »', async ({ page }) => {
-  await page.goto('/')
-  await expect(page).toHaveURL(/\/titre$/)
-  await page.getByRole('link', { name: /En savoir plus sur : Carte de résident/ }).click()
-
+  await page.goto('/titres/carte-de-resident')
   await expect(page).toHaveURL(/\/titres\/carte-de-resident$/)
   await expect(page.getByRole('heading', { level: 1, name: 'Carte de résident' })).toBeVisible()
   await expectPage(page, 'Carte de résident et examen civique · Futur Citoyen')

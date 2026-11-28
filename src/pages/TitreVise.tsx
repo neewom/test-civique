@@ -1,6 +1,5 @@
-import { LAUNCH_FREE_DETAIL, LAUNCH_FREE_HEADLINE } from '@/lib/launch-message'
-import { useRef, useState } from 'react'
-import { ArrowRight, Check, CircleAlert, WifiOff } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { ArrowLeft, ArrowRight, Check, CircleAlert, WifiOff } from 'lucide-react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { AppHeader } from '@/components/AppHeader'
 import { PageFrame } from '@/components/PageFrame'
@@ -9,6 +8,7 @@ import { BackLink } from '@/components/BackLink'
 import { OrganicBackground } from '@/components/OrganicBackground'
 import { PillButton } from '@/components/PillButton'
 import { ficheUrl, FICHE_LABELS } from '@/lib/fiches'
+import { EXAM_MINUTES, EXAM_SIZE } from '@/lib/exam'
 import { hasProgress } from '@/lib/exam-types'
 import { loadHistory } from '@/lib/history'
 import { loadTargetTitle, saveTargetTitle, TARGET_TITLE_LABELS, TARGET_TITLES, type TargetTitle, type TitleKey } from '@/lib/target-title'
@@ -140,7 +140,7 @@ function TitleChoices({
                 )
               )}
             </button>
-            <MoreLink title={key} />
+            {!firstVisit && <MoreLink title={key} />}
           </div>
         )
       })}
@@ -178,13 +178,17 @@ function MeadowLines() {
 }
 
 /**
- * First visit (maquettes Nv01 / Nv02): welcome and title choice on one page, on a
- * big green field. No « Retour » (nothing to go back to) and no name in the header
- * (the page shows the logo large).
+ * First visit, step 1 (maquettes « Accueil épuré », écran 1): a welcome on a full green field, one
+ * button. The field fills the page down to the sticky bar, which is green too.
+ * No name in the header (the page shows the logo large).
  */
-function FirstVisit({ selected, onSelect, onContinue, showError, groupRef, offline, none }: ChoiceProps) {
+function Welcome({ onStart, returned }: { onStart: () => void; returned: boolean }) {
+  const startRef = useRef<HTMLButtonElement>(null)
+  // Back from the title choice: the focus goes to « Commencer » (on the first load nothing is focused)
+  useEffect(() => {
+    if (returned) startRef.current?.focus({ preventScroll: true })
+  }, [returned])
   // The frame clips (overflow-clip) rather than hides: hidden would make it the scroll container and break the sticky bar.
-  // The scroll margin keeps a focused link or button clear of the sticky bar (WCAG 2.4.11)
   // The header comes before <main> (landmark), the green field starts at the very top of the page: it is
   // pulled up behind the header (negative margin = the header's height, 4.25rem, 4.5rem from 768 px) and given the same padding back
   return (
@@ -192,40 +196,64 @@ function FirstVisit({ selected, onSelect, onContinue, showError, groupRef, offli
       className="relative overflow-clip [&_a]:scroll-mb-36 [&_button]:scroll-mb-36"
       header={<AppHeader hideBrand />}
     >
-      <div className="relative -mt-[4.25rem] bg-earth pt-[4.25rem] text-earth-foreground md:-mt-[4.5rem] md:pt-[4.5rem]">
+      <div className="relative -mt-[4.25rem] flex grow flex-col bg-earth pt-[4.25rem] text-earth-foreground md:-mt-[4.5rem] md:pt-[4.5rem]">
         <MeadowLines />
-        <div className="relative mx-auto flex w-full max-w-[30rem] flex-col items-start gap-3 px-[22px] pt-0 pb-4 md:max-w-[34rem] md:px-8">
-          <BrandSymbol large className="size-[4.25rem] shrink-0" />
-          <p className="text-xl font-bold">
-            <span className="text-wordmark">Futur</span> Citoyen
-          </p>
-          <h1 className="max-w-[19rem] text-[2.375rem] leading-[0.98] font-bold tracking-[-0.04em] text-balance md:max-w-[22rem] md:text-[3rem]">
-            Préparez l'examen civique
+        <div className="relative mx-auto flex w-full max-w-[30rem] grow flex-col items-start justify-center gap-4 px-[22px] pb-16 md:max-w-[34rem] md:px-8">
+          <BrandSymbol large className="size-[5rem] shrink-0" />
+          <h1
+            className="max-w-[19rem] text-[2.5rem] leading-[0.98] font-bold tracking-[-0.04em] text-balance md:max-w-[24rem] md:text-[3.25rem]"
+          >
+            Bienvenue sur Futur Citoyen
           </h1>
-          <p className="max-w-[17rem] text-base leading-[1.4] md:max-w-[22rem]">
-            Entraînez-vous gratuitement, avec les questions officielles. Sans inscription.
+          <p className="max-w-[16rem] text-[1.0625rem] leading-[1.4] md:max-w-[24rem]">
+            Préparez l'examen civique, gratuitement.
           </p>
-          <p className="rounded-full bg-background/80 px-3 py-0.5 text-xs text-foreground">
-            Site indépendant, non officiel
-          </p>
-          <p data-testid="launch-notice" className="max-w-[19rem] text-sm leading-snug md:max-w-[22rem]">
-            <strong className="font-bold">{LAUNCH_FREE_HEADLINE}</strong> {LAUNCH_FREE_DETAIL}
+          <p className="max-w-[16rem] text-[0.9375rem] leading-snug font-bold">
+            {EXAM_SIZE} questions · {EXAM_MINUTES} minutes ·<br />
+            réponses expliquées
           </p>
         </div>
       </div>
-      {/* Wavy lower edge of the field, drawn in the field's own colour */}
-      <svg
-        aria-hidden="true"
-        focusable="false"
-        viewBox="0 0 390 50"
-        preserveAspectRatio="none"
-        className="-mt-px block h-10 w-full fill-earth"
+      <div
+        data-testid="continue-bar"
+        className="sticky bottom-0 z-10 bg-earth pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
       >
-        <path d="M0 0 H390 V26 C 340 52, 270 54, 200 36 C 130 18, 60 30, 0 22 Z" />
-      </svg>
+        <div className="mx-auto flex w-full max-w-[30rem] flex-col gap-2 px-[22px] md:max-w-[34rem] md:px-8">
+          <PillButton ref={startRef} size="lg" onClick={onStart} className="w-full justify-center text-center">
+            Commencer
+          </PillButton>
+          <p className="text-center text-xs text-earth-foreground/80">Site indépendant, non officiel</p>
+        </div>
+      </div>
+    </PageFrame>
+  )
+}
 
-      <div className="mx-auto flex w-full max-w-[30rem] grow flex-col gap-3 px-[22px] pt-4 pb-6 md:max-w-[34rem] md:px-8 md:pt-2 md:pb-4">
-        <h2 className="text-[1.0625rem] font-bold">Quel titre préparez-vous ?</h2>
+/** First visit, step 2: the title choice, lightened (no sheet links, no big logo). */
+function FirstVisitChoice({ selected, onSelect, onContinue, showError, groupRef, offline, none, onBack }: ChoiceProps & { onBack: () => void }) {
+  const headingRef = useRef<HTMLHeadingElement>(null)
+  // The focus goes to the heading when this screen is shown (it mounts after the welcome)
+  useEffect(() => {
+    headingRef.current?.focus({ preventScroll: true })
+  }, [])
+  return (
+    <PageFrame className="relative overflow-clip [&_a]:scroll-mb-36 [&_button]:scroll-mb-36" header={<AppHeader hideBrand />}>
+      <div className="mx-auto flex w-full max-w-[30rem] grow flex-col gap-3 px-[22px] pt-0 pb-6 md:max-w-[34rem] md:px-8">
+        <button
+          type="button"
+          onClick={onBack}
+          className="inline-flex min-h-11 items-center gap-1.5 self-start rounded-sm text-[0.9375rem] font-bold hover:underline hover:underline-offset-4"
+        >
+          <ArrowLeft aria-hidden="true" className="size-[1.1em] shrink-0" strokeWidth={2.4} />
+          Retour
+        </button>
+        <h1
+          ref={headingRef}
+          tabIndex={-1}
+          className="text-[2rem] leading-none font-bold tracking-[-0.04em] text-balance outline-none md:text-[2.5rem]"
+        >
+          Quel titre préparez-vous ?
+        </h1>
         <OfflineNotice offline={offline} none={none} emptyClass="-mt-3" />
         <TitleChoices selected={selected} onSelect={onSelect} firstVisit groupRef={groupRef} />
         <p className="text-sm text-muted-foreground">Vous pourrez changer plus tard.</p>
@@ -271,7 +299,6 @@ interface ChoiceProps {
 export default function TitreVise() {
   // Same rule as the home page's: nothing chosen, no history, no exam in progress
   const [firstVisit] = useState(() => loadTargetTitle() === null && loadHistory().length === 0 && !hasProgress())
-  useDocumentTitle(firstVisit ? "Préparez l'examen civique" : 'Quel titre préparez-vous ?')
   const navigate = useNavigate()
   const location = useLocation()
   // The unsaved selection is kept in the history entry, so a round trip to a sheet
@@ -283,13 +310,21 @@ export default function TitreVise() {
     return firstVisit ? null : (loadTargetTitle() ?? 'pluriannuelle')
   })
   const [showError, setShowError] = useState(false)
+  // First visit has two screens, told apart by the history entry (so that the phone's back button
+  // goes from the choice to the welcome, and a reload on the choice stays on the choice)
+  const step: 'welcome' | 'choice' = (location.state as { step?: unknown } | null)?.step === 'choice' ? 'choice' : 'welcome'
+  useDocumentTitle(firstVisit && step === 'welcome' ? "Préparez l'examen civique" : 'Quel titre préparez-vous ?')
+  // Back on the welcome from the choice (button or back key): the welcome puts the focus on « Commencer »
+  const [seen, setSeen] = useState({ step, returned: false })
+  if (seen.step !== step) setSeen({ step, returned: seen.step === 'choice' && step === 'welcome' })
+  const returned = seen.returned
   const { offline, isAvailable } = useTitleAvailability()
   const none = TARGET_TITLES.every((t) => !isAvailable(t))
   const groupRef = useRef<HTMLDivElement>(null)
   function handleSelect(t: TargetTitle) {
     setShowError(false)
     setSelected(t)
-    navigate('.', { replace: true, state: { selected: t } })
+    navigate('.', { replace: true, state: { selected: t, step: firstVisit ? step : undefined } })
   }
 
   function handleContinue() {
@@ -307,9 +342,21 @@ export default function TitreVise() {
     navigate('/', { replace: firstVisit })
   }
 
+  function handleStart() {
+    // A new history entry: the phone's back button comes back to the welcome
+    navigate('/titre', { state: { step: 'choice', selected } })
+  }
+
+  function handleBack() {
+    // Same as the back button when there is an entry to go back to (this page was reached by « Commencer »)
+    if (typeof window.history.state?.idx === 'number' && window.history.state.idx > 0) navigate(-1)
+    else navigate('/titre', { replace: true, state: { selected } })
+  }
+
+  if (firstVisit && step === 'welcome') return <Welcome onStart={handleStart} returned={returned} />
   if (firstVisit) {
     return (
-      <FirstVisit
+      <FirstVisitChoice
         selected={selected}
         onSelect={handleSelect}
         onContinue={handleContinue}
@@ -317,6 +364,7 @@ export default function TitreVise() {
         groupRef={groupRef}
         offline={offline}
         none={none}
+        onBack={handleBack}
       />
     )
   }
