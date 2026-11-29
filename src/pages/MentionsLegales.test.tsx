@@ -92,6 +92,13 @@ describe('Page « Mentions légales et confidentialité »', () => {
     expect(screen.getByText(/elle n'est jamais enregistrée/)).toBeInTheDocument()
   })
 
+  it('donne la durée de conservation des journaux de l\'hébergeur', () => {
+    renderPage()
+    expect(
+      screen.getByText("Netlify garde ces journaux 30 jours en ligne, puis jusqu'à 13 mois en archive."),
+    ).toBeInTheDocument()
+  })
+
   it('donne le téléphone et l\'adresse de contact en liens', () => {
     renderPage()
     expect(screen.getByRole('link', { name: '01 64 61 11 83' })).toHaveAttribute('href', 'tel:+33164611183')

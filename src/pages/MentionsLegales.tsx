@@ -7,7 +7,7 @@ import { OFFICIAL_SITE_URL } from '@/lib/official-site'
 import { useRouteTitle } from '@/lib/use-document-title'
 
 // To keep up to date whenever the data collected by the site changes (ads, payment, new events)
-export const LAST_UPDATED = '28 novembre 2026'
+export const LAST_UPDATED = '29 novembre 2026'
 export const CONTACT_EMAIL = 'contact@futurcitoyen.fr'
 export const CNIL_URL = 'https://www.cnil.fr'
 
@@ -108,6 +108,7 @@ export default function MentionsLegales() {
             fonctionner et protéger le site. Netlify est situé aux États-Unis : ce transfert est encadré par le Data
             Privacy Framework UE–États-Unis, auquel Netlify adhère.
           </p>
+          <p>Netlify garde ces journaux 30 jours en ligne, puis jusqu'à 13 mois en archive.</p>
           <p>Base légale : notre intérêt légitime à faire fonctionner et protéger le site.</p>
         </InfoCard>
 
