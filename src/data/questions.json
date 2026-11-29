@@ -4571,7 +4571,7 @@
       "Le 13",
       "Le 10"
     ],
-    "explanation": "Le 15 est le numéro du SAMU (Service d'aide médicale urgente), à appeler en cas d'urgence médicale. Le 112, numéro d'urgence européen, et le 114, pour les personnes sourdes ou malentendantes, permettent aussi de joindre les secours. Ces appels sont gratuits, 24 h/24 et 7 j/7.",
+    "explanation": "Le 15 est le numéro du SAMU (Service d'aide médicale urgente). Appelez-le en cas d'urgence médicale. Le 112, numéro d'urgence européen, et le 114, pour les personnes sourdes ou malentendantes, permettent aussi de joindre les secours. Ces appels sont gratuits, 24 heures sur 24 et 7 jours sur 7.",
     "answers": [
       "Le 15"
     ],
@@ -4596,7 +4596,7 @@
       "Le 10",
       "Le 20"
     ],
-    "explanation": "Le 18 est le numéro des pompiers (Service départemental d'incendie et de secours), à appeler en cas d'incendie, d'accident ou de catastrophe. Il est gratuit, disponible 24h/24 depuis tout téléphone, y compris sans crédit.",
+    "explanation": "Le 18 est le numéro des pompiers (Service départemental d'incendie et de secours). Appelez-le en cas d'incendie, d'accident ou de catastrophe. L'appel est gratuit et possible 24 heures sur 24, depuis tout téléphone, même sans crédit.",
     "answers": [
       "Le 18"
     ],
@@ -4622,7 +4622,7 @@
       "Payer une redevance pour utiliser les routes",
       "Faire certifier son permis par un notaire"
     ],
-    "explanation": "Pour conduire légalement un véhicule en France, il faut au minimum souscrire une assurance de responsabilité civile (garantie obligatoire, couvrant les dommages causés aux tiers). Sans assurance, conduire est illégal et passible de lourdes sanctions. D'autres assurances complémentaires sont facultatives.",
+    "explanation": "Pour conduire en France, vous devez au minimum assurer votre véhicule. Cette assurance de responsabilité civile couvre les dommages causés aux autres personnes. Conduire sans assurance est illégal et puni de lourdes sanctions. Les autres assurances sont facultatives.",
     "answers": [
       "Souscrire une assurance pour son véhicule"
     ],
@@ -4649,13 +4649,13 @@
       "Il suffit d'un accord officiel signé devant un notaire : il vaut mariage",
       "Il faut l'accord formel et écrit des deux familles : sans lui, le mariage est nul"
     ],
-    "explanation": "En France, seul le mariage civil célébré devant l'officier d'état civil (le maire ou un adjoint) a une valeur juridique. Le mariage religieux n'a aucune valeur légale. Le mariage civil peut précéder ou suivre une cérémonie religieuse, mais il est indispensable.",
+    "explanation": "En France, seul le mariage civil a une valeur légale. Il est célébré à la mairie par l'officier d'état civil, c'est-à-dire le maire ou un adjoint. Le mariage religieux n'a aucune valeur légale. Il peut avoir lieu seulement après le mariage civil : il est interdit de le célébrer avant.",
     "answers": [
       "Il doit être célébré à la mairie : le mariage religieux seul n'a pas de valeur légale"
     ],
     "source": {
-      "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/la-declaration-de-mariage/",
-      "label": "formation-civique.interieur.gouv.fr"
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F930",
+      "label": "service-public.fr"
     }
   },
   {
@@ -4676,7 +4676,7 @@
       "Au moment du premier anniversaire de l'enfant",
       "Uniquement si les parents sont mariés"
     ],
-    "explanation": "Tout enfant né en France doit être déclaré à la mairie (service d'état civil) du lieu de naissance dans un délai de 5 jours suivant la naissance. Cette déclaration est obligatoire pour établir l'acte de naissance, qui est la base de tous les autres documents d'identité.",
+    "explanation": "Vous devez déclarer la naissance à la mairie du lieu de naissance, dans les 5 jours qui suivent. Cette déclaration est obligatoire. Elle permet d'établir l'acte de naissance. Cet acte sert de base à tous les autres documents d'identité.",
     "answers": [
       "Dans les 5 jours suivant la naissance"
     ],
@@ -4703,7 +4703,7 @@
       "Autorisé pour les récoltes saisonnières : c'est une exception agricole",
       "Légal uniquement entre membres d'une même famille : c'est une aide privée"
     ],
-    "explanation": "Le travail non déclaré est illégal quelle que soit la situation. Pour le salarié : aucun droit ouvert (pas d'assurance maladie, pas de retraite, pas d'indemnités chômage). Pour l'employeur : redressements URSSAF, amendes et poursuites pénales pouvant aller jusqu'à 3 ans d'emprisonnement et 45 000€ d'amende.",
+    "explanation": "Le travail non déclaré est toujours illégal. Le salarié perd ses droits sociaux : ni assurance maladie, ni retraite, ni indemnités de chômage. L'employeur doit payer à l'URSSAF, l'organisme qui collecte les cotisations sociales, les cotisations non versées. Il paie aussi des amendes. Il risque des poursuites pénales : jusqu'à 3 ans de prison et 45 000 € d'amende.",
     "answers": [
       "Illégal : il prive le salarié de ses droits et expose l'employeur à des sanctions"
     ],
@@ -4729,7 +4729,7 @@
       "Il doit calculer le salaire en fonction de l'âge du salarié uniquement",
       "Il peut proposer un salaire en nature (logement) plutôt qu'en argent"
     ],
-    "explanation": "En France, tout employeur est tenu de respecter le SMIC (Salaire Minimum Interprofessionnel de Croissance). Il ne peut pas proposer une rémunération inférieure à ce seuil légal. Des conventions collectives peuvent prévoir des salaires minimaux plus élevés selon les secteurs d'activité.",
+    "explanation": "Un employeur doit respecter le SMIC, le salaire minimum légal. Il ne peut pas proposer un salaire plus bas. SMIC veut dire Salaire Minimum Interprofessionnel de Croissance. Les conventions collectives, accords propres à un secteur d'activité, peuvent prévoir des salaires minimaux plus élevés.",
     "answers": [
       "Il ne peut pas proposer un salaire inférieur au SMIC (salaire minimum légal)"
     ],
@@ -4760,7 +4760,7 @@
       "Le Salaire Moyen Interprofessionnel de Croissance : le salaire moyen versé en France",
       "Le Système Minimum d'Indemnisation du Chômage : l'aide versée aux chômeurs de longue durée"
     ],
-    "explanation": "Le SMIC est le Salaire Minimum Interprofessionnel de Croissance, le salaire horaire minimum légal en France. Aucun employeur ne peut rémunérer un salarié en dessous de ce seuil. Il est revalorisé chaque année au 1er janvier, et aussi en cours d'année si les prix augmentent d'au moins 2 %.",
+    "explanation": "Le SMIC est le Salaire Minimum Interprofessionnel de Croissance. C'est le salaire horaire minimum légal en France. Aucun employeur ne peut payer un salarié moins que ce montant. Il augmente chaque année au 1er janvier, et aussi en cours d'année si les prix montent d'au moins 2 %.",
     "answers": [
       "Le Salaire Minimum Interprofessionnel de Croissance : le salaire minimum légal en France"
     ],
@@ -4790,7 +4790,7 @@
       "Obtenir d'abord un logement social avant de chercher du travail",
       "Contacter l'ambassade de son pays d'origine pour obtenir des conseils"
     ],
-    "explanation": "Pour chercher un emploi en France, la première démarche est de s'inscrire à France Travail (nouveau nom de Pôle Emploi depuis 2024). Cet organisme public propose un accompagnement personnalisé, l'accès aux offres d'emploi, des formations, et peut verser des allocations chômage (ARE) aux personnes éligibles.",
+    "explanation": "Pour chercher un emploi, la première démarche est de vous inscrire à France Travail. C'est le nouveau nom de Pôle Emploi depuis 2024. Cet organisme public vous accompagne et vous donne accès aux offres d'emploi et aux formations. Il peut verser des allocations chômage (ARE) aux personnes qui y ont droit.",
     "answers": [
       "S'inscrire à France Travail pour bénéficier d'un accompagnement"
     ],
@@ -4820,7 +4820,7 @@
       "36 heures par semaine",
       "45 heures par semaine"
     ],
-    "explanation": "La durée légale du travail est de 35 heures par semaine en France depuis la loi Aubry de 2000. Les heures travaillées au-delà sont des heures supplémentaires, majorées de 25% pour les 8 premières heures, puis de 50% au-delà. Des dérogations sectorielles peuvent s'appliquer.",
+    "explanation": "La durée légale du travail est de 35 heures par semaine en France, depuis la loi Aubry de 2000. Les heures faites au-delà sont des heures supplémentaires. Elles sont payées 25 % de plus pour les 8 premières, puis 50 % de plus. Certains secteurs peuvent avoir des règles différentes.",
     "answers": [
       "35 heures par semaine"
     ],
@@ -4846,7 +4846,7 @@
       "Les familles de trois enfants ou plus, pour les allocations familiales et les places en crèche",
       "Les élèves du lycée, pour l'inscription au baccalauréat et les bourses de lycée"
     ],
-    "explanation": "France Travail accompagne toute personne à la recherche d'un emploi : aide à la rédaction de CV et lettres de motivation, accès aux offres d'emploi, formations, et versement des allocations chômage (ARE) aux personnes ayant cotisé suffisamment et ayant perdu involontairement leur emploi.",
+    "explanation": "France Travail aide toute personne qui cherche un emploi. Il aide à écrire un CV et une lettre de motivation. Il donne accès aux offres d'emploi et aux formations. Il verse aussi l'allocation chômage (ARE) aux personnes qui ont assez cotisé et ont perdu leur emploi sans l'avoir choisi.",
     "answers": [
       "Les personnes à la recherche d'un emploi, pour l'accompagnement et les allocations chômage"
     ],
@@ -4874,7 +4874,7 @@
       "Dans les zones franches urbaines désignées par l'État",
       "Seulement si elle est ressortissante d'un pays de l'UE"
     ],
-    "explanation": "Toute personne étrangère résidant légalement en France peut créer son entreprise dans les mêmes conditions qu'un Français. La liberté d'entreprendre est garantie par la loi indépendamment de la nationalité, à condition d'être en situation régulière sur le territoire.",
+    "explanation": "Une personne étrangère qui vit légalement en France peut créer son entreprise, dans les mêmes conditions qu'un Français. La loi garantit la liberté d'entreprendre, quelle que soit la nationalité. Il faut seulement être en situation régulière sur le territoire.",
     "answers": [
       "Dans les mêmes conditions qu'un citoyen français"
     ],
@@ -4903,7 +4903,7 @@
       "Oui, mais seulement dans les secteurs à prédominance féminine",
       "Non, sans diplôme de gestion, une femme ne peut pas diriger"
     ],
-    "explanation": "En France, l'égalité entre hommes et femmes est un principe constitutionnel (article 1er de la Constitution). Une femme a exactement les mêmes droits qu'un homme pour créer, gérer et diriger une entreprise, quelle que soit sa forme juridique. Toute discrimination est illégale et passible de sanctions.",
+    "explanation": "Oui, une femme a exactement les mêmes droits qu'un homme pour créer une entreprise. L'égalité entre les femmes et les hommes est un principe de la Constitution (article 1er). Elle peut aussi gérer et diriger une entreprise, quel que soit son type. Toute discrimination est illégale et punie.",
     "answers": [
       "Oui, elle a exactement les mêmes droits qu'un homme pour entreprendre"
     ],
@@ -4930,7 +4930,7 @@
       "16 ans uniquement en apprentissage",
       "14 ans pour les emplois agricoles uniquement"
     ],
-    "explanation": "En France, on peut travailler dès 16 ans, avec l'autorisation de son représentant légal (sauf pour un mineur émancipé). À 14 et 15 ans, un travail léger est possible seulement pendant les vacances scolaires, avec l'accord de l'inspection du travail. Des règles protègent les mineurs : pas de travail de nuit ni de travaux dangereux, durée du travail limitée.",
+    "explanation": "En règle générale, on peut travailler dès 16 ans, avec l'autorisation de son représentant légal. Un mineur émancipé n'en a pas besoin. À 14 et 15 ans, un travail léger est possible, seulement pendant les vacances scolaires. Il faut l'accord de l'inspection du travail. Les mineurs ne peuvent pas travailler la nuit ni faire de travaux dangereux. Leur durée de travail est limitée.",
     "answers": [
       "16 ans en règle générale"
     ],
@@ -4960,7 +4960,7 @@
       "L'Agence régionale de santé (ARS)",
       "La Caisse d'allocations familiales (CAF)"
     ],
-    "explanation": "C'est auprès de la Caisse primaire d'assurance maladie (CPAM), qui fait partie de la Sécurité sociale, qu'il faut demander le remboursement des frais de santé. Lors d'une consultation, le professionnel de santé lui transmet une feuille de soins électronique, ce qui enclenche le remboursement.",
+    "explanation": "Vous demandez le remboursement de vos frais de santé à la Caisse primaire d'assurance maladie (CPAM). Elle fait partie de la Sécurité sociale. Pendant la consultation, le professionnel de santé lui envoie une feuille de soins électronique. Cela déclenche le remboursement.",
     "answers": [
       "La Caisse primaire d'assurance maladie (CPAM)"
     ],
@@ -4986,7 +4986,7 @@
       "Un numéro de téléphone pour signaler des pannes d'électricité ou de gaz dans son logement",
       "Un numéro de téléphone permettant de contacter le gouvernement en cas de problème administratif"
     ],
-    "explanation": "Un numéro d'urgence est un numéro court, gratuit et joignable 24 h/24 et 7 j/7, qui permet d'appeler rapidement les secours (SAMU, police, pompiers) en cas de danger. Le 112 est le numéro d'urgence européen ; le 114 est réservé aux personnes sourdes ou malentendantes.",
+    "explanation": "Un numéro d'urgence est un numéro court et gratuit, joignable 24 heures sur 24 et 7 jours sur 7. Il permet d'appeler rapidement les secours (SAMU, police, pompiers) en cas de danger. Le 112 est le numéro d'urgence européen. Le 114 est réservé aux personnes sourdes ou malentendantes.",
     "answers": [
       "Un numéro de téléphone gratuit permettant d'appeler rapidement les secours en cas de danger"
     ],
@@ -5013,7 +5013,7 @@
       "Tous les soins sont entièrement gratuits pour tout le monde (consultations, ou médicaments)",
       "Une mutuelle est nécessaire pour être remboursé (contrat privé, ou entreprise)"
     ],
-    "explanation": "La protection universelle maladie (PUMa) prend en charge les frais de santé de toute personne qui travaille ou réside en France de manière stable et régulière. Les étrangers en situation irrégulière qui vivent en France depuis plus de 3 mois peuvent, sous conditions de ressources, bénéficier de l'aide médicale de l'État (AME). La Complémentaire santé solidaire (C2S) aide les personnes aux revenus modestes.",
+    "explanation": "La PUMa (protection universelle maladie) prend en charge les frais de santé. Elle concerne toute personne qui travaille ou réside en France de façon stable et régulière. Un étranger en situation irrégulière, présent depuis plus de 3 mois, peut avoir l'AME (aide médicale de l'État). Cela dépend de ses ressources. La C2S (Complémentaire santé solidaire) aide les personnes aux revenus modestes.",
     "answers": [
       "Toute personne résidant en France peut être couverte (PUMa, ou AME en situation irrégulière)"
     ],
@@ -5040,7 +5040,7 @@
       "À un service de télémédecine",
       "Au service d'un CHU"
     ],
-    "explanation": "Le médecin traitant est le premier interlocuteur à consulter pour un problème de santé courant. On le choisit et on le déclare. Il coordonne le parcours de soins et oriente vers des spécialistes si nécessaire. Sans passer par lui (sauf urgence ou spécialistes en accès direct), les consultations sont moins bien remboursées.",
+    "explanation": "Pour un problème de santé qui n'est pas urgent, consultez d'abord votre médecin traitant. Vous le choisissez et vous le déclarez. Il coordonne vos soins et vous envoie chez un spécialiste si besoin. Sans passer par lui, vous êtes moins bien remboursé, sauf en cas d'urgence ou pour les spécialistes en accès direct.",
     "answers": [
       "À son médecin traitant déclaré"
     ],
@@ -5068,7 +5068,7 @@
       "Effectuer des opérations chirurgicales lourdes, anesthésier et opérer au bloc",
       "Gérer les maisons de retraite, fixer leurs tarifs et choisir leurs résidents"
     ],
-    "explanation": "Le médecin traitant joue un rôle central dans le système de santé français. Il assure le suivi médical global de ses patients, prescrit les traitements, effectue les actes médicaux courants, oriente vers les spécialistes appropriés et coordonne le parcours de soins pour garantir une prise en charge cohérente.",
+    "explanation": "Le médecin traitant suit la santé de ses patients dans son ensemble. Il prescrit les traitements, fait les actes médicaux courants et envoie vers les spécialistes adaptés. Il coordonne ainsi le parcours de soins. Grâce à lui, la prise en charge reste cohérente. Il a un rôle central dans le système de santé français.",
     "answers": [
       "Suivre ses patients, les orienter vers des spécialistes et coordonner leurs soins"
     ],
@@ -5096,7 +5096,7 @@
       "Uniquement si le médecin traitant l'a recommandé",
       "Pour tout symptôme de moins de 24 heures"
     ],
-    "explanation": "Les services d'urgence des hôpitaux sont réservés aux détresses et urgences les plus graves : danger vital, blessure grave qui nécessite une prise en charge immédiate. Sans danger vital (forte fièvre, douleurs), on peut appeler SOS Médecins (3624) ; en cas de danger vital, on appelle le SAMU.",
+    "explanation": "Les urgences de l'hôpital sont réservées aux cas les plus graves. Il s'agit d'un danger vital ou d'une blessure grave à soigner tout de suite. Sans danger vital (forte fièvre, douleurs), vous pouvez appeler SOS Médecins (3624). En cas de danger vital, appelez le SAMU.",
     "answers": [
       "En cas de danger vital ou de blessure grave à soigner sans attendre"
     ],
@@ -5123,7 +5123,7 @@
       "Permettre de voyager dans tous les pays sans formalités",
       "Remplacer le suivi régulier par le médecin traitant"
     ],
-    "explanation": "Les vaccinations obligatoires visent à protéger chaque individu contre des maladies graves (diphtérie, tétanos, polio…) et à atteindre l'immunité collective. En vaccinant suffisamment de personnes, on protège aussi ceux qui ne peuvent pas être vaccinés (nourrissons, immunodéprimés).",
+    "explanation": "Les vaccinations obligatoires protègent chaque personne contre des maladies graves, comme la diphtérie, le tétanos ou la polio. Quand assez de personnes sont vaccinées, toute la population est protégée : c'est l'immunité collective. Elle protège aussi ceux qui ne peuvent pas être vaccinés, comme les nourrissons et les personnes aux défenses immunitaires faibles.",
     "answers": [
       "Protéger chacun et toute la population contre des maladies graves"
     ],
@@ -5152,7 +5152,7 @@
       "À prouver son identité auprès des administrations",
       "À bénéficier de réductions dans les transports en commun"
     ],
-    "explanation": "La carte Vitale prouve que vous avez des droits à l'Assurance maladie. Le professionnel de santé l'insère dans son lecteur et transmet une feuille de soins électronique, ce qui permet un remboursement rapide, sans papier à envoyer. Ce n'est pas une carte de paiement, mais elle permet de bénéficier du tiers payant.",
+    "explanation": "La carte Vitale prouve que vous avez des droits à l'Assurance maladie. Le professionnel de santé la lit avec son lecteur et envoie une feuille de soins électronique. Vous êtes remboursé vite, sans papier à envoyer. Ce n'est pas une carte de paiement, mais elle permet le tiers payant (ne pas avancer les frais).",
     "answers": [
       "À prouver ses droits à l'Assurance maladie pour être remboursé plus vite"
     ],
@@ -5182,7 +5182,7 @@
       "À financer uniquement les cures thermales de ses adhérents",
       "À payer uniquement les frais de transport en ambulance"
     ],
-    "explanation": "La mutuelle (ou complémentaire santé) complète la prise en charge de base de l'Assurance maladie : elle rembourse tout ou partie de ce qui reste à payer (soins, médicaments, dentaire, optique…), selon la formule choisie. Elle n'est pas obligatoire mais recommandée. Tout employeur du secteur privé doit en proposer une à ses salariés.",
+    "explanation": "Une mutuelle santé (ou complémentaire santé) complète les remboursements de l'Assurance maladie. Elle rembourse tout ou partie de ce qu'il vous reste à payer : soins, médicaments, dentaire, optique. Cela dépend de la formule choisie. Elle n'est pas obligatoire, mais elle est recommandée. Tout employeur du privé doit en proposer une à ses salariés.",
     "answers": [
       "À compléter les remboursements de l'Assurance maladie"
     ],
@@ -5212,7 +5212,7 @@
       "18 ans pour les non-francophones",
       "14 ans si l'enfant travaille en apprentissage"
     ],
-    "explanation": "L'école est obligatoire de 3 à 16 ans pour tous les enfants qui vivent en France, quelle que soit leur nationalité. Après 16 ans, l'école n'est plus obligatoire, mais tous les jeunes peuvent poursuivre leurs études ou entrer en apprentissage.",
+    "explanation": "L'école est obligatoire de 3 à 16 ans pour tous les enfants qui vivent en France. La nationalité ne change rien. Après 16 ans, elle n'est plus obligatoire. Tous les jeunes peuvent alors poursuivre leurs études ou entrer en apprentissage.",
     "answers": [
       "16 ans"
     ],
@@ -5240,7 +5240,7 @@
       "De choisir les amis de son enfant, pour le protéger de tout danger",
       "D'autoriser les enseignants à punir physiquement son enfant, en cas de faute"
     ],
-    "explanation": "L'autorité parentale est l'ensemble des droits et devoirs des parents envers leur enfant mineur. Elle prévoit l'obligation de subvenir à ses besoins (nourriture, logement, santé), de le scolariser, de l'éduquer dans le respect des lois et des autres, et de protéger sa sécurité physique et morale.",
+    "explanation": "L'autorité parentale, ce sont les droits et les devoirs des parents envers leur enfant mineur. Les parents doivent le scolariser et l'éduquer dans le respect des lois et des autres. Ils doivent aussi protéger sa sécurité physique et morale. Enfin, ils doivent subvenir à ses besoins : nourriture, logement, santé.",
     "answers": [
       "De le scolariser, de veiller à sa santé et à sa sécurité, et de l'éduquer"
     ],
@@ -5265,7 +5265,7 @@
       "Pour les enfants de 3 à 16 ans en situation régulière, français ou étrangers",
       "Pour les enfants de 3 à 16 ans inscrits dans l'enseignement public, français ou étrangers"
     ],
-    "explanation": "L'école est obligatoire pour TOUS les enfants qui vivent en France, de 3 à 16 ans, sans distinction de nationalité ni de situation administrative des parents. C'est à la fois un droit et une obligation. Les enfants vont dans une école publique ou privée ; l'instruction en famille n'est possible qu'à titre exceptionnel, avec une autorisation.",
+    "explanation": "L'école est obligatoire pour tous les enfants qui vivent en France, de 3 à 16 ans. La nationalité et la situation administrative des parents ne changent rien. C'est un droit et une obligation. L'enfant va dans une école publique ou privée. L'instruction en famille est possible seulement à titre exceptionnel, avec une autorisation.",
     "answers": [
       "Pour tous les enfants de 3 à 16 ans vivant en France, Français ou étrangers"
     ],
@@ -5292,7 +5292,7 @@
       "Le BEPC (Brevet d'études du premier cycle)",
       "Le DUT (Diplôme universitaire de technologie)"
     ],
-    "explanation": "Le baccalauréat (le 'bac') sanctionne la fin des études secondaires en classe de Terminale (lycée). Créé par Napoléon en 1808, il permet d'accéder à l'enseignement supérieur : université, BTS, IUT, classes préparatoires aux grandes écoles, et écoles spécialisées.",
+    "explanation": "Le baccalauréat, ou « bac », est le diplôme de la fin du lycée. On le passe en classe de Terminale. Napoléon l'a créé en 1808. Il permet d'entrer dans l'enseignement supérieur. Par exemple : université, BTS (brevet de technicien supérieur) ou IUT (institut universitaire de technologie). Cela inclut aussi les classes préparatoires aux grandes écoles et les écoles spécialisées.",
     "answers": [
       "Le baccalauréat (général et technologique ou professionnel)"
     ],
@@ -5317,7 +5317,7 @@
       "À l'université (Licence, 11-14 ans), puis au collège (4e à 3e, 14-16 ans)",
       "En école de métiers (apprentissage, 11-14 ans), puis au lycée (1re à Terminale, 14-16 ans)"
     ],
-    "explanation": "Après l'école élémentaire (CP à CM2, 6-11 ans), les élèves vont au collège (6e à 3e, 11-15 ans, sanctionné par le brevet des collèges), puis au lycée (2nde à Terminale, 15-18 ans, sanctionné par le baccalauréat). Il existe des lycées généraux, technologiques et professionnels.",
+    "explanation": "Après l'école élémentaire (du CP au CM2, de 6 à 11 ans), les élèves vont au collège. Le collège va de la 6e à la 3e (11 à 15 ans) et se termine par le brevet. Puis vient le lycée, de la 2nde à la Terminale (15 à 18 ans). Il se termine par le baccalauréat. Il existe des lycées généraux, technologiques et professionnels.",
     "answers": [
       "Au collège (6e à 3e, 11-15 ans), puis au lycée (2nde à Terminale, 15-18 ans)"
     ],
@@ -5344,7 +5344,7 @@
       "Pour les enfants inscrits par leurs parents dans une école publique, français ou étrangers",
       "Pour les enfants en bonne santé, qu'ils soient français ou étrangers"
     ],
-    "explanation": "L'obligation scolaire s'applique à TOUS les enfants résidant en France, y compris ceux de familles étrangères quelle que soit leur situation administrative. C'est un droit fondamental. Les enfants sans papiers ont le même droit à l'éducation que les enfants français.",
+    "explanation": "L'école est obligatoire pour tous les enfants qui vivent en France, y compris les enfants de familles étrangères. Leur situation administrative ne change rien. C'est un droit fondamental. Les enfants sans papiers ont le même droit à l'éducation que les enfants français.",
     "answers": [
       "Pour tous les enfants vivant en France, y compris les enfants étrangers"
     ],
@@ -5372,7 +5372,7 @@
       "Peut décider lui-même à partir de 12 ans de ne plus aller à l'école ; c'est son droit",
       "N'est pas obligé d'assister aux cours de sport ou d'arts plastiques ; ils sont facultatifs"
     ],
-    "explanation": "Une fois inscrit à l'école, l'enfant est obligé d'y assister régulièrement. Les absences doivent être justifiées par les parents (maladie, etc.). Des absences injustifiées répétées exposent les parents à un signalement aux autorités et, en cas de persistance, à des sanctions pénales (obligation scolaire).",
+    "explanation": "Un enfant inscrit à l'école doit y aller régulièrement. Les parents doivent justifier ses absences, par exemple en cas de maladie. Des absences répétées et non justifiées sont signalées aux autorités. Si elles continuent, les parents risquent des sanctions pénales, car l'école est obligatoire.",
     "answers": [
       "Doit y assister régulièrement ; les absences injustifiées exposent les parents à des sanctions"
     ],
@@ -5398,7 +5398,7 @@
       "Peuvent être dispensés d'école jusqu'à ce qu'ils parlent français",
       "Sont regroupés dans des écoles réservées aux étrangers"
     ],
-    "explanation": "Les enfants allophones (qui parlent peu ou pas le français) vont à l'école comme les autres. À leur arrivée, un test de positionnement évalue leur niveau et peut les orienter vers une UPE2A (Unité pédagogique pour élèves allophones arrivants), où ils suivent des cours adaptés. Une fois le français maîtrisé, ils suivent les mêmes cours que les autres élèves.",
+    "explanation": "Les enfants qui parlent peu ou pas français (on les appelle « allophones ») vont à l'école comme les autres. À leur arrivée, un test évalue leur niveau. Ils peuvent ensuite suivre des cours adaptés dans une UPE2A, une unité pédagogique pour élèves allophones arrivants. Quand ils maîtrisent le français, ils suivent les mêmes cours que les autres.",
     "answers": [
       "Peuvent suivre des cours adaptés pour apprendre la langue"
     ],
@@ -5422,7 +5422,7 @@
       "Le 115 (hébergement d'urgence)",
       "Le 3114 (numéro national de prévention du suicide)"
     ],
-    "explanation": "Le 15 est le numéro du SAMU, à appeler pour toute urgence médicale grave. Les opérateurs guident les gestes à effectuer en attendant les secours. Le 112 est également valable, c'est le numéro d'urgence européen.",
+    "explanation": "Le 15 est le numéro du SAMU, pour toute urgence médicale grave. Les opérateurs vous guident pour les gestes à faire en attendant les secours. Le 112, numéro d'urgence européen, est aussi valable.",
     "answers": [
       "Le 15 (SAMU)"
     ],
@@ -5446,7 +5446,7 @@
       "Rester dans l'appartement, ouvrir les fenêtres en grand, puis appeler le 15",
       "Ouvrir toutes les portes pour aérer, récupérer ses affaires, puis appeler le 17"
     ],
-    "explanation": "Si le feu est chez vous, sortez en fermant la porte derrière vous (sans la verrouiller) pour ralentir les flammes et les fumées, ne prenez pas l'ascenseur, puis appelez le 18 (ou le 112) une fois en sécurité. Si le feu est ailleurs dans l'immeuble et que la fumée envahit le couloir, il vaut mieux rester chez soi, porte fermée.",
+    "explanation": "Si le feu est chez vous, sortez et fermez la porte derrière vous, sans la verrouiller. Cela ralentit les flammes et les fumées. Ne prenez pas l'ascenseur. Une fois en sécurité, appelez le 18 (ou le 112). Si le feu est ailleurs dans l'immeuble et que la fumée envahit le couloir, restez chez vous, porte fermée.",
     "answers": [
       "Sortir en fermant la porte derrière soi, sans prendre l'ascenseur, puis appeler le 18"
     ],
@@ -5470,7 +5470,7 @@
       "Garder l'argent et déposer le reste à la poubelle",
       "Le laisser par terre pour que son propriétaire le retrouve"
     ],
-    "explanation": "Conserver un objet trouvé qui ne vous appartient pas est illégal (c'est de l'appropriation). La loi impose de le remettre aux autorités (commissariat ou mairie), qui tenteront de retrouver le propriétaire.",
+    "explanation": "Garder un objet trouvé qui ne vous appartient pas est illégal : c'est une appropriation. La loi impose de le remettre aux autorités, au commissariat ou à la mairie. Elles essaieront de retrouver le propriétaire.",
     "answers": [
       "Le déposer au commissariat ou à la mairie la plus proche"
     ]
@@ -5490,7 +5490,7 @@
       "Lui demander de retirer son signe religieux avant d'entrer",
       "Appeler la police, car les signes religieux sont interdits dans tous les lieux publics"
     ],
-    "explanation": "La laïcité s'impose aux agents du service public et dans les établissements scolaires publics. Dans un commerce privé, refuser de servir un client en raison de sa religion est une discrimination illégale.",
+    "explanation": "Il faut servir ce client normalement. La laïcité s'applique aux agents du service public et dans les écoles publiques, pas aux clients d'un commerce privé. Refuser de servir un client à cause de sa religion est une discrimination illégale.",
     "answers": [
       "Le servir normalement, car la laïcité ne s'impose pas aux clients dans les commerces privés"
     ],
@@ -5514,7 +5514,7 @@
       "Le laisser seul à la maison si vous devez travailler",
       "L'absenter toute la semaine sans justificatif si c'est ponctuel"
     ],
-    "explanation": "L'instruction est obligatoire. En cas d'absence, les parents préviennent l'école au plus vite en donnant le motif, puis justifient l'absence ; un certificat médical n'est demandé qu'en cas de maladie contagieuse. Un enfant de 7 ans ne peut pas être laissé seul à domicile.",
+    "explanation": "L'instruction est obligatoire. Quand votre enfant est absent, prévenez l'école au plus vite en donnant le motif, puis justifiez l'absence. Un certificat médical n'est demandé qu'en cas de maladie contagieuse. Un enfant de 7 ans ne peut pas être laissé seul à la maison.",
     "answers": [
       "Prévenir l'école au plus tôt et justifier l'absence"
     ],
@@ -5539,7 +5539,7 @@
       "S'inscrire auprès de la mairie de sa commune",
       "Déposer une demande auprès de la préfecture"
     ],
-    "explanation": "France Travail est l'organisme public qui accompagne les demandeurs d'emploi et gère les allocations chômage. L'inscription doit être faite rapidement après la perte d'emploi pour ouvrir les droits.",
+    "explanation": "Après la perte de votre emploi, inscrivez-vous vite à France Travail. C'est l'organisme public qui accompagne les demandeurs d'emploi et gère les allocations chômage. Il faut vous inscrire rapidement après la perte de l'emploi pour ouvrir vos droits.",
     "answers": [
       "S'inscrire à France Travail dès que possible"
     ],
@@ -5564,7 +5564,7 @@
       "Le SAMU (15)",
       "Un spécialiste sans ordonnance"
     ],
-    "explanation": "Le médecin traitant est le premier recours pour les problèmes de santé non urgents. Les urgences sont réservées aux situations graves. Passer d'abord par le médecin traitant permet aussi de mieux orienter vers un spécialiste si besoin.",
+    "explanation": "Pour un problème de santé qui n'est pas urgent, comme une fièvre, voyez d'abord votre médecin traitant. Les urgences sont réservées aux situations graves. Passer d'abord par le médecin traitant permet aussi de mieux vous orienter vers un spécialiste, si besoin.",
     "answers": [
       "Votre médecin traitant"
     ],
@@ -5588,7 +5588,7 @@
       "Dans les 3 mois suivant la naissance",
       "Avant la fin de l'année civile"
     ],
-    "explanation": "La déclaration de naissance est obligatoire dans les 5 jours suivant l'accouchement, à la mairie du lieu de naissance. Elle permet d'établir l'acte de naissance, premier document de l'état civil.",
+    "explanation": "Vous devez déclarer la naissance dans les 5 jours qui suivent l'accouchement, à la mairie du lieu de naissance. Cette déclaration est obligatoire. Elle permet d'établir l'acte de naissance, le premier document de l'état civil.",
     "answers": [
       "Dans les 5 jours suivant la naissance"
     ],
@@ -5613,7 +5613,7 @@
       "Le blocage de votre compte bancaire : gel des avoirs, fermeture du compte",
       "Une taxe spéciale sur le salaire reçu : majoration, intérêts de retard"
     ],
-    "explanation": "Le travail non déclaré est interdit. Le salarié non déclaré ne cotise ni pour le chômage ni pour sa retraite, n'est pas couvert par la Sécurité sociale en cas de maladie ou d'accident du travail et n'a pas de congés payés. S'il touche des aides sociales, il risque de devoir les rembourser ou de payer une amende. L'employeur encourt jusqu'à 3 ans de prison et 45 000 € d'amende.",
+    "explanation": "Le travail non déclaré est interdit. Vous perdez vos droits sociaux : vous ne cotisez ni pour le chômage ni pour la retraite. En cas de maladie ou d'accident du travail, la Sécurité sociale ne vous couvre pas. Vous n'avez pas de congés payés. Si vous touchez des aides sociales, vous risquez de les rembourser ou de payer une amende. L'employeur risque jusqu'à 3 ans de prison et 45 000 € d'amende.",
     "answers": [
       "La perte de vos droits sociaux : retraite, chômage, assurance maladie"
     ],
@@ -5638,7 +5638,7 @@
       "Appeler le 17 pour faire arrêter votre employeur immédiatement",
       "Cesser de travailler sans préavis ni démarche"
     ],
-    "explanation": "Le Conseil de prud'hommes est la juridiction compétente pour les litiges entre salariés et employeurs. Le non-paiement du salaire est une faute grave. Des associations et syndicats peuvent également aider dans ces démarches.",
+    "explanation": "Pour réclamer un salaire impayé, vous pouvez saisir le Conseil de prud'hommes. C'est la juridiction, c'est-à-dire le tribunal, qui règle les litiges entre salariés et employeurs. Ne pas payer le salaire est une faute grave. Des associations et des syndicats peuvent aussi vous aider dans ces démarches.",
     "answers": [
       "Saisir le Conseil de prud'hommes pour réclamer votre salaire"
     ],
@@ -5663,7 +5663,7 @@
       "Signer un contrat devant des témoins",
       "Se pacser est équivalent au mariage sur le plan légal"
     ],
-    "explanation": "Seul le mariage civil célébré à la mairie a une valeur juridique en France. Le mariage religieux peut ensuite avoir lieu mais n'est pas reconnu par l'État. Le PACS est un autre contrat civil, distinct du mariage.",
+    "explanation": "Seul le mariage civil, célébré à la mairie, a une valeur juridique en France. Le mariage religieux peut avoir lieu ensuite, mais l'État ne le reconnaît pas. Le PACS (pacte civil de solidarité) est un autre contrat civil, différent du mariage.",
     "answers": [
       "Se marier civilement à la mairie"
     ],
@@ -5688,7 +5688,7 @@
       "C'est autorisé, si les sacs sont bien fermés et non odorants",
       "C'est acceptable, la veille du jour de collecte"
     ],
-    "explanation": "Le dépôt sauvage de déchets est une infraction. Chacun est responsable de ses déchets et doit les déposer dans les conteneurs prévus à cet effet. Des amendes peuvent être appliquées par les agents municipaux.",
+    "explanation": "Laisser vos sacs poubelle devant chez un voisin est un dépôt sauvage de déchets. C'est une infraction. Chacun est responsable de ses déchets et doit les mettre dans les conteneurs prévus. Les agents de la commune peuvent donner des amendes.",
     "answers": [
       "C'est un dépôt sauvage, une infraction passible d'amende"
     ],
@@ -5713,7 +5713,7 @@
       "Attendre d'avoir la nationalité française pour pouvoir voir un médecin",
       "Acheter des médicaments en pharmacie sans ordonnance, plutôt que de voir un médecin"
     ],
-    "explanation": "Déclarer un médecin traitant n'est pas obligatoire, mais c'est vivement conseillé : sans médecin traitant déclaré, les consultations sont moins bien remboursées (sauf pour les enfants de moins de 16 ans). On choisit un médecin, souvent un généraliste, et la déclaration se fait au cabinet ou en ligne.",
+    "explanation": "Déclarer un médecin traitant n'est pas obligatoire, mais c'est vivement conseillé. Sans médecin traitant déclaré, les consultations sont moins bien remboursées, sauf pour les enfants de moins de 16 ans. Vous choisissez un médecin, souvent un généraliste. Vous le déclarez à son cabinet ou en ligne.",
     "answers": [
       "Choisir un médecin et le déclarer comme médecin traitant via l'Assurance maladie"
     ],
@@ -5737,7 +5737,7 @@
       "Oui, mais seulement à partir de 4 ans",
       "Non, vous pouvez attendre l'entrée au CP à 6 ans"
     ],
-    "explanation": "Depuis la rentrée 2019, l'instruction est obligatoire dès 3 ans. L'enfant va à l'école, publique ou privée ; l'instruction en famille n'est possible qu'à titre exceptionnel, avec une autorisation.",
+    "explanation": "Oui. Depuis la rentrée 2019, l'instruction est obligatoire dès 3 ans. Votre enfant va à l'école, publique ou privée. L'instruction en famille est possible seulement à titre exceptionnel, avec une autorisation.",
     "answers": [
       "Oui, l'instruction est obligatoire dès 3 ans depuis 2019"
     ],
@@ -5762,7 +5762,7 @@
       "Non, il faut d'abord obtenir la nationalité française",
       "Oui, mais uniquement dans certains secteurs autorisés aux étrangers"
     ],
-    "explanation": "La création d'entreprise en France est ouverte aux étrangers en situation régulière. Certains titres de séjour permettent d'exercer une activité commerciale. Il convient de vérifier les mentions de son titre de séjour.",
+    "explanation": "Oui, un étranger en situation régulière peut créer une entreprise en France. La nationalité française n'est pas exigée. Certains titres de séjour permettent d'exercer une activité commerciale. Vous devez donc vérifier les mentions de votre titre de séjour.",
     "answers": [
       "Oui, la nationalité française n'est pas exigée"
     ],
@@ -5786,7 +5786,7 @@
       "Appeler la police obligatoirement même sans blessé",
       "Régler l'affaire en liquide entre vous sans passer par les assurances"
     ],
-    "explanation": "En cas d'accident sans blessé, les conducteurs remplissent ensemble un constat amiable, que chacun envoie à son assurance, en général dans les 5 jours ouvrés. Sans blessé, appeler la police n'est pas obligatoire : vous pouvez le faire si l'autre conducteur refuse de remplir le constat ou prend la fuite. Quitter les lieux sans constater est un délit de fuite, même sans blessé.",
+    "explanation": "Sans blessé, vous remplissez ensemble un constat amiable. Chacun l'envoie à son assurance, en général dans les 5 jours ouvrés. Appeler la police n'est pas obligatoire. Vous pouvez le faire si l'autre conducteur refuse de remplir le constat ou s'enfuit. Partir sans constater l'accident est un délit de fuite, même sans blessé.",
     "answers": [
       "Remplir ensemble un constat amiable et l'envoyer à votre assurance"
     ],
@@ -5810,7 +5810,7 @@
       "Être majeur et résider en France, quelle que soit la nationalité, aux municipales",
       "Être titulaire d'une carte de résident (10 ans), même pour les municipales"
     ],
-    "explanation": "Pour voter en France, il faut être inscrit sur les listes électorales et être de nationalité française. Les citoyens de l'Union européenne peuvent voter aux élections municipales et européennes, mais pas aux présidentielles ni aux législatives.",
+    "explanation": "Pour voter en France, il faut être inscrit sur les listes électorales. Il faut aussi avoir la nationalité française. Les citoyens de l'Union européenne peuvent voter aux élections municipales et européennes. Ils ne peuvent pas voter aux élections présidentielles ni législatives.",
     "answers": [
       "Être Français et inscrit sur les listes électorales (ou Européen, aux municipales)"
     ],
@@ -5835,7 +5835,7 @@
       "Effectuer les réparations vous-même, puis déduire le montant du loyer sans accord préalable",
       "Quitter le logement sans préavis, puis ne plus payer de loyer ni de charges"
     ],
-    "explanation": "Le propriétaire doit assurer les grosses réparations et l'entretien du logement. Le locataire le met d'abord en demeure par lettre recommandée avec avis de réception ; sans accord 2 mois après, il peut saisir la commission départementale de conciliation ou un conciliateur de justice, puis le juge. Le loyer reste dû pendant ce temps : arrêter de le payer expose à une expulsion.",
+    "explanation": "Le propriétaire doit assurer les grosses réparations et l'entretien du logement. Écrivez-lui d'abord une lettre recommandée avec avis de réception, pour le mettre en demeure d'agir. Sans accord après 2 mois, saisissez la commission départementale de conciliation ou un conciliateur de justice, puis le juge. Continuez à payer le loyer : si vous arrêtez, vous risquez l'expulsion.",
     "answers": [
       "Le mettre en demeure par lettre recommandée, puis saisir la conciliation ou le juge"
     ],
@@ -5859,7 +5859,7 @@
       "Ne pas intervenir (affaire privée) et en parler au voisin le lendemain",
       "Frapper à la porte (pour intervenir) et séparer vous-même les personnes"
     ],
-    "explanation": "Ne pas porter secours à une personne en danger est un délit (non-assistance à personne en danger). Appeler le 17 ou le 15 est le geste approprié. Intervenir soi-même physiquement peut s'avérer dangereux.",
+    "explanation": "Ne pas porter secours à une personne en danger est un délit. Il s'appelle la non-assistance à personne en danger. Appelez donc le 17 (police) ou le 15 (SAMU), selon la situation. Intervenir vous-même peut être dangereux.",
     "answers": [
       "Appeler le 17 (police) ou le 15 (SAMU) selon la situation"
     ],
@@ -7250,7 +7250,7 @@
       "Oui, s'il vous prévient simplement par oral la veille",
       "Non, car ces éléments sont fixés une fois pour toutes à la signature"
     ],
-    "explanation": "Le salaire et la durée du travail sont des éléments essentiels du contrat : l'employeur peut seulement proposer de les modifier, et le salarié doit donner son accord. S'il refuse, l'employeur renonce ou engage un licenciement. Pour un motif économique, le salarié a un mois pour refuser ; passé ce délai, son silence vaut acceptation. Un simple changement des conditions de travail (tâches, certains horaires) peut en revanche être imposé.",
+    "explanation": "Non : le salaire et la durée du travail sont des éléments essentiels du contrat. L'employeur peut seulement proposer de les modifier, et vous devez donner votre accord. Si vous refusez, il renonce ou engage un licenciement. Pour un motif économique, vous avez un mois pour refuser ; ensuite, votre silence vaut acceptation. Il peut en revanche vous imposer un simple changement de conditions de travail (tâches, certains horaires).",
     "answers": [
       "Non, ces éléments essentiels du contrat ne changent qu'avec votre accord"
     ],
@@ -7274,7 +7274,7 @@
       "Contacter la préfecture pour arbitrer le litige",
       "Porter plainte au commissariat"
     ],
-    "explanation": "Avant de saisir le juge, la loi encourage et parfois impose une tentative de règlement amiable (conciliateur de justice, gratuit, ou médiateur). Elle est obligatoire pour les litiges jusqu'à 5 000 € et pour certains conflits de voisinage (bornage, plantations, distances pour installer une clôture, troubles anormaux) : sans elle, la demande au juge est irrecevable.",
+    "explanation": "Avant d'aller devant un juge, essayez de régler le litige à l'amiable. Faites appel à un conciliateur de justice (gratuit) ou à un médiateur. La loi l'encourage, et parfois l'impose. C'est obligatoire pour les litiges jusqu'à 5 000 €. C'est aussi obligatoire pour certains conflits de voisinage : bornage, plantations, distances pour installer une clôture, troubles anormaux. Sans cette démarche, le juge ne peut pas examiner votre demande.",
     "answers": [
       "Tenter une conciliation amiable ou faire appel à un médiateur"
     ],
@@ -7298,7 +7298,7 @@
       "Le principe « Nul n'est censé ignorer la loi »",
       "Le principe « Un dossier, un guichet »"
     ],
-    "explanation": "Selon le principe « Dites-le-nous une fois » (article L113-12 du code des relations entre le public et l'administration), l'administration ne peut pas vous obliger à fournir des informations qu'elle détient déjà ou qu'elle peut obtenir directement auprès d'une autre administration. Vous pouvez le lui signaler plutôt que de renvoyer le document.",
+    "explanation": "Vous pouvez invoquer le principe « Dites-le-nous une fois ». Il est écrit à l'article L113-12 du code des relations entre le public et l'administration. L'administration ne peut pas vous obliger à fournir des informations qu'elle a déjà. Elle ne peut pas non plus exiger celles qu'elle peut obtenir auprès d'une autre administration. Signalez-le-lui plutôt que de renvoyer le document.",
     "answers": [
       "Le principe « Dites-le-nous une fois »"
     ],
@@ -7322,7 +7322,7 @@
       "Contacter la préfecture pour déclarer la perte",
       "Aller aux urgences pour signaler la situation"
     ],
-    "explanation": "La carte Vitale est délivrée par l'Assurance maladie. En cas de perte ou de vol, on le déclare sur son compte ameli ou par téléphone, puis on commande une nouvelle carte. La démarche est gratuite ; en attendant, l'attestation de droits sert de justificatif.",
+    "explanation": "La carte Vitale est délivrée par l'Assurance maladie. En cas de perte ou de vol, déclarez-le sur votre compte ameli ou par téléphone. Commandez ensuite une nouvelle carte. La démarche est gratuite. En attendant, l'attestation de droits sert de justificatif.",
     "answers": [
       "Le signaler à l'Assurance maladie et demander une nouvelle carte"
     ],
@@ -7346,7 +7346,7 @@
       "Crèche collective ou école maternelle, obligatoire pour tous les enfants dès 2 ans",
       "Assistante maternelle ou garde à domicile, car la crèche n'accueille les enfants qu'à 3 ans"
     ],
-    "explanation": "Plusieurs modes de garde existent pour les enfants de moins de 3 ans : crèche collective ou familiale, assistante maternelle agréée, garde à domicile, microcrèche. Des aides financières (CMG, PAJE) de la CAF peuvent compléter le financement.",
+    "explanation": "Pour un enfant de moins de 3 ans, plusieurs modes de garde existent. Ce sont la crèche collective ou familiale, la microcrèche, l'assistante maternelle agréée et la garde à domicile. La CAF (Caisse d'allocations familiales) peut aider à payer. Par exemple, le CMG (complément de libre choix du mode de garde) et la PAJE (prestation d'accueil du jeune enfant).",
     "answers": [
       "Crèche, microcrèche, assistante maternelle agréée ou garde à domicile, avec des aides possibles"
     ],
@@ -7370,7 +7370,7 @@
       "La Banque de France, sur rendez-vous",
       "France Travail"
     ],
-    "explanation": "L'administration fiscale (DGFiP) aide gratuitement à déclarer ses revenus : sur impots.gouv.fr, par téléphone, dans les centres des finances publiques et dans les espaces France Services, où des agents accompagnent les démarches en ligne.",
+    "explanation": "L'administration fiscale (la DGFiP, Direction générale des finances publiques) vous aide gratuitement à déclarer vos revenus. Vous pouvez la contacter sur impots.gouv.fr ou par téléphone. Des agents vous accompagnent aussi dans les centres des finances publiques. Ils le font aussi dans les espaces France Services, pour les démarches en ligne.",
     "answers": [
       "Un centre des finances publiques ou France Services"
     ],
@@ -7587,7 +7587,7 @@
       "Demander l'avis de tous les clients de la file avant de décider",
       "Refuser, car cela pourrait créer un précédent injuste"
     ],
-    "explanation": "Laisser passer quelqu'un qui n'a qu'un article est une pratique courante et courtoise en France. Ce type de geste solidaire fait partie du « vivre ensemble » et des comportements civiques du quotidien.",
+    "explanation": "En France, laisser passer devant soi une personne qui n'a qu'un seul article est un geste de courtoisie courant. Ce geste solidaire fait partie du « vivre ensemble ». C'est un comportement civique du quotidien.",
     "answers": [
       "La laisser passer devant vous, c'est un geste de courtoisie répandu"
     ]
@@ -7607,7 +7607,7 @@
       "Contacter directement le harceleur et sa famille pour régler cela vous-même",
       "Attendre 2 ou 3 mois que cela passe, puis changer votre enfant d'école"
     ],
-    "explanation": "Face au harcèlement scolaire, il faut d'abord alerter l'établissement. Le 3018 est le numéro national, gratuit et anonyme, contre le harcèlement à l'école et le cyberharcèlement. En cas de faits graves, une plainte peut aussi être déposée.",
+    "explanation": "Si votre enfant est harcelé à l'école, alertez d'abord l'établissement. Vous pouvez aussi appeler le 3018. C'est le numéro national contre le harcèlement à l'école et le cyberharcèlement, gratuit et anonyme. En cas de faits graves, vous pouvez aussi porter plainte.",
     "answers": [
       "Prévenir l'établissement scolaire et, si besoin, appeler le 3018"
     ],
@@ -7631,7 +7631,7 @@
       "Au cours de sa 15e année (entrée au lycée)",
       "Au cours de sa 17e année (avant le baccalauréat)"
     ],
-    "explanation": "La visite médicale de la 6e année, au début de la scolarité obligatoire, est faite par un médecin de l'Éducation nationale. D'autres examens existent : un bilan à 3-4 ans par la PMI à l'école maternelle et un dépistage par l'infirmier scolaire dans la 12e année.",
+    "explanation": "La visite médicale obligatoire a lieu pendant la 6e année de l'enfant, au début de la scolarité obligatoire. Un médecin de l'Éducation nationale la fait. Il existe d'autres examens. Le premier est un bilan à 3-4 ans, fait par la PMI (protection maternelle et infantile) à l'école maternelle. Le second est un dépistage par l'infirmier scolaire dans la 12e année.",
     "answers": [
       "Au cours de sa 6e année (grande section ou CP)"
     ],
@@ -7655,7 +7655,7 @@
       "Le propriétaire peut entrer en prévenant 24h à l'avance",
       "Vous ne pouvez rien faire car il est chez lui"
     ],
-    "explanation": "Le logement loué est le domicile du locataire, qui doit pouvoir en profiter paisiblement. Le propriétaire ne peut pas y entrer sans son accord, même en cas d'urgence comme un dégât des eaux. Sinon, le locataire peut porter plainte pour violation de domicile (jusqu'à 3 ans de prison et 45 000 € d'amende).",
+    "explanation": "Le logement loué est le domicile du locataire. Il doit pouvoir en profiter paisiblement. Le propriétaire ne peut donc pas y entrer sans votre accord. C'est vrai même avec un double des clés, et même en cas d'urgence comme un dégât des eaux. Sinon, vous pouvez porter plainte pour violation de domicile : jusqu'à 3 ans de prison et 45 000 € d'amende.",
     "answers": [
       "Il ne peut pas entrer sans votre accord, même s'il a un double des clés"
     ],
@@ -7777,7 +7777,7 @@
       "Oui, mais uniquement après 3 ans de résidence légale en France",
       "Oui, mais seulement si les deux parents travaillent"
     ],
-    "explanation": "La cantine n'est pas obligatoire, mais lorsqu'elle existe, son accès est un droit pour tous les enfants scolarisés, sans discrimination liée à leur situation ou à celle de leur famille (article L131-13 du code de l'éducation). Il est par exemple illégal de la réserver aux enfants dont les parents travaillent.",
+    "explanation": "Quand une cantine existe, tous les élèves ont le droit d'y manger. La cantine n'est pas obligatoire. Mais on ne peut pas exclure un enfant à cause de sa situation ou de celle de sa famille. C'est écrit à l'article L131-13 du code de l'éducation. Par exemple, la réserver aux enfants dont les parents travaillent est illégal.",
     "answers": [
       "Oui, quand la cantine existe, son accès est un droit pour tous les élèves"
     ],
@@ -7827,7 +7827,7 @@
       "Le Journal officiel de la République française",
       "La charte de votre association de quartier"
     ],
-    "explanation": "Le Livret du citoyen, document officiel du ministère de l'Intérieur (nouvelle version de juillet 2026), présente l'histoire, la culture et la société françaises ainsi que les principes et valeurs de la République. Il est destiné aux candidats à la naturalisation et consultable en ligne.",
+    "explanation": "Le Livret du citoyen est un document officiel du ministère de l'Intérieur. Il présente l'histoire, la culture et la société françaises. Il présente aussi les principes et valeurs de la République. Sa nouvelle version date de juillet 2026. Il est destiné aux candidats à la naturalisation et se consulte en ligne.",
     "answers": [
       "Le Livret du citoyen"
     ],
@@ -11652,7 +11652,7 @@
       "L'union libre, après trois ans de vie commune",
       "Le mariage signé devant un notaire"
     ],
-    "explanation": "Le mariage civil est le seul mariage reconnu en France. Il est célébré à la mairie, devant un officier d'état civil. Une cérémonie religieuse peut avoir lieu ensuite, mais seulement après le mariage civil, et elle n'a pas de valeur légale.",
+    "explanation": "Seul le mariage civil est reconnu en France. Il est célébré à la mairie, devant un officier d'état civil. Une cérémonie religieuse peut avoir lieu ensuite, mais seulement après le mariage civil. Elle n'a pas de valeur légale.",
     "group": "mariage-civil",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/la-declaration-de-mariage/",
@@ -11678,7 +11678,7 @@
       "Le tribunal judiciaire",
       "France Travail"
     ],
-    "explanation": "Pour inscrire son enfant à l'école publique, il suffit de contacter la mairie, ou l'école située près de son domicile. Les parents sont libres de choisir une école publique ou une école privée.",
+    "explanation": "Pour inscrire votre enfant à l'école publique, contactez la mairie de votre commune, ou l'école située près de chez vous. Vous êtes libre de choisir une école publique ou une école privée.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/la-liberte-de-choisir-l-ecole-de-son-enfant/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11704,7 +11704,7 @@
       "Seulement le parent qui garde l'enfant",
       "Le juge qui prononce le divorce"
     ],
-    "explanation": "Les deux parents ont l'autorité parentale : ils ont les mêmes droits et les mêmes devoirs envers leur enfant, qu'ils soient mariés, pacsés, en concubinage ou séparés. Ils sont tous les deux responsables de leur enfant.",
+    "explanation": "Après un divorce, les deux parents gardent l'autorité parentale, c'est-à-dire l'ensemble de leurs droits et devoirs envers leur enfant. Ils ont les mêmes droits et les mêmes devoirs, qu'ils soient mariés, pacsés, en concubinage ou séparés. Ils sont tous les deux responsables de leur enfant.",
     "group": "autorite-parentale",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/exercice-de-l-autorite-parentale-1/",
@@ -11731,7 +11731,7 @@
       "Le revenu de solidarité active (RSA)",
       "La prime d'activité"
     ],
-    "explanation": "L'aide juridictionnelle est une aide de l'État qui finance, en totalité ou en partie, les frais d'une procédure en justice, dont les honoraires de l'avocat. Elle s'adresse aux personnes qui ont de faibles ressources.",
+    "explanation": "L'aide juridictionnelle aide les personnes qui ont de faibles ressources. C'est une aide de l'État. Elle paie tout ou une partie des frais d'une procédure en justice, y compris les honoraires de l'avocat.",
     "group": "aide-juridictionnelle",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18074",
@@ -11758,7 +11758,7 @@
       "Au commissariat de police le plus proche du lieu de naissance",
       "Au tribunal judiciaire du lieu de naissance"
     ],
-    "explanation": "La déclaration de naissance est obligatoire. Elle se fait à la mairie du lieu de naissance, dans les 5 jours qui suivent la naissance. L'officier d'état civil établit alors l'acte de naissance de l'enfant.",
+    "explanation": "Vous devez déclarer la naissance à la mairie du lieu de naissance. Cette déclaration est obligatoire. Vous avez 5 jours après la naissance. L'officier d'état civil établit alors l'acte de naissance de l'enfant.",
     "group": "declaration-naissance",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/la-declaration-de-naissance/",
@@ -11783,7 +11783,7 @@
       "Être titulaire d'un contrat de travail en cours",
       "Être âgé de 21 ans minimum"
     ],
-    "explanation": "Pour passer l'examen du permis de conduire, il faut résider en France. On peut ensuite passer le permis en auto-école ou en candidat libre. Il comprend un examen du Code de la route et une épreuve pratique de conduite.",
+    "explanation": "Pour passer l'examen du permis de conduire, il faut résider en France. Vous pouvez ensuite passer le permis en auto-école ou en candidat libre (sans auto-école). Il comprend deux parties : un examen du Code de la route et une épreuve pratique de conduite.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/les-demarches-du-quotidien-comme-le-permis-de-conduire-1/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11807,7 +11807,7 @@
       "Validé par la mairie du lieu du logement",
       "Approuvé par un notaire"
     ],
-    "explanation": "Le bail est le contrat de location écrit entre le propriétaire (le bailleur) et le locataire. C'est le seul document qui autorise à vivre dans un logement. Il est valide seulement s'il est signé par le locataire et par le propriétaire.",
+    "explanation": "Un bail est le contrat de location écrit entre le propriétaire (le bailleur) et le locataire. Il est valide seulement s'il est signé par le locataire et par le propriétaire. C'est le seul document qui autorise à vivre dans un logement.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/les-demarches-relatives-au-logement-1/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11831,7 +11831,7 @@
       "Au pied d'un conteneur à verre",
       "Dans un bois, loin des habitations"
     ],
-    "explanation": "Un gros appareil électroménager cassé fait partie des encombrants. On peut le déposer en déchetterie, où les encombrants sont triés et recyclés. La commune peut aussi organiser une collecte, souvent sur rendez-vous avec la mairie.",
+    "explanation": "Un lave-vaisselle cassé est un gros appareil électroménager : il fait partie des encombrants. Vous pouvez le déposer en déchetterie, où les encombrants sont triés et recyclés. La commune peut aussi organiser une collecte, souvent sur rendez-vous avec la mairie.",
     "group": "abandon-dechets",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31954",
@@ -11858,7 +11858,7 @@
       "Le 115",
       "Le 119"
     ],
-    "explanation": "Le 17 est le numéro de la police, pour signaler une infraction : violences, agression, vol, cambriolage. Les appels aux numéros d'urgence sont gratuits et possibles 24 heures sur 24. Le 15 est le numéro du SAMU et le 18 celui des pompiers.",
+    "explanation": "Le 17 est le numéro de la police. Appelez-le pour signaler une infraction : violences, agression, vol, cambriolage. Les appels aux numéros d'urgence sont gratuits et possibles 24 heures sur 24. Le 15 est le numéro du SAMU, et le 18 celui des pompiers.",
     "group": "numero-police",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/annexe-les-numeros-durgence/",
@@ -11883,7 +11883,7 @@
       "À tout Français, sur présentation d'une carte d'identité",
       "Aux mineurs, avec l'accord de leurs parents"
     ],
-    "explanation": "La contraception est accessible à toute personne, sans autorisation du partenaire. Pour les mineurs, les consultations et les prescriptions peuvent être anonymes et gratuites. La contraception d'urgence est délivrée en pharmacie sans ordonnance.",
+    "explanation": "La contraception est accessible à toute personne, majeure ou mineure. Elle ne demande pas l'autorisation du partenaire. Pour les mineurs, les consultations et les prescriptions peuvent être anonymes et gratuites. La contraception d'urgence est délivrée en pharmacie sans ordonnance.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/droits-et-devoirs/droits-fondamentaux/un-droit-fondamental-le-droit-de-disposer-de-son-corps/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11909,7 +11909,7 @@
       "Le médecin doit transmettre le dossier médical à la famille du patient",
       "Le patient ne peut montrer son dossier médical à personne"
     ],
-    "explanation": "Le principe de confidentialité, ou secret médical, oblige le médecin à garder secrètes les informations sur son patient : son état de santé, son identité, et tout ce qui a été dit pendant la consultation. En dehors des cas prévus par la loi, révéler ces informations est puni par la loi.",
+    "explanation": "Le principe de confidentialité s'appelle aussi le secret médical. Le médecin doit garder secrètes les informations sur son patient. Cela concerne son état de santé, son identité et tout ce qui a été dit pendant la consultation. En dehors des cas prévus par la loi, révéler ces informations est puni.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/sante/sante-les-droits-du-patient/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11935,7 +11935,7 @@
       "Réservée aux personnes de nationalité française",
       "Payante, avec un tarif qui dépend de l'âge et du revenu"
     ],
-    "explanation": "L'inscription à l'Assurance maladie est obligatoire. Une fois validée, on reçoit un numéro de sécurité sociale et une carte Vitale, qui permettent d'être remboursé de ses frais de santé. La demande se fait auprès de la caisse primaire d'assurance maladie.",
+    "explanation": "L'inscription à l'Assurance maladie est obligatoire pour toute personne qui réside en France. Une fois validée, vous recevez un numéro de sécurité sociale et une carte Vitale. Ils permettent d'être remboursé de vos frais de santé. Vous faites la demande à la caisse primaire d'assurance maladie.",
     "group": "assurance-maladie",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/sante/sante-la-prise-en-charge-les-demarches-pour-etre-rembourse/",
@@ -11962,7 +11962,7 @@
       "Tout salarié marié, sans condition d'ancienneté",
       "Seulement les parents qui ont trois enfants ou plus"
     ],
-    "explanation": "Le congé parental d'éducation est ouvert à tout salarié qui a au moins un an d'ancienneté dans l'entreprise. Il permet d'arrêter de travailler pour s'occuper de son enfant après une naissance ou une adoption. Sa durée initiale est d'un an au maximum.",
+    "explanation": "Le congé parental d'éducation est ouvert à tout salarié qui a au moins un an d'ancienneté dans l'entreprise. Il permet d'arrêter de travailler pour s'occuper de son enfant, après une naissance ou une adoption. Sa durée initiale est d'un an au maximum.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2280",
       "label": "service-public.gouv.fr"
@@ -11988,7 +11988,7 @@
       "Les litiges entre un locataire et son propriétaire sur le loyer",
       "Les conflits de famille au sujet d'un héritage important"
     ],
-    "explanation": "Si un salarié et son employeur ne sont pas d'accord sur le contrat de travail (licenciement, salaire…), le salarié peut contacter le conseil de prud'hommes. C'est un lieu de justice qui décide dans ce type de conflit.",
+    "explanation": "Le conseil de prud'hommes est un tribunal. Il juge les conflits entre un salarié et son employeur sur le contrat de travail. Par exemple, vous pouvez le contacter en cas de désaccord avec votre employeur sur un licenciement ou sur le salaire.",
     "group": "prudhommes",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/emploi/le-droit-au-travail-2/",
@@ -12015,7 +12015,7 @@
       "Autorisé, pour les récoltes agricoles saisonnières",
       "Toléré, pour les travaux ménagers à domicile"
     ],
-    "explanation": "Le travail non déclaré (ou travail dissimulé) est interdit par la loi. L'employeur risque jusqu'à 3 ans de prison et 45 000 euros d'amende. Le salarié ne cotise ni pour le chômage ni pour la retraite, n'a pas de congé payé et n'a pas droit à la sécurité sociale en cas de maladie ou d'accident du travail.",
+    "explanation": "Le travail non déclaré (ou travail dissimulé) est interdit par la loi. Il prive le salarié de ses droits sociaux. Le salarié ne cotise ni pour le chômage ni pour la retraite. Il n'a pas de congé payé. Il n'a pas la sécurité sociale en cas de maladie ou d'accident du travail. L'employeur risque jusqu'à 3 ans de prison et 45 000 euros d'amende.",
     "group": "travail-non-declare",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/emploi/le-droit-au-travail-5/",
@@ -12040,7 +12040,7 @@
       "Il peut les remplacer par une simple prime de fin d'année",
       "Il peut les ajouter sans les compter dans le temps de travail"
     ],
-    "explanation": "La durée de référence du travail à temps complet est de 35 heures par semaine. Au-delà, on parle d'heures supplémentaires. L'employeur doit payer ces heures au salarié ou lui permettre de les rattraper.",
+    "explanation": "Quand un employeur demande plus d'heures que prévu au contrat, ce sont des heures supplémentaires. La durée de référence d'un temps complet est de 35 heures par semaine. Au-delà, l'employeur doit payer ces heures ou permettre au salarié de les rattraper.",
     "group": "heures-supplementaires",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/emploi/le-droit-au-travail-1/",
@@ -12065,7 +12065,7 @@
       "Défendre les salariés en conflit avec leur employeur devant la justice",
       "Verser les salaires des personnes en arrêt maladie de longue durée"
     ],
-    "explanation": "France Travail est un organisme public qui accompagne les personnes à la recherche d'un emploi. L'inscription permet d'être aidé pour trouver un travail ou suivre une formation, avec des solutions adaptées à la situation de chacun.",
+    "explanation": "France Travail est un organisme public. Il accompagne les personnes qui cherchent un emploi ou une formation. Quand vous vous inscrivez, il vous aide à trouver un travail ou à suivre une formation. Il propose des solutions adaptées à la situation de chacun.",
     "group": "france-travail",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/emploi/orientation-1/",
@@ -12090,7 +12090,7 @@
       "Aux seuls cadres de l'entreprise de former un syndicat",
       "À un syndicat d'obliger tous les salariés à y adhérer"
     ],
-    "explanation": "Chaque salarié a le droit de se syndiquer : il peut créer un syndicat, y adhérer ou y participer. Un syndicat défend les droits des travailleurs (salaire, conditions de travail, sécurité…). Personne ne peut obliger un salarié à rejoindre un syndicat, ni le punir s'il en fait partie.",
+    "explanation": "Le droit syndical permet à chaque salarié de créer un syndicat, d'y adhérer ou d'y participer. Un syndicat défend les droits des travailleurs : salaire, conditions de travail, sécurité. Personne ne peut obliger un salarié à rejoindre un syndicat. Personne ne peut non plus le punir parce qu'il en fait partie.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/emploi/le-droit-au-travail-2/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -12114,7 +12114,7 @@
       "Les salariés à rester payés intégralement pendant tout l'arrêt de travail",
       "Les grévistes à empêcher les non-grévistes de travailler"
     ],
-    "explanation": "La grève est un arrêt collectif et concerté du travail, pour appuyer des revendications professionnelles. Tout salarié peut faire grève, sans être syndiqué. Un salarié ne peut pas être sanctionné ni licencié parce qu'il a fait grève, mais l'employeur peut retenir une part du salaire proportionnelle à la durée de l'arrêt.",
+    "explanation": "Le droit de grève permet aux salariés d'arrêter ensemble le travail pour défendre leurs revendications professionnelles. Tout salarié peut faire grève, même sans être syndiqué. L'employeur ne peut pas le sanctionner ni le licencier pour cette raison. Il peut en revanche retenir une partie du salaire, proportionnelle à la durée de l'arrêt.",
     "group": "droit-greve",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F117",
@@ -12139,7 +12139,7 @@
       "Avoir perdu son emploi sans l'avoir choisi, même après seulement quinze jours de travail",
       "Chercher activement un emploi depuis longtemps, sans être inscrit à France Travail"
     ],
-    "explanation": "Pour toucher l'allocation chômage (ARE), il faut avoir perdu son emploi sans l'avoir choisi (licenciement, fin de CDD, rupture conventionnelle…), avoir travaillé une durée minimale avant la fin de son contrat, être inscrit à France Travail et chercher activement un emploi. Il faut aussi résider en France de manière stable et régulière.",
+    "explanation": "Pour toucher l'allocation chômage (ARE), vous devez avoir perdu votre emploi sans l'avoir choisi. Exemples : licenciement, fin de CDD (contrat à durée déterminée), rupture conventionnelle (fin du contrat d'un commun accord). Vous devez avoir travaillé une durée minimale avant la fin du contrat. Vous devez être inscrit à France Travail et chercher activement un emploi. Vous devez aussi résider en France de façon stable et régulière.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F38881",
       "label": "service-public.gouv.fr"
@@ -12163,7 +12163,7 @@
       "L'école des enfants de 15 à 18 ans",
       "Le mode de garde des enfants de moins de 3 ans"
     ],
-    "explanation": "L'école maternelle accueille les enfants de 3 à 6 ans. Ils y apprennent la langue française s'ils ne la parlent pas encore, à vivre ensemble et à se faire des amis, ainsi qu'à dessiner, écrire, compter et comprendre.",
+    "explanation": "L'école maternelle accueille les enfants de 3 à 6 ans. Les enfants y apprennent à vivre ensemble et à se faire des amis. Ils apprennent aussi à dessiner, écrire, compter et comprendre. S'ils ne parlent pas encore français, ils y apprennent la langue.",
     "group": "ecole-obligatoire",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/le-systeme-educatif/",
@@ -12188,7 +12188,7 @@
       "Le brevet de technicien supérieur (BTS), après le lycée",
       "Le diplôme d'accès aux études universitaires"
     ],
-    "explanation": "À la fin du collège, l'élève passe un diplôme qui s'appelle le brevet des collèges, ou diplôme national du brevet (DNB). Le collège est suivi du lycée, qui se termine par le baccalauréat.",
+    "explanation": "À la fin du collège, l'élève passe le brevet des collèges, aussi appelé diplôme national du brevet (DNB). Après le collège, l'élève va au lycée. Le lycée se termine par le baccalauréat.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/le-systeme-educatif/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -12212,7 +12212,7 @@
       "Fixer eux-mêmes le calendrier des vacances scolaires",
       "Assister aux cours à n'importe quel moment sans prévenir"
     ],
-    "explanation": "Les parents peuvent participer à la vie de l'école : rejoindre l'association de parents d'élèves, ou se présenter aux élections de représentants des parents d'élèves. Les représentants participent aux décisions importantes sur l'organisation de l'école.",
+    "explanation": "Les parents peuvent participer à la vie de l'école. Ils peuvent rejoindre l'association de parents d'élèves. Ils peuvent aussi se présenter aux élections des représentants des parents d'élèves. Ces représentants participent aux décisions importantes sur l'organisation de l'école.",
     "group": "parents-ecole",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/droits-et-devoirs-des-parents-a-l-ecole/",
@@ -12265,7 +12265,7 @@
       "À 6 ans",
       "À 7 ans"
     ],
-    "explanation": "Tous les enfants qui habitent en France, français ou étrangers, doivent aller à l'école entre 3 et 16 ans. C'est une obligation. Après 16 ans, l'école n'est plus obligatoire, mais l'enfant peut poursuivre ses études.",
+    "explanation": "L'instruction est obligatoire à partir de 3 ans. Tous les enfants qui habitent en France, français ou étrangers, doivent aller à l'école entre 3 et 16 ans. Après 16 ans, l'école n'est plus obligatoire, mais l'enfant peut continuer ses études.",
     "group": "ecole-obligatoire",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/le-systeme-educatif/",
@@ -12315,7 +12315,7 @@
       "Se renseigner sur les résultats scolaires de leur enfant",
       "Rejoindre l'association de parents d'élèves de l'école"
     ],
-    "explanation": "Insulter, menacer ou frapper un enseignant ou un autre membre du personnel de l'école est un délit puni par la loi, plus sévèrement quand cela se passe dans l'école ou à ses abords. Les parents peuvent rencontrer les professeurs, participer aux réunions et s'engager dans la vie de l'école.",
+    "explanation": "Insulter, menacer ou frapper un enseignant ou un autre membre du personnel de l'école est un délit. La loi punit plus sévèrement ces actes dans l'école ou à ses abords. Les parents peuvent en revanche rencontrer les professeurs, participer aux réunions et s'engager dans la vie de l'école.",
     "group": "parents-ecole",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33322",
@@ -12342,7 +12342,7 @@
       "Un anniversaire entre copains",
       "Un rendez-vous chez le coiffeur"
     ],
-    "explanation": "La maladie de l'enfant est un motif d'absence accepté par l'école, comme la maladie contagieuse d'un proche ou un empêchement lié aux transports. Les parents doivent prévenir l'école au plus vite en indiquant le motif.",
+    "explanation": "La maladie de l'enfant est un motif d'absence accepté par l'école. La maladie contagieuse d'un proche et un empêchement lié aux transports sont aussi acceptés. Les parents doivent prévenir l'école au plus vite et indiquer le motif.",
     "group": "absence-ecole",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1899",
@@ -12369,7 +12369,7 @@
       "10 ans de prison et 150 000 euros d'amende",
       "Un simple avertissement écrit du maire"
     ],
-    "explanation": "Si des parents n'inscrivent pas leur enfant à l'école sans raison valable, le directeur académique des services de l'Éducation nationale leur envoie une mise en demeure. S'ils ne la respectent pas, ils risquent 6 mois de prison et 7 500 euros d'amende.",
+    "explanation": "Des parents qui n'inscrivent pas leur enfant à l'école sans raison valable reçoivent d'abord une mise en demeure. C'est une demande officielle d'agir, envoyée par le directeur académique des services de l'Éducation nationale. S'ils ne la respectent pas, ils risquent 6 mois de prison et 7 500 euros d'amende.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1898",
       "label": "service-public.gouv.fr"
@@ -12393,7 +12393,7 @@
       "Au début du mois de novembre, pendant environ deux semaines",
       "À la fin du mois de janvier, pendant environ deux semaines"
     ],
-    "explanation": "Les vacances scolaires de Noël commencent à la fin du mois de décembre et durent environ deux semaines : les élèves reprennent l'école au début du mois de janvier. Elles ont lieu aux mêmes dates dans toute la France métropolitaine.",
+    "explanation": "Les vacances scolaires de Noël commencent à la fin du mois de décembre. Elles durent environ deux semaines. Les élèves reprennent l'école au début du mois de janvier. Les dates sont les mêmes dans toute la France métropolitaine.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31952",
       "label": "service-public.gouv.fr"
@@ -12417,7 +12417,7 @@
       "Doit rester à la maison avec ses parents toute la journée",
       "Ne peut pas manger à la cantine avec les autres enfants"
     ],
-    "explanation": "Les enfants en situation de handicap ont le droit de vivre avec les autres enfants et comme eux. À l'école, ils peuvent bénéficier d'un emploi du temps aménagé.",
+    "explanation": "Les enfants en situation de handicap ont le droit de vivre avec les autres enfants et comme eux. À l'école, ils étudient avec les autres élèves. Ils peuvent aussi avoir un emploi du temps aménagé.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/les-droits-de-l-enfant/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -15893,7 +15893,7 @@
       "Faire de gros travaux de transformation du logement",
       "Agrandir le logement en construisant une extension"
     ],
-    "explanation": "Le locataire a le droit d'aménager librement le logement qu'il occupe, par exemple en rafraîchissant les peintures murales, et d'inviter ou d'héberger gratuitement les personnes de son choix. Il doit en revanche obtenir l'accord du propriétaire pour sous-louer, et l'accord écrit du propriétaire pour de gros travaux de transformation.",
+    "explanation": "Le locataire peut inviter ou héberger gratuitement les personnes de son choix. Il peut aussi aménager librement son logement, par exemple en rafraîchissant les peintures. En revanche, il faut l'accord du propriétaire pour sous-louer. Pour de gros travaux de transformation, il faut son accord écrit.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1874",
       "label": "service-public.gouv.fr"
@@ -15917,11 +15917,11 @@
       "L'union libre, après trois ans de vie commune",
       "Le mariage signé devant un notaire"
     ],
-    "explanation": "Le mariage civil est le seul mariage reconnu en France. Il est célébré à la mairie, devant un officier d'état civil. Une cérémonie religieuse peut avoir lieu, mais elle n'a pas de valeur légale.",
+    "explanation": "Le mariage civil est le seul mariage reconnu en France. Il est célébré à la mairie, devant un officier d'état civil. Une cérémonie religieuse peut avoir lieu ensuite, jamais avant. Elle n'a pas de valeur légale.",
     "group": "mariage-civil",
     "source": {
-      "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/la-declaration-de-mariage/",
-      "label": "formation-civique.interieur.gouv.fr"
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F930",
+      "label": "service-public.fr"
     }
   },
   {
@@ -15942,7 +15942,7 @@
       "Est interdit seulement aux véhicules sans macaron « résident »",
       "Est interdit seulement en journée, de 8 heures à 20 heures"
     ],
-    "explanation": "Les places réservées sont destinées aux véhicules portant la carte mobilité inclusion « stationnement ». S'y garer sans cette carte est un stationnement très gênant, sanctionné par une amende forfaitaire de 135 €, et le véhicule peut être mis en fourrière.",
+    "explanation": "Les places réservées sont pour les véhicules qui portent la carte mobilité inclusion « stationnement ». Se garer sans cette carte est interdit. C'est un stationnement très gênant, puni d'une amende forfaitaire de 135 €. Le véhicule peut aussi être mis en fourrière, c'est-à-dire enlevé et gardé par les autorités.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34212",
       "label": "service-public.gouv.fr"
@@ -15967,7 +15967,7 @@
       "La mettre dans le conteneur à verre du quartier",
       "L'abandonner dans un bois ou au bord d'une route"
     ],
-    "explanation": "Une machine à laver cassée fait partie des encombrants. On peut la déposer en déchetterie, où les encombrants sont triés et recyclés, ou la faire enlever lors d'une collecte organisée par la commune, sur rendez-vous ou à date fixe. L'abandonner sur la voie publique est interdit et puni d'une amende forfaitaire de 135 €.",
+    "explanation": "Une machine à laver cassée fait partie des encombrants. Vous pouvez la déposer en déchetterie, où les encombrants sont triés et recyclés. Vous pouvez aussi la faire enlever lors d'une collecte organisée par la commune, sur rendez-vous ou à date fixe. L'abandonner sur la voie publique est interdit, avec une amende forfaitaire de 135 €.",
     "group": "abandon-dechets",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31954",
@@ -15993,7 +15993,7 @@
       "Pour toute naissance, sauf si les parents ne souhaitent pas la déclarer",
       "Seulement si l'enfant est né à domicile"
     ],
-    "explanation": "La déclaration de naissance est obligatoire. Elle se fait à la mairie du lieu de naissance, dans les 5 jours qui suivent la naissance, par le père, la mère ou une personne qui a assisté à l'accouchement.",
+    "explanation": "Il faut déclarer toute naissance, que les parents soient mariés ou non. La déclaration est obligatoire. Elle se fait à la mairie du lieu de naissance, dans les 5 jours qui suivent la naissance. Le père, la mère ou une personne qui a assisté à l'accouchement peut la faire.",
     "group": "declaration-naissance",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/la-declaration-de-naissance/",
@@ -16019,7 +16019,7 @@
       "Dans l'année qui suit la naissance",
       "Dès que l'enfant est inscrit à l'école"
     ],
-    "explanation": "La déclaration de naissance doit être faite dans les 5 jours qui suivent la naissance, à la mairie du lieu de naissance. Elle est obligatoire : l'acte de naissance qui en résulte est nécessaire pour obtenir les prestations sociales, les papiers d'identité et inscrire l'enfant à l'école.",
+    "explanation": "Vous devez déclarer l'enfant dans les 5 jours qui suivent la naissance, à la mairie du lieu de naissance. Cette déclaration est obligatoire. L'acte de naissance qui en résulte est nécessaire pour obtenir les prestations sociales et les papiers d'identité. Il sert aussi à inscrire l'enfant à l'école.",
     "group": "declaration-naissance",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/demarches-administratives/la-declaration-de-naissance/",
@@ -16045,7 +16045,7 @@
       "Le tribunal judiciaire",
       "France Travail"
     ],
-    "explanation": "Pour inscrire son enfant à l'école publique, il suffit de contacter la mairie, ou l'école située près de son domicile. Les parents sont libres de choisir une école publique ou une école privée.",
+    "explanation": "Pour inscrire vos enfants à l'école publique, contactez la mairie de votre commune, ou l'école située près de chez vous. Vous êtes libre de choisir une école publique ou une école privée.",
     "group": "inscription-ecole",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/la-liberte-de-choisir-l-ecole-de-son-enfant/",
@@ -16070,7 +16070,7 @@
       "Le maire qui a célébré le mariage",
       "Un juge, de sa propre initiative"
     ],
-    "explanation": "Le divorce peut être demandé par les deux époux ensemble, quand ils sont d'accord pour divorcer, ou par un seul des époux, qui assigne l'autre devant le tribunal. Le divorce met fin au mariage, sans avoir besoin d'une faute.",
+    "explanation": "Les deux époux ensemble peuvent demander le divorce, quand ils sont d'accord pour divorcer. Un seul des époux peut aussi le demander : il assigne alors l'autre devant le tribunal. Le divorce met fin au mariage. Il n'est pas nécessaire de prouver une faute.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35837",
       "label": "service-public.gouv.fr"
@@ -16095,7 +16095,7 @@
       "Peut être demandée seulement à partir de 30 ans",
       "Est interdite en France, sauf motif médical"
     ],
-    "explanation": "La contraception regroupe les moyens d'éviter une grossesse. Pour les mineurs, les consultations et les prescriptions peuvent être anonymes et gratuites, sur demande du « secret ». La contraception d'urgence est délivrée sans ordonnance en pharmacie.",
+    "explanation": "La contraception regroupe les moyens d'éviter une grossesse. Pour les mineurs, les consultations et les prescriptions peuvent être anonymes et gratuites. Il suffit de demander le « secret ». La contraception d'urgence est délivrée sans ordonnance en pharmacie.",
     "group": "contraception",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/droits-et-devoirs/droits-fondamentaux/un-droit-fondamental-le-droit-de-disposer-de-son-corps/",
@@ -16120,7 +16120,7 @@
       "Une carte qui prouve les droits d'un assuré à l'Assurance maladie",
       "Une aide de l'État pour payer le loyer des personnes à faibles revenus"
     ],
-    "explanation": "Le tiers payant permet de ne pas avancer la somme d'argent que l'Assurance maladie rembourse. Il n'est pas automatique : il faut présenter sa carte Vitale chez le médecin ou à la pharmacie pour le demander.",
+    "explanation": "Le tiers payant, c'est le fait de ne pas avancer l'argent que l'Assurance maladie rembourse. Il n'est pas automatique. Pour l'obtenir, présentez votre carte Vitale chez le médecin ou à la pharmacie et demandez-le.",
     "group": "assurance-maladie",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/sante/sante-la-prise-en-charge-les-demarches-pour-etre-rembourse/",
@@ -16146,7 +16146,7 @@
       "Non, sauf en cas de danger de mort de la mère",
       "Oui, mais seulement pour les femmes de nationalité française"
     ],
-    "explanation": "L'interruption volontaire de grossesse (IVG) est possible pour toutes les femmes, sans condition d'âge. Les mineures n'ont pas besoin de l'autorisation de leurs parents, mais doivent être accompagnées d'un adulte de leur choix. Pour une femme assurée, elle est prise en charge à 100 % par l'Assurance maladie.",
+    "explanation": "Oui, l'interruption volontaire de grossesse (IVG, c'est-à-dire l'avortement) est possible pour toutes les femmes, sans condition d'âge. Les mineures n'ont pas besoin de l'autorisation de leurs parents. Elles doivent être accompagnées d'un adulte de leur choix. Pour une femme assurée, l'Assurance maladie prend en charge 100 % du coût.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/droits-et-devoirs/droits-fondamentaux/un-droit-fondamental-le-droit-de-disposer-de-son-corps/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -16171,7 +16171,7 @@
       "Le Code du travail, le Code de la route et le Code de l'urbanisme",
       "Le Code du travail seul, sans aucun autre texte"
     ],
-    "explanation": "Le Code du travail fixe les droits et les obligations de tous : contrat de travail, conditions de travail, salaire… Les conventions collectives précisent les règles générales d'un secteur d'activité, et le règlement intérieur présente les droits et obligations des salariés de l'entreprise en matière de santé, de sécurité et de discipline.",
+    "explanation": "Le Code du travail fixe les droits et les obligations de tous : contrat de travail, conditions de travail, salaire. Les conventions collectives précisent les règles générales d'un secteur d'activité. Le règlement intérieur présente les droits et les obligations des salariés de l'entreprise. Il traite de santé, de sécurité et de discipline.",
     "group": "textes-travail",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/emploi/le-droit-au-travail-1/",
@@ -16196,7 +16196,7 @@
       "Les salariés autorisés par leur employeur",
       "Seulement les salariés en contrat à durée indéterminée"
     ],
-    "explanation": "Chaque salarié a le droit de se syndiquer : il peut créer un syndicat, y adhérer ou y participer. Un syndicat défend les droits des travailleurs (salaire, conditions de travail, sécurité…). Personne ne peut obliger un salarié à rejoindre un syndicat, ni le punir s'il en fait partie.",
+    "explanation": "Chaque salarié a le droit de se syndiquer : il peut créer un syndicat, y adhérer ou y participer. Un syndicat défend les droits des travailleurs : salaire, conditions de travail, sécurité. Personne ne peut obliger un salarié à rejoindre un syndicat. Personne ne peut non plus le punir parce qu'il en fait partie.",
     "group": "droit-syndical",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/emploi/le-droit-au-travail-2/",
@@ -16221,7 +16221,7 @@
       "Non, sauf si elle a moins d'un an d'ancienneté",
       "Non, mais seulement pendant les trois premiers mois de grossesse"
     ],
-    "explanation": "Une salariée enceinte ou en congé de maternité est protégée contre le licenciement. Pendant le congé de maternité, l'employeur n'a pas le droit de la licencier, quel qu'en soit le motif. Pour bénéficier de cette protection, la salariée doit informer son employeur par un certificat médical.",
+    "explanation": "Non : une salariée enceinte ou en congé de maternité est protégée contre le licenciement. Pendant le congé de maternité, l'employeur n'a pas le droit de la licencier, quel que soit le motif. Pour avoir cette protection, la salariée doit informer son employeur avec un certificat médical.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2873",
       "label": "service-public.gouv.fr"
@@ -16246,7 +16246,7 @@
       "5 à 16 ans",
       "3 à 14 ans"
     ],
-    "explanation": "Tous les enfants âgés de 3 à 16 ans qui habitent en France doivent aller à l'école, quelle que soit leur nationalité. C'est une obligation. Après 16 ans, l'école n'est plus obligatoire, mais tous les jeunes peuvent poursuivre leurs études ou entrer en apprentissage.",
+    "explanation": "Tous les enfants de 3 à 16 ans qui habitent en France doivent aller à l'école. La nationalité ne change rien. C'est une obligation. Après 16 ans, l'école n'est plus obligatoire. Tous les jeunes peuvent alors poursuivre leurs études ou entrer en apprentissage.",
     "group": "ecole-obligatoire",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/le-systeme-educatif/",
@@ -16271,7 +16271,7 @@
       "L'ensemble des règles que l'école impose aux enfants et à leurs parents",
       "Le droit des parents d'utiliser la force pour éduquer leur enfant"
     ],
-    "explanation": "L'autorité parentale est l'ensemble des droits et des devoirs que les parents ont envers leur enfant de moins de 18 ans. Les parents l'exercent dans l'intérêt de l'enfant et dans le respect de sa personne : ils n'utilisent ni la violence physique, ni la violence psychologique.",
+    "explanation": "L'autorité parentale est l'ensemble des droits et des devoirs des parents envers leur enfant de moins de 18 ans. Les parents l'exercent dans l'intérêt de l'enfant et dans le respect de sa personne. Ils n'utilisent ni la violence physique, ni la violence psychologique.",
     "group": "autorite-parentale",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/exercice-de-l-autorite-parentale-1/",
@@ -16297,7 +16297,7 @@
       "L'école primaire, puis le lycée",
       "Le lycée professionnel, puis le collège"
     ],
-    "explanation": "Après l'école élémentaire, les élèves vont au collège (de 11 à 15 ans), puis au lycée (de 15 à 18 ans).",
+    "explanation": "Après l'école élémentaire, les élèves vont d'abord au collège, de 11 à 15 ans. Ils vont ensuite au lycée, de 15 à 18 ans. Ce sont les deux établissements qui suivent l'école élémentaire.",
     "group": "cursus-scolaire",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/le-systeme-educatif/",
@@ -16324,7 +16324,7 @@
       "Assister aux cours à tout moment sans prévenir l'école",
       "Punir lui-même un élève qui s'est mal comporté en classe"
     ],
-    "explanation": "Les parents peuvent participer à la vie de l'école en rejoignant l'association de parents d'élèves, qui défend les intérêts des enfants, ou en se présentant aux élections de représentants des parents d'élèves, qui participent aux décisions importantes. Ils peuvent aussi participer aux réunions parents-professeurs.",
+    "explanation": "Vous pouvez rejoindre l'association de parents d'élèves, qui défend les intérêts des enfants. Vous pouvez aussi vous présenter aux élections des représentants des parents d'élèves, qui participent aux décisions importantes. Les parents peuvent aussi participer aux réunions parents-professeurs.",
     "group": "parents-ecole",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/droits-et-devoirs-des-parents-a-l-ecole/",
@@ -16350,7 +16350,7 @@
       "Aucune : ils suivent les cours normaux sans aucune aide",
       "Un internat spécialisé, obligatoire pour tous"
     ],
-    "explanation": "À son arrivée à l'école, un enfant qui ne parle pas français passe un test de positionnement pour évaluer son niveau. Il peut être orienté vers une UPE2A (unité pédagogique pour élèves allophones arrivants) où il suit des cours adaptés. Une fois qu'il maîtrise le français, il peut suivre les mêmes cours que les autres enfants.",
+    "explanation": "À son arrivée à l'école, un enfant qui ne parle pas français passe un test pour évaluer son niveau. Il peut ensuite aller dans une UPE2A, une unité pédagogique pour élèves allophones arrivants (qui parlent une autre langue). Il y suit des cours adaptés. Quand il maîtrise le français, il peut suivre les mêmes cours que les autres enfants.",
     "group": "allophones",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/l-ecole-pour-les-enfants-allophones/",
@@ -16375,7 +16375,7 @@
       "Ils n'ont pas droit à un emploi du temps aménagé",
       "L'école peut refuser de les inscrire à cause de leur handicap"
     ],
-    "explanation": "Les enfants en situation de handicap ont le droit de vivre avec les autres enfants et comme eux. À l'école, ils peuvent bénéficier d'un emploi du temps aménagé.",
+    "explanation": "Les enfants en situation de handicap ont le droit de vivre avec les autres enfants et comme eux. À l'école, ils peuvent avoir un emploi du temps aménagé. Ils étudient avec les autres élèves.",
     "group": "handicap-ecole",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/les-droits-de-l-enfant/",
@@ -16401,7 +16401,7 @@
       "15 jours calendaires",
       "30 jours calendaires"
     ],
-    "explanation": "La durée du congé de paternité et d'accueil de l'enfant est de 25 jours calendaires, ou de 32 jours en cas de naissances multiples, dont une période obligatoire de 4 jours. Il est précédé du congé de naissance, d'une durée de 3 jours ouvrables. Depuis le 1er juillet 2026, chaque parent peut ensuite prendre un congé supplémentaire de naissance de 1 ou 2 mois.",
+    "explanation": "Le congé de paternité et d'accueil de l'enfant dure 25 jours calendaires (week-ends compris). Il dure 32 jours en cas de naissances multiples. Il comprend une période obligatoire de 4 jours. Il est précédé du congé de naissance, de 3 jours ouvrables. Depuis le 1er juillet 2026, chaque parent peut ensuite prendre un congé supplémentaire de naissance de 1 ou 2 mois.",
     "source": {
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3156",
       "label": "service-public.gouv.fr"
@@ -16425,7 +16425,7 @@
       "Non, sauf si l'enfant a gravement désobéi",
       "Non, sauf pour une simple tape sur la main"
     ],
-    "explanation": "Les parents exercent l'autorité parentale dans l'intérêt de l'enfant et dans le respect de sa personne : ils n'utilisent ni la violence physique, ni la violence psychologique. Il est donc interdit de punir physiquement ses enfants.",
+    "explanation": "Non : les parents exercent l'autorité parentale dans l'intérêt de l'enfant et dans le respect de sa personne. Ils n'utilisent ni la violence physique, ni la violence psychologique. Il est donc interdit de punir physiquement ses enfants.",
     "group": "autorite-parentale",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/vivre-dans-la-societe-fran%C3%A7aise/parentalite/exercice-de-l-autorite-parentale-1/",
