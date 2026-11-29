@@ -33,7 +33,7 @@ describe('Page « Mentions légales et confidentialité »', () => {
     expect(screen.getByText('RCS Meaux 994 815 553 · SIRET 994 815 553 00015')).toBeInTheDocument()
     expect(screen.getByText('Directeur de la publication : V. Boulom')).toBeInTheDocument()
     expect(screen.getByRole('heading', { level: 2, name: 'Hébergement' })).toBeInTheDocument()
-    expect(screen.getByText('Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis')).toBeInTheDocument()
+    expect(screen.getByText('Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis')).toBeInTheDocument()
   })
 
   it('rappelle que le site est indépendant, avec le lien vers le site officiel', () => {
@@ -101,10 +101,18 @@ describe('Page « Mentions légales et confidentialité »', () => {
 
   it('donne le téléphone et l\'adresse de contact en liens', () => {
     renderPage()
-    expect(screen.getByRole('link', { name: '01 64 61 11 83' })).toHaveAttribute('href', 'tel:+33164611183')
+    expect(screen.getByRole('link', { name: '01 85 42 06 08' })).toHaveAttribute('href', 'tel:+33185420608')
     const mails = screen.getAllByRole('link', { name: CONTACT_EMAIL })
     expect(mails).toHaveLength(2)
     for (const mail of mails) expect(mail).toHaveAttribute('href', 'mailto:contact@futurcitoyen.fr')
+  })
+
+  it('donne l\'adresse, le téléphone et la page de contact de l\'hébergeur', () => {
+    renderPage()
+    expect(screen.getByRole('link', { name: '+1 415 691 1573' })).toHaveAttribute('href', 'tel:+14156911573')
+    const contact = screen.getByRole('link', { name: 'netlify.com/contact' })
+    expect(contact).toHaveAttribute('href', 'https://www.netlify.com/contact/')
+    expect(contact).toHaveAttribute('target', '_blank')
   })
 
   it('renvoie vers la CNIL dans un nouvel onglet', () => {

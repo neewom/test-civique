@@ -9,6 +9,7 @@ import { useRouteTitle } from '@/lib/use-document-title'
 // To keep up to date whenever the data collected by the site changes (ads, payment, new events)
 export const LAST_UPDATED = '29 novembre 2026'
 export const CONTACT_EMAIL = 'contact@futurcitoyen.fr'
+const NETLIFY_CONTACT_URL = 'https://www.netlify.com/contact/'
 export const CNIL_URL = 'https://www.cnil.fr'
 
 const linkClass = 'rounded-sm font-bold break-words underline underline-offset-4'
@@ -143,8 +144,8 @@ export default function MentionsLegales() {
             <p>Directeur de la publication : V. Boulom</p>
             <p>
               Téléphone :{' '}
-              <a href="tel:+33164611183" className={`${linkClass} whitespace-nowrap`}>
-                01 64 61 11 83
+              <a href="tel:+33185420608" className={`${linkClass} whitespace-nowrap`}>
+                01 85 42 06 08
               </a>
             </p>
             <p>
@@ -154,7 +155,21 @@ export default function MentionsLegales() {
         </InfoCard>
 
         <InfoCard title="Hébergement" level={2}>
-          <p>Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis</p>
+          <div className="flex flex-col gap-1.5 break-words">
+            <p>Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis</p>
+            <p>
+              Téléphone :{' '}
+              <a href="tel:+14156911573" className={`${linkClass} whitespace-nowrap`}>
+                +1 415 691 1573
+              </a>
+            </p>
+            <p>
+              Contact :{' '}
+              <a href={NETLIFY_CONTACT_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                netlify.com/contact
+              </a>
+            </p>
+          </div>
         </InfoCard>
 
         <p className="mt-1.5 text-sm text-muted-foreground">Dernière mise à jour : {LAST_UPDATED}</p>
