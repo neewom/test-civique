@@ -169,19 +169,15 @@ describe('Revision — sans les mises en situation', () => {
 })
 
 describe('Revision — À revoir', () => {
-  it('affiche « À revoir (0) » et un message quand rien n\'est à revoir', () => {
+  it('n\'affiche pas la pastille « À revoir » quand rien n\'est à revoir', () => {
     renderRevision()
-    fireEvent.click(pill('À revoir (0)'))
-    expect(shownCards()).toHaveLength(0)
-    expect(screen.getByText('Aucune question à revoir pour l\'instant.')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /À revoir/ })).not.toBeInTheDocument()
   })
 
-  it('ignore les questions retirées des données : compte à 0 et message explicatif', () => {
+  it('ignore les questions retirées des données : pas de pastille « À revoir »', () => {
     setHistory([{ questionId: 99999, correct: false }, { questionId: 88888, correct: false }])
     renderRevision()
-    fireEvent.click(pill('À revoir (0)'))
-    expect(shownCards()).toHaveLength(0)
-    expect(screen.getByText('Aucune question à revoir pour l\'instant.')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /À revoir/ })).not.toBeInTheDocument()
   })
 
   it('n\'affiche que les questions dont la dernière réponse était fausse ou absente', () => {
