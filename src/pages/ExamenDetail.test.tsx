@@ -197,6 +197,14 @@ describe('ExamenDetail — revoir ses erreurs', () => {
     expect(screen.getAllByRole('heading', { level: 3 })).toHaveLength(4)
   })
 
+  it('« À revoir » est en corail quand il n\'est pas choisi, comme dans la révision', () => {
+    seedHistory(record)
+    renderDetail(RECORD_ID)
+    fireEvent.click(screen.getByRole('button', { name: 'Toutes (4)' }))
+    expect(screen.getByRole('button', { name: 'À revoir (2)' })).toHaveClass('bg-coral')
+    expect(screen.getByRole('button', { name: 'Toutes (4)' })).not.toHaveClass('bg-coral')
+  })
+
   it('« Votre réponse » fausse et « Bonne réponse »', () => {
     seedHistory(record)
     renderDetail(RECORD_ID)
