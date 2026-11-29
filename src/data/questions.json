@@ -3223,7 +3223,7 @@
       "1848",
       "1787"
     ],
-    "explanation": "La Révolution française a débuté en 1789, avec la convocation des États généraux (mai), la création de l'Assemblée nationale (juin) et la prise de la Bastille (14 juillet 1789). Elle a profondément transformé la France et influencé le monde entier.",
+    "explanation": "La Révolution française a commencé en 1789. En mai, le roi réunit les États généraux, une assemblée de représentants du pays. En juin, l'Assemblée nationale est créée. Le 14 juillet, le peuple prend la Bastille. Cette révolution a profondément changé la France et le monde.",
     "answers": [
       "1789"
     ],
@@ -3251,7 +3251,7 @@
       "Un maréchal de France commandant des armées alliées en 1918",
       "Un neveu d'Empereur devenu président puis Empereur des Français"
     ],
-    "explanation": "Napoléon Bonaparte (1769-1821) fut général de la Révolution, Premier Consul (1799-1804) puis Empereur des Français (1804-1815). Il a réformé l'administration française (Code civil, Légion d'honneur, lycées), mais fut vaincu à Waterloo en 1815.",
+    "explanation": "Napoléon Bonaparte (1769-1821) était un général de la Révolution. Il a été Premier Consul de 1799 à 1804, puis Empereur des Français de 1804 à 1815. Il a réformé l'administration : Code civil, Légion d'honneur, lycées. Il a été vaincu à Waterloo en 1815.",
     "answers": [
       "Un général de la Révolution devenu Empereur des Français"
     ],
@@ -3278,7 +3278,7 @@
       "Ludwig van Beethoven",
       "Rembrandt"
     ],
-    "explanation": "Ces cinq personnages sont français : Charles de Gaulle (général et homme d'État du XXe siècle), Molière (auteur de théâtre du XVIIe siècle), Napoléon Bonaparte (chef d'État du début du XIXe siècle), Marie Curie (scientifique née en Pologne et devenue française, deux fois prix Nobel) et Victor Hugo (écrivain du XIXe siècle, auteur des Misérables). Shakespeare, Cervantès, Dante, Goethe, Léonard de Vinci, Newton, Beethoven et Rembrandt sont nés dans d'autres pays d'Europe.",
+    "explanation": "Charles de Gaulle est un général et homme d'État français du XXe siècle. Molière (théâtre, XVIIe siècle), Napoléon Bonaparte (début du XIXe siècle) et Victor Hugo (écrivain, XIXe siècle) sont aussi français. Marie Curie, née en Pologne, est devenue française et a reçu deux prix Nobel. Shakespeare, Cervantès, Dante, Goethe, Léonard de Vinci, Newton, Beethoven et Rembrandt sont nés dans d'autres pays d'Europe.",
     "answers": [
       "Charles de Gaulle",
       "Molière",
@@ -3307,7 +3307,7 @@
       "La VIe République",
       "La Ire République"
     ],
-    "explanation": "La France vit sous la Ve République depuis la Constitution du 4 octobre 1958. Avant elle, il y a eu la Ire République (1792), la IIe (1848), la IIIe (1870-1940) et la IVe (1946-1958), entre lesquelles se sont succédé des empires et des monarchies.",
+    "explanation": "La France vit sous la Ve République depuis la Constitution du 4 octobre 1958. Avant elle, il y a eu la Ire République (1792), la IIe (1848), la IIIe (1870-1940) et la IVe (1946-1958). Entre ces Républiques, des empires et des monarchies se sont succédé.",
     "answers": [
       "La Ve République"
     ],
@@ -3337,7 +3337,7 @@
       "Les crimes commis au Rwanda en 1994",
       "La déportation des opposants soviétiques dans les goulags"
     ],
-    "explanation": "La Shoah (mot hébreu signifiant « catastrophe ») désigne le génocide des Juifs organisé par l'Allemagne nazie pendant la Seconde Guerre mondiale : environ 6 millions de Juifs ont été assassinés, notamment dans les camps d'extermination comme Auschwitz-Birkenau ou Treblinka. En France, le régime de Vichy a collaboré aux persécutions (rafle du Vel d'Hiv, 16 et 17 juillet 1942) ; l'État a reconnu officiellement sa responsabilité en 1995.",
+    "explanation": "La Shoah est le génocide des Juifs d'Europe par l'Allemagne nazie, pendant la Seconde Guerre mondiale. « Shoah » est un mot hébreu qui signifie « catastrophe ». Environ 6 millions de Juifs ont été assassinés, notamment dans les camps d'extermination d'Auschwitz-Birkenau ou de Treblinka. En France, le régime de Vichy a participé aux persécutions. Exemple : la rafle du Vel d'Hiv, les 16 et 17 juillet 1942. En 1995, l'État a reconnu officiellement sa responsabilité.",
     "answers": [
       "Le génocide des Juifs d'Europe par l'Allemagne nazie"
     ],
@@ -3365,7 +3365,7 @@
       "La Nouvelle-Zélande",
       "Les Philippines"
     ],
-    "explanation": "La France a constitué un empire colonial en deux temps : aux XVIIe et XVIIIe siècles (Nouvelle-France au Canada, Antilles, Guyane, comptoirs des Indes), puis aux XIXe et XXe siècles en Afrique (Algérie conquise en 1830, Sénégal, protectorats de Tunisie et du Maroc), à Madagascar et en Asie (Indochine, dont le Vietnam). La plupart de ces territoires sont devenus indépendants dans les années 1950 et 1960.",
+    "explanation": "L'Algérie a été colonisée par la France, qui la conquiert en 1830. L'empire colonial s'est construit en deux temps. Aux XVIIe et XVIIIe siècles : Nouvelle-France (Canada), Antilles, Guyane, comptoirs en Inde. Aux XIXe et XXe siècles : Algérie, Sénégal, protectorats de Tunisie et du Maroc, Madagascar, Indochine (dont le Vietnam). La plupart sont devenus indépendants dans les années 1950 et 1960.",
     "answers": [
       "L'Algérie",
       "Le Maroc",
@@ -3398,7 +3398,7 @@
       "Jean Jaurès militant socialiste du début du XXe siècle",
       "Georges Clemenceau pendant la IIIe République"
     ],
-    "explanation": "Jules Ferry, ministre de l'Instruction publique puis président du Conseil, a rendu l'école primaire gratuite (1881), puis laïque et obligatoire de 6 à 13 ans (1882). Ces lois ont transformé la France en instruisant l'ensemble des enfants dans des valeurs républicaines, loin de toute influence religieuse.",
+    "explanation": "Jules Ferry, ministre de l'Instruction publique puis président du Conseil, a rendu l'école gratuite, laïque et obligatoire. La loi de 1881 rend l'école primaire gratuite. Celle de 1882 la rend laïque, sans influence religieuse, et obligatoire de 6 à 13 ans. Ces lois instruisent tous les enfants dans les valeurs de la République.",
     "answers": [
       "Jules Ferry, par les lois scolaires de 1881-1882"
     ],
@@ -3428,7 +3428,7 @@
       "De 1935 à 1945",
       "De 1943 à 1947"
     ],
-    "explanation": "La Seconde Guerre mondiale commence le 1er septembre 1939 avec l'invasion de la Pologne par l'armée allemande. Elle s'achève en Europe le 8 mai 1945 avec la capitulation de l'Allemagne, puis en Asie le 2 septembre 1945 avec celle du Japon. Elle a fait plus de 60 millions de morts, soldats et civils.",
+    "explanation": "La Seconde Guerre mondiale a eu lieu de 1939 à 1945. Elle commence le 1er septembre 1939, quand l'armée allemande envahit la Pologne. En Europe, elle s'achève le 8 mai 1945 avec la capitulation de l'Allemagne. En Asie, elle s'achève le 2 septembre 1945 avec celle du Japon. Elle a fait plus de 60 millions de morts, soldats et civils.",
     "answers": [
       "De 1939 à 1945"
     ],
@@ -3458,7 +3458,7 @@
       "De 1916 à 1920",
       "De 1908 à 1914"
     ],
-    "explanation": "La Première Guerre mondiale s'est déroulée de 1914 à 1918. Elle a fait plus de 10 millions de morts, dont 9 millions de soldats. Les combats ont pris fin avec l'armistice du 11 novembre 1918, signé dans la forêt de Compiègne.",
+    "explanation": "La Première Guerre mondiale a eu lieu de 1914 à 1918. Les combats ont pris fin avec l'armistice du 11 novembre 1918, signé dans la forêt de Compiègne. Cette guerre a fait plus de 10 millions de morts, dont 9 millions de soldats.",
     "answers": [
       "De 1914 à 1918"
     ],
@@ -3486,7 +3486,7 @@
       "1955",
       "1992"
     ],
-    "explanation": "La CEE a été créée par le Traité de Rome signé le 25 mars 1957 par les 6 pays fondateurs : France, Allemagne de l'Ouest, Italie, Belgique, Pays-Bas et Luxembourg. Elle est devenue l'Union européenne par le Traité de Maastricht en 1992.",
+    "explanation": "La Communauté économique européenne (CEE) a été créée en 1957, par le traité de Rome signé le 25 mars. Six pays fondateurs l'ont signé : la France, l'Allemagne de l'Ouest, l'Italie, la Belgique, les Pays-Bas et le Luxembourg. Elle est devenue l'Union européenne par le traité de Maastricht, en 1992.",
     "answers": [
       "1957"
     ],
@@ -3514,7 +3514,7 @@
       "L'anniversaire de la signature du traité de Versailles",
       "La commémoration générale de la Révolution française"
     ],
-    "explanation": "Le 11 novembre commémore l'armistice du 11 novembre 1918, signé à Rethondes, dans la forêt de Compiègne, qui met fin aux combats de la Première Guerre mondiale. Ce jour férié est marqué par des cérémonies d'hommage aux soldats morts pour la France, notamment à l'Arc de Triomphe, devant la tombe du Soldat inconnu.",
+    "explanation": "Le 11 novembre rappelle l'armistice de 1918, signé à Rethondes, dans la forêt de Compiègne. Un armistice est un accord qui arrête les combats. Le 11 novembre 1918, les combats de la Première Guerre mondiale prennent donc fin. Ce jour férié rend hommage aux soldats morts pour la France. Des cérémonies ont lieu notamment à l'Arc de Triomphe, devant la tombe du Soldat inconnu.",
     "answers": [
       "L'armistice de la Première Guerre mondiale"
     ],
@@ -3542,7 +3542,7 @@
       "Alain Poher",
       "Pierre Pflimlin"
     ],
-    "explanation": "Charles de Gaulle a été le premier Président de la Ve République, élu le 21 décembre 1958 par un collège de grands électeurs, puis réélu au suffrage universel direct en 1965. Il a démissionné en 1969 après l'échec d'un référendum.",
+    "explanation": "Charles de Gaulle a été le premier Président de la Ve République. Le 21 décembre 1958, il est élu par un collège de grands électeurs. En 1965, il est réélu au suffrage universel direct, c'est-à-dire directement par les citoyens eux-mêmes. Il démissionne en 1969, après l'échec d'un référendum.",
     "answers": [
       "Charles de Gaulle"
     ],
@@ -3570,7 +3570,7 @@
       "1944",
       "1960"
     ],
-    "explanation": "L'esclavage a été aboli définitivement en 1848 sous la IIe République, grâce à Victor Schoelcher. Une première abolition avait eu lieu en 1794 pendant la Révolution, mais Napoléon l'avait rétabli en 1802 dans les colonies françaises.",
+    "explanation": "L'esclavage a été aboli définitivement en 1848, sous la IIe République, grâce à Victor Schoelcher. Une première abolition avait eu lieu en 1794, pendant la Révolution. Mais Napoléon a rétabli l'esclavage en 1802 dans les colonies françaises.",
     "answers": [
       "1848"
     ],
@@ -3599,7 +3599,7 @@
       "1968",
       "1870"
     ],
-    "explanation": "La gratuité de l'enseignement primaire public a été instaurée par la loi Jules Ferry du 16 juin 1881. L'année suivante, la loi du 28 mars 1882 rendait l'école obligatoire et laïque. Ces réformes ont permis à tous les enfants français d'accéder à l'éducation.",
+    "explanation": "L'école primaire publique est gratuite depuis la loi Jules Ferry du 16 juin 1881. L'année suivante, la loi du 28 mars 1882 la rend obligatoire et laïque. Grâce à ces réformes, tous les enfants français peuvent aller à l'école.",
     "answers": [
       "1881"
     ],
@@ -3624,7 +3624,7 @@
       "Six Républiques",
       "Sept Républiques"
     ],
-    "explanation": "Il y a eu cinq Républiques en France : la Ire (1792-1799, suivie du Consulat jusqu'en 1804), la IIe (1848-1851), la IIIe (1870-1940), la IVe (1946-1958) et la Ve (depuis 1958). Entre elles se sont succédé des empires (Premier et Second Empire), des monarchies (Restauration, Monarchie de Juillet) et le régime de Vichy.",
+    "explanation": "Il y a eu cinq Républiques en France. La Ire (1792-1799) est suivie du Consulat, jusqu'en 1804. Puis viennent la IIe (1848-1851), la IIIe (1870-1940), la IVe (1946-1958) et la Ve (depuis 1958). Entre elles se sont succédé le Premier et le Second Empire. Il y a eu aussi la Restauration, la Monarchie de Juillet et le régime de Vichy.",
     "answers": [
       "Cinq Républiques"
     ],
@@ -3652,7 +3652,7 @@
       "Charles X",
       "Louis-Philippe Ier"
     ],
-    "explanation": "Louis XVI était roi de France au début de la Révolution française, en 1789. Après sa fuite manquée de 1791, il est renversé le 10 août 1792, jugé par la Convention, puis guillotiné le 21 janvier 1793 à Paris, place de la Révolution (actuelle place de la Concorde).",
+    "explanation": "Louis XVI était le roi de France au début de la Révolution, en 1789. Il tente de fuir en 1791, mais il est arrêté. Il est renversé le 10 août 1792, puis jugé par la Convention. Il est guillotiné le 21 janvier 1793 à Paris, place de la Révolution, aujourd'hui place de la Concorde.",
     "answers": [
       "Louis XVI"
     ],
@@ -3679,7 +3679,7 @@
       "Pierre Mendès France",
       "Léon Blum"
     ],
-    "explanation": "La Ve République a été fondée par le général Charles de Gaulle en 1958. Rappelé au pouvoir lors de la crise algérienne, il fit adopter par référendum la Constitution du 4 octobre 1958, qui renforce le pouvoir exécutif et donne au Président un rôle central.",
+    "explanation": "Le général Charles de Gaulle a fondé la Ve République en 1958. Il est rappelé au pouvoir pendant la crise algérienne. Il fait adopter par référendum la Constitution du 4 octobre 1958. Cette Constitution renforce le pouvoir exécutif et donne au Président un rôle central.",
     "answers": [
       "Charles de Gaulle"
     ],
@@ -3707,7 +3707,7 @@
       "La création de l'Union européenne, par le traité de Maastricht",
       "La naissance de Napoléon Bonaparte, en Corse"
     ],
-    "explanation": "Le 14 juillet est la fête nationale depuis 1880. Elle commémore la prise de la Bastille du 14 juillet 1789, qui marque le début de la Révolution française, et la fête de la Fédération du 14 juillet 1790. Elle est célébrée par un défilé militaire sur les Champs-Élysées, des feux d'artifice et des bals populaires.",
+    "explanation": "Le 14 juillet est la fête nationale depuis 1880. Il rappelle la prise de la Bastille, le 14 juillet 1789, qui marque le début de la Révolution française. Il rappelle aussi la fête de la Fédération, le 14 juillet 1790. On le célèbre par un défilé militaire sur les Champs-Élysées, des feux d'artifice et des bals populaires.",
     "answers": [
       "La fête nationale, en souvenir de la prise de la Bastille"
     ],
@@ -3735,7 +3735,7 @@
       "La guerre des Boers",
       "La guerre de Cent Ans"
     ],
-    "explanation": "La Première Guerre mondiale (1914-1918), appelée aussi la Grande Guerre, a opposé la Triple Entente (France, Royaume-Uni, Russie), rejointe en 1917 par les États-Unis, aux empires allemand et austro-hongrois. Elle a fait plus de 10 millions de morts, dont 9 millions de soldats.",
+    "explanation": "La Première Guerre mondiale, aussi appelée la Grande Guerre, a eu lieu de 1914 à 1918. Elle a opposé la Triple Entente (France, Royaume-Uni, Russie) aux empires allemand et austro-hongrois. Les États-Unis ont rejoint la Triple Entente en 1917. Cette guerre a fait plus de 10 millions de morts, dont 9 millions de soldats.",
     "answers": [
       "La Première Guerre mondiale"
     ],
@@ -3764,7 +3764,7 @@
       "C'est l'année des premières élections législatives de la IIIe République",
       "C'est l'année de l'adoption de l'euro comme monnaie nationale"
     ],
-    "explanation": "En 1958, la crise politique liée à la guerre d'Algérie entraîne le retour au pouvoir du général de Gaulle. Il fait adopter par référendum (le 28 septembre 1958) une nouvelle Constitution, fondant la Ve République, promulguée le 4 octobre 1958.",
+    "explanation": "En 1958, la France adopte par référendum la Constitution de la Ve République. La guerre d'Algérie provoque une crise politique et ramène le général de Gaulle au pouvoir. Il fait adopter par référendum, le 28 septembre 1958, une nouvelle Constitution. Elle fonde la Ve République et elle est promulguée le 4 octobre 1958.",
     "answers": [
       "C'est l'année de l'adoption de la Constitution de la Ve République par référendum"
     ],
@@ -3792,7 +3792,7 @@
       "Le Nil",
       "L'Amazone"
     ],
-    "explanation": "La France métropolitaine compte cinq fleuves : la Loire, le plus long (1 020 km), qui se jette dans l'océan Atlantique ; la Seine, qui traverse Paris ; la Garonne, qui traverse Toulouse et Bordeaux ; le Rhône, qui se jette dans la Méditerranée ; et le Rhin, qui longe une partie de la frontière avec l'Allemagne.",
+    "explanation": "La Loire est un fleuve de France. C'est le plus long : 1 020 km. Elle se jette dans l'océan Atlantique. La France métropolitaine compte cinq fleuves. La Seine traverse Paris. La Garonne traverse Toulouse et Bordeaux. Le Rhône se jette dans la Méditerranée. Le Rhin longe une partie de la frontière avec l'Allemagne.",
     "answers": [
       "La Loire",
       "La Seine",
@@ -3822,7 +3822,7 @@
       "Liège",
       "Barcelone"
     ],
-    "explanation": "Paris, Lyon, Marseille, Bordeaux, Toulouse, Nantes, Strasbourg et Lille sont parmi les plus grandes villes de France, à la tête de ses principales métropoles. Madrid et Barcelone sont en Espagne, Genève et Berne en Suisse, Turin en Italie, Bruxelles et Liège en Belgique, Luxembourg au Luxembourg.",
+    "explanation": "Paris est une ville française : c'est la capitale. Lyon, Marseille, Bordeaux, Toulouse, Nantes, Strasbourg et Lille sont aussi de grandes villes de France. Elles sont à la tête des principales métropoles. Madrid et Barcelone sont en Espagne. Genève et Berne sont en Suisse. Turin est en Italie. Bruxelles et Liège sont en Belgique. Luxembourg est au Luxembourg.",
     "answers": [
       "Paris",
       "Lyon",
@@ -3856,7 +3856,7 @@
       "L'océan Austral",
       "La mer Baltique"
     ],
-    "explanation": "L'océan Atlantique borde la côte ouest de la France, des côtes bretonnes jusqu'aux Pyrénées. Les côtes bretonnes, vendéennes, charentaises et basques donnent sur cet océan. Au nord, la Manche borde également la France, et au sud, la mer Méditerranée.",
+    "explanation": "L'océan Atlantique borde la côte ouest de la France, des côtes bretonnes jusqu'aux Pyrénées. Il touche les côtes de Bretagne, de Vendée, de Charente et du Pays basque. Au nord, la France est aussi bordée par la Manche. Au sud, elle est bordée par la mer Méditerranée.",
     "answers": [
       "L'océan Atlantique"
     ],
@@ -3883,7 +3883,7 @@
       "Le chef-lieu de la Normandie",
       "Une ville-État comme Monaco"
     ],
-    "explanation": "Paris est la capitale de la France. C'est le siège des grandes institutions de la République : présidence (Élysée), Premier ministre (Matignon), Assemblée nationale, Sénat… La région Île-de-France, autour de Paris, compte environ 12,4 millions d'habitants : c'est la région la plus peuplée du pays.",
+    "explanation": "Paris est la capitale de la France. Les grandes institutions de la République y ont leur siège. On y trouve la présidence (l'Élysée), le Premier ministre (Matignon), l'Assemblée nationale et le Sénat. La région Île-de-France, autour de Paris, compte environ 12,4 millions d'habitants. C'est la région la plus peuplée du pays.",
     "answers": [
       "La capitale de la France"
     ],
@@ -3911,7 +3911,7 @@
       "Lille",
       "Nice"
     ],
-    "explanation": "Paris est la capitale de la France : c'est le cœur politique, économique et administratif du pays. La région Île-de-France, autour de Paris, compte environ 12,4 millions d'habitants, soit environ 18 % de la population française.",
+    "explanation": "Paris est la capitale de la France. C'est le cœur politique, économique et administratif du pays. La région Île-de-France, autour de Paris, compte environ 12,4 millions d'habitants. Cela représente environ 18 % de la population française.",
     "answers": [
       "Paris"
     ],
@@ -3939,7 +3939,7 @@
       "En Europe de l'Est",
       "En Amérique centrale"
     ],
-    "explanation": "La France métropolitaine se situe en Europe occidentale. Elle est bordée par la mer du Nord et la Manche au nord, l'Atlantique à l'ouest, la Méditerranée au sud, et partage des frontières terrestres avec la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, Monaco, l'Espagne et Andorre.",
+    "explanation": "La France métropolitaine se situe en Europe occidentale. Au nord, elle est bordée par la mer du Nord et la Manche. À l'ouest, c'est l'Atlantique, et au sud, la Méditerranée. Ses huit voisins terrestres sont la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, Monaco, l'Espagne et Andorre.",
     "answers": [
       "En Europe occidentale"
     ],
@@ -3969,7 +3969,7 @@
       "Les îles Canaries",
       "Malte"
     ],
-    "explanation": "La Martinique, la Guadeloupe, La Réunion et Mayotte sont des îles qui forment, avec la Guyane, les 5 départements et régions d'outre-mer (DROM) de la France. Les lois françaises s'y appliquent comme en France hexagonale, avec parfois des adaptations.",
+    "explanation": "La Martinique est une île et un département d'outre-mer. La Guadeloupe, La Réunion et Mayotte sont aussi des îles. Avec la Guyane, ces territoires forment les 5 départements et régions d'outre-mer (DROM). Les lois françaises s'y appliquent comme en France hexagonale, parfois avec des adaptations.",
     "answers": [
       "La Martinique",
       "La Guadeloupe",
@@ -4002,7 +4002,7 @@
       "16 régions",
       "20 régions"
     ],
-    "explanation": "Depuis la réforme territoriale de 2016, la France métropolitaine compte 13 régions (contre 22 auparavant). En ajoutant les 5 régions d'outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte), la France compte 18 régions au total.",
+    "explanation": "Depuis la réforme territoriale de 2016, la France métropolitaine compte 13 régions. Avant, elle en comptait 22. Il y a aussi 5 régions d'outre-mer : la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte. Cela fait 18 régions au total.",
     "answers": [
       "13 régions"
     ],
@@ -4030,7 +4030,7 @@
       "Limoges",
       "Grenoble"
     ],
-    "explanation": "Marseille est l'un des 7 grands ports maritimes de France métropolitaine, avec Dunkerque, Le Havre, Rouen, Nantes-Saint-Nazaire, La Rochelle et Bordeaux. Ces grands ports, gérés par l'État, traitent plus de 80 % du trafic maritime français de marchandises.",
+    "explanation": "Marseille est l'un des 7 grands ports maritimes de France métropolitaine. Les six autres sont Dunkerque, Le Havre, Rouen, Nantes-Saint-Nazaire, La Rochelle et Bordeaux. L'État gère ces grands ports. Ils traitent plus de 80 % du trafic maritime français de marchandises.",
     "answers": [
       "Marseille",
       "Le Havre",
@@ -4059,7 +4059,7 @@
       "La mer Égée",
       "La mer des Caraïbes"
     ],
-    "explanation": "La mer Méditerranée borde le sud de la France, de la frontière espagnole (Pyrénées-Orientales) à la frontière italienne (Alpes-Maritimes). Marseille, Nice, Toulon et Sète sont des villes de cette côte.",
+    "explanation": "La mer Méditerranée borde le sud de la France métropolitaine. Elle va de la frontière espagnole (Pyrénées-Orientales) à la frontière italienne (Alpes-Maritimes). Marseille, Nice, Toulon et Sète sont des villes de cette côte.",
     "answers": [
       "La mer Méditerranée"
     ],
@@ -4087,7 +4087,7 @@
       "Strasbourg",
       "Nantes"
     ],
-    "explanation": "Marseille, Nice, Toulon et Sète sont des villes portuaires du littoral méditerranéen. Bordeaux, Brest, Nantes et Biarritz sont tournées vers l'océan Atlantique, Dunkerque et Calais vers la mer du Nord et la Manche, tandis que Rennes et Strasbourg sont à l'intérieur des terres.",
+    "explanation": "Marseille est au bord de la mer Méditerranée, comme Nice, Toulon et Sète. Ce sont des villes portuaires du littoral méditerranéen. Bordeaux, Brest, Nantes et Biarritz sont tournées vers l'océan Atlantique. Dunkerque et Calais sont tournées vers la mer du Nord et la Manche. Rennes et Strasbourg sont à l'intérieur des terres.",
     "answers": [
       "Marseille",
       "Nice",
@@ -4118,7 +4118,7 @@
       "Dans la mer Baltique, au nord de l'Europe",
       "Dans la mer Adriatique, à côté de l'Italie"
     ],
-    "explanation": "La Corse est une île française de la mer Méditerranée, située au sud-est de la France continentale. Elle compte deux départements, la Corse-du-Sud et la Haute-Corse ; ses principales villes sont Ajaccio et Bastia.",
+    "explanation": "La Corse est une île française de la mer Méditerranée. Elle se trouve au sud-est de la France continentale. Elle compte deux départements : la Corse-du-Sud et la Haute-Corse. Ses principales villes sont Ajaccio et Bastia.",
     "answers": [
       "Dans la mer Méditerranée, au sud-est de la France continentale"
     ],
@@ -4148,7 +4148,7 @@
       "Les Apennins",
       "Les Carpates"
     ],
-    "explanation": "Les Alpes marquent la limite entre la France et l'Italie, et en partie la Suisse. Elles abritent le mont Blanc, point culminant de la France (environ 4 800 mètres). Les Pyrénées séparent la France de l'Espagne au sud.",
+    "explanation": "Les Alpes marquent la limite entre la France et l'Italie. Elles marquent aussi, en partie, la limite avec la Suisse. On y trouve le mont Blanc, le point le plus haut de la France (environ 4 800 mètres). Les Pyrénées, elles, séparent la France de l'Espagne, au sud.",
     "answers": [
       "Les Alpes"
     ],
@@ -4178,7 +4178,7 @@
       "Un sculpteur et peintre de la Renaissance italienne",
       "Un mathématicien et homme politique de la Révolution française"
     ],
-    "explanation": "Molière (Jean-Baptiste Poquelin, 1622-1673) est l'un des plus grands auteurs de la littérature française. Dramaturge et comédien, il a écrit des comédies qui mettent en scène les travers humains : Tartuffe, Le Misanthrope, L'Avare, Le Bourgeois Gentilhomme, Les Femmes savantes…",
+    "explanation": "Molière (Jean-Baptiste Poquelin, 1622-1673) était un dramaturge et comédien français du XVIIe siècle. C'est l'un des plus grands auteurs de la littérature française. Il a écrit des comédies sur les défauts des humains. Par exemple : Tartuffe, Le Misanthrope, L'Avare, Le Bourgeois Gentilhomme, Les Femmes savantes…",
     "answers": [
       "Un dramaturge et comédien français du XVIIe siècle"
     ],
@@ -4207,7 +4207,7 @@
       "Un sculpteur français auteur du Penseur",
       "Un ingénieur français concepteur de la tour éponyme"
     ],
-    "explanation": "Charles Baudelaire (1821-1867) est l'un des plus grands poètes français. Son recueil Les Fleurs du Mal (1857), d'abord censuré pour immoralité, est aujourd'hui considéré comme un chef-d'œuvre de la poésie moderne. Il a également traduit Edgar Allan Poe en français.",
+    "explanation": "Charles Baudelaire (1821-1867) était un poète français du XIXe siècle. C'est l'un des plus grands poètes français. Son recueil Les Fleurs du Mal (1857) a d'abord été censuré pour immoralité. Aujourd'hui, on le considère comme un chef-d'œuvre de la poésie moderne. Baudelaire a aussi traduit Edgar Allan Poe en français.",
     "answers": [
       "Un poète français du XIXe siècle"
     ],
@@ -4236,7 +4236,7 @@
       "Une romancière française du XXe siècle élue à l'Académie française",
       "Une philosophe et mystique française du XXe siècle"
     ],
-    "explanation": "George Sand (pseudonyme d'Aurore Dupin, 1804-1876) est une grande romancière française romantique, auteure de La Mare au Diable, Indiana, La Petite Fadette… Figure pionnière du féminisme, elle fut la compagne du compositeur Chopin et s'engagea politiquement pour les droits des femmes et des travailleurs.",
+    "explanation": "George Sand (pseudonyme d'Aurore Dupin, 1804-1876) était une romancière française du XIXe siècle. Elle a écrit La Mare au Diable, Indiana, La Petite Fadette… C'est une grande romancière du mouvement romantique. Elle fut pionnière du féminisme et compagne du compositeur Chopin. Elle s'est engagée pour les droits des femmes et des travailleurs.",
     "answers": [
       "Une romancière française du XIXe siècle"
     ],
@@ -4265,7 +4265,7 @@
       "Une militante anarchiste française, engagée dans la Commune de Paris",
       "Une philosophe et mystique française, figure de la pensée spirituelle"
     ],
-    "explanation": "Simone de Beauvoir (1908-1986) était une philosophe existentialiste, romancière et féministe française. Son œuvre maîtresse, Le Deuxième Sexe (1949), analyse la condition des femmes dans la société et a profondément influencé le féminisme mondial. Elle était la compagne de Jean-Paul Sartre.",
+    "explanation": "Simone de Beauvoir (1908-1986) était une philosophe existentialiste, romancière et féministe française. Son œuvre principale, Le Deuxième Sexe (1949), analyse la condition des femmes dans la société. Elle a profondément influencé le féminisme dans le monde. Elle était la compagne de Jean-Paul Sartre.",
     "answers": [
       "Une philosophe et écrivaine française, figure majeure du féminisme"
     ],
@@ -4294,7 +4294,7 @@
       "Un cinéaste français fondateur de la Nouvelle Vague",
       "Un juriste français père de la Déclaration universelle des droits de l'homme"
     ],
-    "explanation": "Albert Camus (1913-1960), né en Algérie française, est l'un des plus grands écrivains du XXe siècle. Auteur de L'Étranger et La Peste, il a reçu le prix Nobel de littérature en 1957. Sa philosophie de l'absurde est un pilier de la pensée française.",
+    "explanation": "Albert Camus (1913-1960) était un écrivain et philosophe français, né en Algérie française. Il a reçu le prix Nobel de littérature en 1957. Il a écrit L'Étranger et La Peste. C'est l'un des plus grands écrivains du XXe siècle. Sa philosophie de l'absurde est un pilier de la pensée française.",
     "answers": [
       "Un écrivain et philosophe français né en Algérie, prix Nobel de littérature"
     ],
@@ -4324,7 +4324,7 @@
       "Un cinéaste français fondateur de la Nouvelle Vague",
       "Un architecte français créateur des entrées du métro parisien"
     ],
-    "explanation": "Paul Cézanne (1839-1906) est un peintre post-impressionniste dont les œuvres ont jeté les bases du cubisme et de l'art moderne. Ses représentations de la montagne Sainte-Victoire sont parmi les plus célèbres de la peinture française.",
+    "explanation": "Paul Cézanne (1839-1906) était un peintre français post-impressionniste du XIXe siècle. Ses tableaux ont posé les bases du cubisme et de l'art moderne. Ses peintures de la montagne Sainte-Victoire comptent parmi les plus célèbres de la peinture française.",
     "answers": [
       "Un peintre français post-impressionniste du XIXe siècle"
     ],
@@ -4351,7 +4351,7 @@
       "Un architecte italien concepteur du Centre Pompidou",
       "Un poète symboliste français du XIXe siècle"
     ],
-    "explanation": "Marc Chagall (1887-1985), né en Russie, s'installe à Paris en 1923 et obtient la nationalité française en 1937. Ses œuvres, très colorées, mêlent traditions juives et russes. Il a notamment peint le plafond de l'Opéra Garnier, à Paris.",
+    "explanation": "Marc Chagall (1887-1985) était un peintre d'origine russe, naturalisé français. Né en Russie, il s'installe à Paris en 1923. Il obtient la nationalité française en 1937. Ses œuvres sont très colorées et mêlent traditions juives et russes. Il a notamment peint le plafond de l'Opéra Garnier, à Paris.",
     "answers": [
       "Un peintre d'origine russe naturalisé français"
     ],
@@ -4377,7 +4377,7 @@
       "Une scientifique française, double lauréate du prix Nobel",
       "Une danseuse italienne, fondatrice du ballet romantique"
     ],
-    "explanation": "Joséphine Baker (1906-1975), née aux États-Unis, s'installe à Paris en 1925, où elle devient une vedette du music-hall, puis se lance dans la chanson et le cinéma. Naturalisée française en 1937, elle rejoint la Résistance pendant la Seconde Guerre mondiale et lutte contre le racisme. Elle est entrée au Panthéon le 30 novembre 2021.",
+    "explanation": "Joséphine Baker (1906-1975) était une artiste américaine, naturalisée française en 1937. Née aux États-Unis, elle s'installe à Paris en 1925. Elle devient une vedette du music-hall, puis se lance dans la chanson et le cinéma. Pendant la Seconde Guerre mondiale, elle rejoint la Résistance. Elle lutte aussi contre le racisme. Elle est entrée au Panthéon le 30 novembre 2021.",
     "answers": [
       "Une artiste américaine naturalisée française, résistante et entrée au Panthéon"
     ],
@@ -4403,7 +4403,7 @@
       "Simone Veil",
       "Marie-Antoinette"
     ],
-    "explanation": "Édith Piaf (1915-1963), surnommée « La Môme Piaf », est l'une des chanteuses françaises les plus célèbres dans le monde. Elle est connue pour des chansons comme La Vie en rose, Non, je ne regrette rien, L'Hymne à l'amour et Milord. Sa voix puissante et ses chansons sur l'amour et la vie sont devenues emblématiques de la chanson française.",
+    "explanation": "Édith Piaf (1915-1963), surnommée « La Môme Piaf », est l'une des chanteuses françaises les plus célèbres dans le monde. On connaît ses chansons La Vie en rose, Non, je ne regrette rien, L'Hymne à l'amour et Milord. Sa voix puissante et ses chansons sur l'amour et la vie sont devenues un symbole de la chanson française.",
     "answers": [
       "Édith Piaf"
     ],
@@ -4430,7 +4430,7 @@
       "Une académie nationale, celle des beaux-arts",
       "Un palais de justice, le principal de Paris"
     ],
-    "explanation": "Le Louvre, à Paris, est un ancien palais royal devenu musée pendant la Révolution française. C'est l'un des musées les plus prestigieux et les plus visités au monde ; il abrite notamment la Joconde de Léonard de Vinci.",
+    "explanation": "Le Louvre est un musée national, l'un des plus prestigieux et des plus visités au monde. Il se trouve à Paris. C'était un palais royal. Il est devenu un musée pendant la Révolution française. Il abrite notamment la Joconde de Léonard de Vinci.",
     "answers": [
       "Un musée national, l'un des plus prestigieux au monde"
     ],
@@ -4456,7 +4456,7 @@
       "Un sculpteur français de la cour de Louis XIV",
       "Un architecte français du XVIIe siècle concepteur de grands châteaux"
     ],
-    "explanation": "Jean de la Fontaine (1621-1695) est un poète français du siècle de Louis XIV, célèbre pour ses Fables (12 livres), courtes histoires mettant en scène des animaux pour illustrer des maximes morales. La Cigale et la Fourmi, Le Corbeau et le Renard sont parmi les plus connues.",
+    "explanation": "Jean de la Fontaine (1621-1695) était un poète français, du siècle de Louis XIV. Il est célèbre pour ses Fables (12 livres), de courtes histoires d'animaux qui illustrent des leçons de morale. La Cigale et la Fourmi et Le Corbeau et le Renard sont parmi les plus connues.",
     "answers": [
       "Un poète et fabuliste français du XVIIe siècle"
     ],
@@ -4483,7 +4483,7 @@
       "Jorge Luis Borges",
       "Thomas Mann"
     ],
-    "explanation": "Victor Hugo, Molière, Albert Camus, Gustave Flaubert et Émile Zola sont des écrivains français. Kafka (Prague), Dostoïevski et Tolstoï (Russie), Joyce (Irlande), Hemingway (États-Unis), García Márquez (Colombie), Borges (Argentine) et Thomas Mann (Allemagne) sont des écrivains étrangers.",
+    "explanation": "Victor Hugo est un écrivain français, comme Molière, Albert Camus, Gustave Flaubert et Émile Zola. Kafka (Prague), Dostoïevski et Tolstoï (Russie) et Joyce (Irlande) sont des écrivains étrangers. Hemingway (États-Unis), García Márquez (Colombie), Borges (Argentine) et Thomas Mann (Allemagne) le sont aussi.",
     "answers": [
       "Victor Hugo",
       "Molière",
@@ -4515,7 +4515,7 @@
       "À Rouen",
       "À Nantes"
     ],
-    "explanation": "La tour Eiffel se trouve à Paris, sur le Champ-de-Mars (7e arrondissement). Construite par l'ingénieur Gustave Eiffel pour l'Exposition universelle de 1889, qui fêtait les 100 ans de la Révolution française, elle mesure 330 mètres avec ses antennes. C'est un symbole de Paris et de la France.",
+    "explanation": "La tour Eiffel se trouve à Paris, sur le Champ-de-Mars (7e arrondissement). L'ingénieur Gustave Eiffel l'a construite pour l'Exposition universelle de 1889. Cette exposition fêtait les 100 ans de la Révolution française. La tour mesure 330 mètres avec ses antennes. C'est un symbole de Paris et de la France.",
     "answers": [
       "À Paris"
     ],
@@ -4543,7 +4543,7 @@
       "Le 26 décembre",
       "Le 5 décembre"
     ],
-    "explanation": "Noël est célébré le 25 décembre en France et dans la plupart des pays chrétiens. C'est un jour férié en France, même si la laïcité sépare religion et État. Le réveillon se tient traditionnellement le soir du 24 décembre, et les familles se réunissent pour le repas de Noël le 25 décembre.",
+    "explanation": "On célèbre Noël le 25 décembre, en France et dans la plupart des pays chrétiens. C'est un jour férié en France, même si la laïcité sépare la religion et l'État. Le réveillon a lieu traditionnellement le soir du 24 décembre. Les familles se réunissent pour le repas de Noël le 25 décembre.",
     "answers": [
       "Le 25 décembre"
     ],
@@ -6856,7 +6856,7 @@
       "Depuis 1804, sous le Premier Empire",
       "Depuis 1918, à la fin de la Première Guerre mondiale"
     ],
-    "explanation": "La devise « Liberté, Égalité, Fraternité » apparaît pendant la Révolution française, en 1789. Elle est adoptée officiellement en 1848, sous la IIe République, puis affichée sur les mairies et les écoles sous la IIIe République. Elle est toujours inscrite dans la Constitution de 1958.",
+    "explanation": "La devise « Liberté, Égalité, Fraternité » est officielle depuis 1848, sous la IIe République. Elle apparaît d'abord pendant la Révolution française, en 1789. Sous la IIIe République, on l'affiche sur les mairies et les écoles. Elle est toujours inscrite dans la Constitution de 1958.",
     "answers": [
       "Depuis 1848, sous la IIe République"
     ],
@@ -6881,7 +6881,7 @@
       "En 1848, lors de la IIe République",
       "En 1871, après la Commune de Paris"
     ],
-    "explanation": "La Déclaration des droits de l'homme et du citoyen a été adoptée le 26 août 1789 par l'Assemblée nationale constituante, pendant la Révolution française. Elle proclame les droits fondamentaux et fait toujours partie du bloc de constitutionnalité français.",
+    "explanation": "La Déclaration des droits de l'homme et du citoyen date de 1789, peu après la prise de la Bastille. L'Assemblée nationale constituante l'a adoptée le 26 août 1789, pendant la Révolution française. Elle proclame les droits fondamentaux. Elle fait toujours partie du bloc de constitutionnalité français, c'est-à-dire des textes que les lois doivent respecter.",
     "answers": [
       "En 1789, peu après la prise de la Bastille"
     ],
@@ -6905,7 +6905,7 @@
       "L'Exposition coloniale de 1931",
       "L'Exposition universelle de 1867, sous Napoléon III"
     ],
-    "explanation": "La tour Eiffel a été construite en deux ans par l'ingénieur Gustave Eiffel pour l'Exposition universelle de 1889, à Paris, qui fêtait les 100 ans de la Révolution française. Elle y représentait le génie industriel de la France.",
+    "explanation": "La tour Eiffel a été construite pour l'Exposition universelle de 1889, à Paris. Cette exposition fêtait les 100 ans de la Révolution française. L'ingénieur Gustave Eiffel l'a construite en deux ans. La tour représentait le génie industriel de la France.",
     "answers": [
       "L'Exposition universelle de 1889, centenaire de la Révolution"
     ],
@@ -6930,7 +6930,7 @@
       "Le Rhône",
       "La Garonne"
     ],
-    "explanation": "La Seine traverse Paris. Elle prend sa source en Bourgogne, près de Dijon, et se jette dans la Manche après 776 km. La Loire est le plus long fleuve de France, le Rhône se jette dans la Méditerranée et la Garonne traverse Toulouse et Bordeaux.",
+    "explanation": "La Seine est le fleuve qui traverse Paris. Elle prend sa source en Bourgogne, près de Dijon. Elle se jette dans la Manche après 776 km. La Loire est le plus long fleuve de France. Le Rhône se jette dans la Méditerranée. La Garonne traverse Toulouse et Bordeaux.",
     "answers": [
       "La Seine"
     ],
@@ -6955,7 +6955,7 @@
       "François Mitterrand",
       "Léon Blum"
     ],
-    "explanation": "Charles de Gaulle a fondé la Ve République en 1958, pendant la crise liée à la guerre d'Algérie : il a proposé une nouvelle Constitution, adoptée par référendum en septembre 1958. Il en a été le premier président, de 1959 à 1969.",
+    "explanation": "Charles de Gaulle a fondé la Ve République en 1958, pendant la crise liée à la guerre d'Algérie. Il a proposé une nouvelle Constitution. Les Français l'ont adoptée par référendum en septembre 1958. De Gaulle a ensuite été le premier président de la Ve République, de 1959 à 1969.",
     "answers": [
       "Charles de Gaulle"
     ],
@@ -6980,7 +6980,7 @@
       "La mer du Nord",
       "La mer des Caraïbes"
     ],
-    "explanation": "Le littoral méditerranéen français s'étend de la frontière espagnole (Pyrénées-Orientales) à la frontière italienne (Alpes-Maritimes), en passant par la Camargue et la Côte d'Azur. L'océan Atlantique borde la façade ouest.",
+    "explanation": "La mer Méditerranée borde la Côte d'Azur, où se trouve Nice. Le littoral méditerranéen français va de la frontière espagnole (Pyrénées-Orientales) à la frontière italienne (Alpes-Maritimes). Il passe par la Camargue et la Côte d'Azur. L'océan Atlantique, lui, borde la façade ouest.",
     "answers": [
       "La mer Méditerranée"
     ],
@@ -7005,7 +7005,7 @@
       "Il célèbre la naissance de l'Union européenne et de l'euro en 1999",
       "Il marque l'anniversaire de la Déclaration des droits de l'homme en 1789"
     ],
-    "explanation": "Le 8 mai 1945 marque la capitulation de l'Allemagne nazie et la fin de la Seconde Guerre mondiale en Europe. C'est la fête de la Victoire. Le 11 novembre commémore quant à lui l'armistice de 1918 qui a mis fin à la Première Guerre mondiale.",
+    "explanation": "Le 8 mai est un jour férié parce qu'il rappelle la capitulation de l'Allemagne nazie en 1945. Ce jour-là marque la fin de la Seconde Guerre mondiale en Europe. C'est la fête de la Victoire. Le 11 novembre, lui, rappelle l'armistice de 1918, qui a mis fin à la Première Guerre mondiale.",
     "answers": [
       "Il commémore la capitulation de l'Allemagne nazie en Europe en 1945"
     ],
@@ -7030,7 +7030,7 @@
       "Le Pic du Midi de Bigorre, dans les Pyrénées",
       "Le Puy de Dôme, dans le Massif central"
     ],
-    "explanation": "Le mont Blanc, dans le massif des Alpes, à la frontière avec l'Italie, culmine à environ 4 800 mètres ; son altitude varie de quelques mètres selon l'épaisseur de la neige au sommet. C'est le point culminant de la France et de l'Europe occidentale.",
+    "explanation": "Le mont Blanc est la plus haute montagne de France, et aussi de l'Europe occidentale. Il se trouve dans le massif des Alpes, à la frontière avec l'Italie. Il mesure environ 4 800 mètres. Son altitude change de quelques mètres selon l'épaisseur de la neige au sommet.",
     "answers": [
       "Le Mont-Blanc, dans les Alpes"
     ],
@@ -7051,7 +7051,7 @@
       "Oui, mais il était avant tout romancier, pas dramaturge",
       "Non, Molière était un peintre de la Renaissance"
     ],
-    "explanation": "Molière (Jean-Baptiste Poquelin, 1622-1673) était un dramaturge, comédien et directeur de troupe du XVIIe siècle. Il est l'auteur de grandes comédies comme Le Misanthrope, Tartuffe ou L'Avare. Son nom est associé à la langue française (« la langue de Molière »).",
+    "explanation": "Non, Molière n'était pas un poète romantique du XIXe siècle. Jean-Baptiste Poquelin (1622-1673) était un dramaturge, comédien et directeur de troupe du XVIIe siècle. Il a écrit de grandes comédies : Le Misanthrope, Tartuffe, L'Avare. On dit même « la langue de Molière » pour parler du français.",
     "answers": [
       "Non, Molière était un dramaturge du XVIIe siècle, auteur de comédies"
     ],
@@ -7076,7 +7076,7 @@
       "La Normandie",
       "La Provence-Alpes-Côte d'Azur"
     ],
-    "explanation": "La Corse est une île de la mer Méditerranée et l'une des 13 régions de France métropolitaine. La Bretagne, la Normandie et la Provence-Alpes-Côte d'Azur ont des côtes, mais ne sont pas des îles. Outre-mer, la Guadeloupe, la Martinique, La Réunion et Mayotte sont aussi des régions insulaires.",
+    "explanation": "La Corse est une île de la mer Méditerranée. C'est aussi l'une des 13 régions de France métropolitaine. La Bretagne, la Normandie et la Provence-Alpes-Côte d'Azur ont des côtes, mais ne sont pas des îles. Outre-mer, la Guadeloupe, la Martinique, La Réunion et Mayotte sont aussi des régions qui sont des îles.",
     "answers": [
       "La Corse"
     ],
@@ -7101,7 +7101,7 @@
       "Oui, il a été aboli une seule fois : en 1848, sous la IIe République",
       "Non, il a été aboli trois fois : la dernière en 1905"
     ],
-    "explanation": "L'esclavage a d'abord été aboli en 1794 pendant la Révolution française, puis rétabli par Napoléon en 1802. Victor Schoelcher a obtenu son abolition définitive en 1848, sous la IIe République.",
+    "explanation": "Non, l'esclavage a été aboli deux fois en France. Une première fois en 1794, pendant la Révolution française. Napoléon l'a rétabli en 1802. Victor Schoelcher a ensuite obtenu son abolition définitive en 1848, sous la IIe République.",
     "answers": [
       "Non, l'esclavage a été aboli deux fois : en 1794 puis définitivement en 1848"
     ],
@@ -7126,7 +7126,7 @@
       "Un centre commercial ou bâtiment privé",
       "Un monument historique classé du XIXe siècle uniquement"
     ],
-    "explanation": "La devise « Liberté, Égalité, Fraternité » est inscrite sur les bâtiments publics de la République française : mairies, écoles, palais de justice, préfectures… Elle est un symbole de la République et figure dans la Constitution.",
+    "explanation": "La devise « Liberté, Égalité, Fraternité » est inscrite sur les bâtiments publics de la République française. On la voit sur les mairies, les écoles, les palais de justice, les préfectures… C'est un symbole de la République. Elle figure aussi dans la Constitution.",
     "answers": [
       "Un bâtiment public (mairie, école, tribunal, préfecture…)"
     ],
@@ -7151,13 +7151,13 @@
       "Une militante des droits civiques américaine, sans lien avec la France",
       "Une reine de France du XVIIe siècle"
     ],
-    "explanation": "Joséphine Baker (1906-1975) était une artiste américaine naturalisée française, chanteuse et danseuse. Résistante engagée durant la Seconde Guerre mondiale et militante des droits civiques, elle est entrée au Panthéon en novembre 2021, devenant la première femme noire à recevoir cet honneur.",
+    "explanation": "Joséphine Baker (1906-1975) était une artiste américaine, naturalisée française. Elle était chanteuse et danseuse. Pendant la Seconde Guerre mondiale, elle a été résistante. Elle a aussi milité pour les droits civiques. Elle est entrée au Panthéon en novembre 2021. Elle est la sixième femme à recevoir cet honneur.",
     "answers": [
       "Une artiste franco-américaine, résistante, entrée au Panthéon"
     ],
     "source": {
-      "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-devenus-francais/",
-      "label": "formation-civique.interieur.gouv.fr"
+      "url": "https://www.culture.gouv.fr/actualites/Josephine-Baker-une-femme-libre-fait-son-entree-au-Pantheon",
+      "label": "culture.gouv.fr"
     }
   },
   {
@@ -7175,7 +7175,7 @@
       "Le siège du Parlement, composé de députés et de sénateurs",
       "Un palais royal, toujours en activité pour les cérémonies d'État"
     ],
-    "explanation": "Le Louvre, à Paris, est un ancien palais royal devenu musée en 1793, pendant la Révolution française. C'est l'un des musées les plus prestigieux au monde ; il abrite notamment la Joconde de Léonard de Vinci.",
+    "explanation": "Le Louvre, à Paris, est un musée national. C'était un palais royal. Il est devenu un musée en 1793, pendant la Révolution française. C'est l'un des musées les plus prestigieux au monde. Il abrite notamment la Joconde de Léonard de Vinci.",
     "answers": [
       "Un musée national, ancien palais royal"
     ],
@@ -7200,7 +7200,7 @@
       "Le Second Empire, sous Napoléon III",
       "La Ve République, dans les années 1960"
     ],
-    "explanation": "Jules Ferry, ministre de l'Instruction publique puis président du Conseil sous la IIIe République, a fait voter les lois rendant l'école primaire publique gratuite (1881) puis laïque et obligatoire (1882). Ces lois ont posé les bases du système éducatif français.",
+    "explanation": "Jules Ferry était ministre de l'Instruction publique, puis président du Conseil, sous la IIIe République. C'est donc cette période, dans les années 1880, qui correspond à ses lois. Il a fait voter la gratuité de l'école primaire publique (1881), puis l'école laïque et obligatoire (1882). Ces lois ont posé les bases du système éducatif français.",
     "answers": [
       "La IIIe République, dans les années 1880"
     ],
@@ -7225,7 +7225,7 @@
       "Aux bombardements alliés sur les villes françaises en 1944",
       "Aux crimes commis lors de la guerre de 14-18"
     ],
-    "explanation": "La Shoah désigne le génocide systématique des Juifs d'Europe organisé par les nazis entre 1941 et 1945, faisant environ 6 millions de victimes. Ce terme, d'origine hébraïque, signifie « catastrophe ». C'est l'un des épisodes les plus sombres de l'histoire humaine.",
+    "explanation": "La Shoah est le génocide des Juifs d'Europe, organisé de façon systématique par les nazis pendant la Seconde Guerre mondiale. Il a lieu entre 1941 et 1945 et fait environ 6 millions de victimes. Le mot, d'origine hébraïque, signifie « catastrophe ». C'est l'un des épisodes les plus sombres de l'histoire humaine.",
     "answers": [
       "Au génocide des Juifs d'Europe par les nazis durant la Seconde Guerre mondiale"
     ],
@@ -10370,7 +10370,7 @@
       "Le Père du peuple",
       "Le Roi-Citoyen"
     ],
-    "explanation": "Louis XIV est surnommé le Roi-Soleil. Il incarne la monarchie absolue de l'Ancien Régime, une période où le roi a tous les pouvoirs.",
+    "explanation": "Louis XIV est surnommé le Roi-Soleil. Il incarne la monarchie absolue de l'Ancien Régime : à cette époque, le roi a tous les pouvoirs.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/l-ancien-regime-jusqu-en-1789/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10395,7 +10395,7 @@
       "Charles X",
       "Louis-Philippe Ier"
     ],
-    "explanation": "Le roi Louis XVI est exécuté en 1793, sous la Ière République. Pendant la Révolution, le gouvernement utilise la guillotine contre ceux qu'il considère comme des traîtres.",
+    "explanation": "Louis XVI est le roi de France qui a été exécuté pendant la Révolution. Il est exécuté en 1793, sous la Ire République. Pendant la Révolution, le gouvernement utilise la guillotine contre ceux qu'il considère comme des traîtres.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/la-premiere-republique-1792-1804/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10421,7 +10421,7 @@
       "En 1799",
       "En 1815"
     ],
-    "explanation": "Napoléon Bonaparte est nommé empereur le 18 mai 1804 et devient Napoléon Ier. Le 1er Empire dure ensuite jusqu'en 1815.",
+    "explanation": "Napoléon Ier est devenu empereur en 1804. Napoléon Bonaparte est nommé empereur le 18 mai 1804. Il devient alors Napoléon Ier. Le Premier Empire dure ensuite jusqu'en 1815.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/le-1er-empire-1804-1815/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10447,7 +10447,7 @@
       "Catherine de Médicis",
       "Clovis"
     ],
-    "explanation": "Marianne apparaît pendant la Révolution française pour représenter la République. Elle porte le bonnet phrygien, symbole de liberté retrouvée. Son buste est présent dans toutes les mairies.",
+    "explanation": "Marianne a un lien avec la République française : elle la représente. Elle apparaît pendant la Révolution française. Elle porte le bonnet phrygien, symbole de la liberté retrouvée. Son buste est présent dans toutes les mairies.",
     "group": "marianne",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/principes-et-valeurs-de-la-republique/les-symboles-de-la-republique/marianne/",
@@ -10474,7 +10474,7 @@
       "Le 6 juin 1944",
       "Le 8 mai 1945"
     ],
-    "explanation": "Depuis Londres, le général de Gaulle lance son appel du 18 juin 1940 à la radio. Il encourage les Français à poursuivre le combat et à refuser la capitulation après la défaite de l'armée française face à l'Allemagne.",
+    "explanation": "Le général de Gaulle a lancé son appel à la résistance le 18 juin 1940, à la radio, depuis Londres. L'armée française venait d'être vaincue par l'Allemagne. De Gaulle encourage les Français à continuer le combat et à refuser la capitulation.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/focus-sur-la-seconde-guerre-mondiale-la-resistance-et-la-lib%C3%A9ration/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10498,7 +10498,7 @@
       "Pour étudier l'économie de l'Allemagne, ses usines et son industrie avant la guerre",
       "Pour apprendre les techniques militaires, les armes et les tactiques de l'époque"
     ],
-    "explanation": "La Shoah est le génocide des Juifs organisé par l'Allemagne nazie : environ 6 millions de Juifs ont été assassinés. On l'étudie aujourd'hui à l'école pour comprendre les conséquences de la haine, du racisme et de l'antisémitisme, et pour rappeler l'importance du devoir de mémoire.",
+    "explanation": "On étudie la Shoah à l'école pour comprendre les conséquences de la haine, du racisme et de l'antisémitisme. La Shoah est le génocide des Juifs organisé par l'Allemagne nazie. Environ 6 millions de Juifs ont été assassinés. Cette étude rappelle aussi l'importance du devoir de mémoire.",
     "group": "shoah",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/focus-sur-la-seconde-guerre-mondiale-la-shoah/",
@@ -10528,7 +10528,7 @@
       "La Russie",
       "La Corée"
     ],
-    "explanation": "La France conquiert l'Algérie en 1830, puis place sous son protectorat la Tunisie (1881), Madagascar (1895) et le Maroc (1912). Le Sénégal fait partie de l'Afrique-Occidentale française, créée en 1895.",
+    "explanation": "L'Algérie a été colonisée par la France, qui la conquiert en 1830. Ensuite, la France met sous son protectorat la Tunisie (1881), Madagascar (1895) et le Maroc (1912). Le Sénégal fait partie de l'Afrique-Occidentale française, créée en 1895.",
     "group": "colonisation-decolonisation",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/le-territoire-francais-dans-le-temps-1/",
@@ -10555,7 +10555,7 @@
       "Depuis 1974",
       "Depuis 1981"
     ],
-    "explanation": "En 1962, un référendum constitutionnel a validé que le président de la République ne serait plus élu par de grands électeurs (suffrage indirect), mais directement par les citoyens (suffrage direct).",
+    "explanation": "Les Français élisent le président de la République au suffrage universel direct depuis 1962. Cette année-là, un référendum sur la Constitution a changé la règle. Avant, le président était élu par de grands électeurs : c'était le suffrage indirect. Depuis, les citoyens le choisissent directement.",
     "group": "constitution",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/droits-et-devoirs/droits-fondamentaux/les-principaux-textes-la-constitution-de-la-5-republique/",
@@ -10582,7 +10582,7 @@
       "L'arrivée de l'euro comme monnaie",
       "L'élargissement à l'Espagne et au Portugal"
     ],
-    "explanation": "En 1951, la Communauté européenne du charbon et de l'acier (CECA) est créée pour partager le charbon et l'acier. C'est le premier pas de la construction européenne.",
+    "explanation": "La première étape de la construction européenne est la création de la CECA, en 1951. La CECA est la Communauté européenne du charbon et de l'acier. Elle sert à partager le charbon et l'acier entre les pays membres.",
     "group": "ceca",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-construction-europeenne/",
@@ -10607,7 +10607,7 @@
       "Valéry Giscard d'Estaing",
       "Jacques Chirac"
     ],
-    "explanation": "La loi du 9 octobre 1981 met fin à la peine de mort sous la présidence de François Mitterrand. Son ministre de la Justice, Robert Badinter, a soutenu cette abolition totale.",
+    "explanation": "La peine de mort a été abolie sous la présidence de François Mitterrand. La loi du 9 octobre 1981 y met fin. Robert Badinter, ministre de la Justice de Mitterrand, a soutenu cette abolition totale.",
     "group": "abolition-peine-de-mort",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-cinquieme-republique/focus-sur-la-cinquieme-republique-5/",
@@ -10632,7 +10632,7 @@
       "Le 1er Empire",
       "La Restauration"
     ],
-    "explanation": "La Ière République est proclamée le 22 septembre 1792, après la monarchie constitutionnelle. Face aux guerres et aux révoltes, le gouvernement met en place la Terreur pour protéger la République.",
+    "explanation": "La Ire République est le régime mis en place en 1792, pendant la Révolution. Elle est proclamée le 22 septembre 1792, après la monarchie constitutionnelle. Il y a des guerres et des révoltes. Le gouvernement met alors en place la Terreur pour protéger la République.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/la-premiere-republique-1792-1804/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10658,7 +10658,7 @@
       "Maximilien Robespierre",
       "Napoléon Bonaparte"
     ],
-    "explanation": "En 1943, Jean Moulin réussit à unifier les mouvements de la Résistance en créant le Conseil national de la Résistance (CNR). Il est une figure phare de la Résistance française pendant la Seconde Guerre mondiale.",
+    "explanation": "Jean Moulin est une figure de la Résistance française pendant la Seconde Guerre mondiale. En 1943, il réussit à unir les mouvements de la Résistance. Pour cela, il crée le Conseil national de la Résistance (CNR).",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/focus-sur-la-seconde-guerre-mondiale-la-resistance-et-la-lib%C3%A9ration/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10684,7 +10684,7 @@
       "Elles ont obtenu l'égalité salariale complète avec les hommes",
       "Elles ont obtenu le droit de travailler sans l'accord de leur mari"
     ],
-    "explanation": "Le droit de vote est accordé aux femmes en avril 1944, au moment où la démocratie est rétablie et où les citoyens retrouvent leurs droits civiques.",
+    "explanation": "En 1944, les femmes ont obtenu le droit de vote. Il leur est accordé en avril 1944. À ce moment, la démocratie est rétablie, et les citoyens retrouvent leurs droits civiques.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/le-gouvernement-provisoire-de-la-republique-francaise-1944-1946/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10708,7 +10708,7 @@
       "L'Union africaine",
       "L'Organisation mondiale du commerce"
     ],
-    "explanation": "L'Organisation des Nations unies (ONU) est créée en 1945, à la fin de la Seconde Guerre mondiale, pour maintenir la paix.",
+    "explanation": "L'Organisation des Nations unies (ONU) a été créée en 1945, à la fin de la Seconde Guerre mondiale. Elle a pour but de maintenir la paix dans le monde.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-seconde-guerre-mondiale-2/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10732,7 +10732,7 @@
       "L'amende",
       "Le travail d'intérêt général"
     ],
-    "explanation": "La loi du 9 octobre 1981 met définitivement fin à la peine capitale en France. Cette abolition est inscrite dans la Constitution depuis la loi constitutionnelle du 23 février 2007 (article 66-1).",
+    "explanation": "La peine supprimée en 1981 est la peine de mort. La loi du 9 octobre 1981 y met fin définitivement en France. Cette abolition est inscrite dans la Constitution depuis la loi constitutionnelle du 23 février 2007 (article 66-1).",
     "group": "abolition-peine-de-mort",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-cinquieme-republique/focus-sur-la-cinquieme-republique-5/",
@@ -10757,7 +10757,7 @@
       "En 1992",
       "En 2007"
     ],
-    "explanation": "En 2002, l'euro devient la monnaie officielle de plusieurs pays membres de l'Union européenne.",
+    "explanation": "L'euro est devenu la monnaie utilisée en France en 2002. Cette année-là, il devient la monnaie officielle de plusieurs pays membres de l'Union européenne. La France en fait partie.",
     "group": "euro-2002",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-construction-europeenne/",
@@ -10782,7 +10782,7 @@
       "En 1916",
       "En 1939"
     ],
-    "explanation": "La Première Guerre mondiale commence en 1914, après l'assassinat de l'archiduc François-Ferdinand à Sarajevo, le 28 juin 1914. Elle dure jusqu'en 1918.",
+    "explanation": "La Première Guerre mondiale a commencé en 1914. Elle commence après l'assassinat de l'archiduc François-Ferdinand à Sarajevo, le 28 juin 1914. Elle dure jusqu'en 1918.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-premiere-guerre-mondiale-1/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10806,7 +10806,7 @@
       "En Alsace",
       "En Aquitaine"
     ],
-    "explanation": "Le 6 juin 1944, les Alliés débarquent en Normandie. Cet événement marque le début de la Libération de la France et de l'Europe.",
+    "explanation": "Le débarquement de 1944 a eu lieu en Normandie. Le 6 juin 1944, les Alliés y débarquent. Cet événement marque le début de la Libération de la France et de l'Europe.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-seconde-guerre-mondiale-1/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10830,7 +10830,7 @@
       "L'Océanie",
       "L'Amérique du Sud"
     ],
-    "explanation": "La décolonisation française touche surtout l'Afrique : l'Afrique subsaharienne française et Madagascar obtiennent leur indépendance en 1960, et la guerre d'Algérie dure de 1954 à 1962. L'Indochine, en Asie, est aussi concernée (guerre d'Indochine, 1946-1954).",
+    "explanation": "La décolonisation française touche surtout l'Afrique. L'Afrique subsaharienne française et Madagascar obtiennent leur indépendance en 1960. La guerre d'Algérie dure de 1954 à 1962. L'Indochine, en Asie, est aussi concernée, avec la guerre d'Indochine (1946-1954).",
     "group": "colonisation-decolonisation",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-decolonisation/",
@@ -10855,7 +10855,7 @@
       "La Fête du travail, fête des travailleurs",
       "La fin de la guerre de Cent Ans, en 1453"
     ],
-    "explanation": "Le 8 mai est un jour férié qui commémore la victoire de 1945, c'est-à-dire la fin de la Seconde Guerre mondiale. Des cérémonies ont lieu partout en France.",
+    "explanation": "Le 8 mai, on fête la victoire de 1945, c'est-à-dire la fin de la Seconde Guerre mondiale. C'est un jour férié. Des cérémonies ont lieu partout en France.",
     "group": "8-mai",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/patrimoine-francais-les-jours-feries/",
@@ -10886,7 +10886,7 @@
       "La mer Noire",
       "La mer Rouge"
     ],
-    "explanation": "La France métropolitaine est bordée au nord-ouest par la mer du Nord et la Manche, à l'ouest par l'océan Atlantique et au sud par la mer Méditerranée.",
+    "explanation": "L'océan Atlantique borde la France métropolitaine, à l'ouest. Au nord-ouest, la France est aussi bordée par la mer du Nord et la Manche. Au sud, elle est bordée par la mer Méditerranée.",
     "group": "mers-et-oceans",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-frontieres-de-la-france/",
@@ -10918,7 +10918,7 @@
       "La Pologne",
       "Le Danemark"
     ],
-    "explanation": "En Europe, la France partage des frontières terrestres avec 8 pays : la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie et l'Espagne, ainsi que les principautés d'Andorre et de Monaco.",
+    "explanation": "La France métropolitaine a une frontière terrestre avec la Belgique. En Europe, elle partage des frontières avec 8 pays. Ce sont la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie et l'Espagne, ainsi que les principautés d'Andorre et de Monaco.",
     "group": "frontieres-terrestres",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-frontieres-de-la-france/",
@@ -10948,7 +10948,7 @@
       "Limoges",
       "Clermont-Ferrand"
     ],
-    "explanation": "Dunkerque, Le Havre, Rouen, Nantes-Saint-Nazaire, La Rochelle, Bordeaux et Marseille sont les 7 grands ports de France métropolitaine. Gérés par l'État, ils traitent plus de 80 % du trafic maritime français de marchandises.",
+    "explanation": "Marseille est un port maritime français. C'est l'un des 7 grands ports de France métropolitaine : Dunkerque, Le Havre, Rouen, Nantes-Saint-Nazaire, La Rochelle, Bordeaux et Marseille. L'État les gère. Ils traitent plus de 80 % du trafic maritime français de marchandises.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-france-dans-leurope-et-dans-le-monde/les-ports-francais/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -10974,7 +10974,7 @@
       "La mer Adriatique",
       "La mer Noire"
     ],
-    "explanation": "La Manche borde le nord-ouest de la France et la sépare du Royaume-Uni. Le tunnel sous la Manche relie la région des Hauts-de-France au Royaume-Uni.",
+    "explanation": "La Manche est la mer entre la France et l'Angleterre. Elle borde le nord-ouest de la France et la sépare du Royaume-Uni. Le tunnel sous la Manche relie la région des Hauts-de-France au Royaume-Uni.",
     "group": "mers-et-oceans",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/hauts-de-france/",
@@ -11001,7 +11001,7 @@
       "Les pays européens voisins de la France",
       "Les grandes villes portuaires de France"
     ],
-    "explanation": "Le territoire français comprend la France hexagonale, en Europe, et plusieurs territoires d'outre-mer répartis dans différents endroits du monde. On distingue les départements et régions d'outre-mer (DROM) et les collectivités d'outre-mer (COM).",
+    "explanation": "La France d'outre-mer, ce sont les territoires français situés hors d'Europe. Le territoire français comprend la France hexagonale, en Europe, et plusieurs territoires d'outre-mer dans différents endroits du monde. Il y a les départements et régions d'outre-mer (DROM) et les collectivités d'outre-mer (COM).",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/le-territoire-de-la-france/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11027,7 +11027,7 @@
       "Le Jura",
       "Le Massif central"
     ],
-    "explanation": "Les Pyrénées forment une barrière montagneuse entre la France et l'Espagne, au sud du pays. Les Alpes, elles, marquent la limite entre la France et l'Italie et, en partie, la Suisse.",
+    "explanation": "Les Pyrénées forment une barrière de montagnes entre la France et l'Espagne, au sud de la France. Les Alpes, elles, marquent la limite entre la France et l'Italie. Elles marquent aussi, en partie, la limite avec la Suisse.",
     "group": "frontieres-terrestres",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-frontieres-de-la-france/",
@@ -11053,7 +11053,7 @@
       "La Guadeloupe",
       "Tahiti"
     ],
-    "explanation": "La Réunion et Mayotte, avec les îles Éparses, sont les territoires français de l'océan Indien. La Martinique et la Guadeloupe, aux Antilles, se trouvent dans l'océan Atlantique.",
+    "explanation": "La Réunion est une île française de l'océan Indien. Mayotte aussi, avec les îles Éparses, est un territoire français de l'océan Indien. La Martinique et la Guadeloupe, aux Antilles, se trouvent dans l'océan Atlantique.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-france-dans-leurope-et-dans-le-monde/une-puissance-maritime/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11079,7 +11079,7 @@
       "Environ 76,4 millions d'habitants",
       "Environ 84,1 millions d'habitants"
     ],
-    "explanation": "Au 1er janvier 2025, la France compte 68,6 millions d'habitants : 66,4 millions en France hexagonale et 2,3 millions dans les départements et régions d'outre-mer.",
+    "explanation": "Au 1er janvier 2025, la France compte 68,6 millions d'habitants. Parmi eux, 66,4 millions vivent en France hexagonale. Et 2,3 millions vivent dans les départements et régions d'outre-mer.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/la-demographie-francaise/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11105,7 +11105,7 @@
       "La Garonne",
       "Le Rhin"
     ],
-    "explanation": "La Seine traverse notamment Troyes, Paris et Rouen avant de se jeter dans la Manche. Elle mesure 776 kilomètres.",
+    "explanation": "La Seine est un fleuve de France. Elle traverse Paris. Elle traverse aussi notamment Troyes et Rouen, avant de se jeter dans la Manche. Elle mesure 776 kilomètres.",
     "group": "seine-paris",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-fleuves-fran%C3%A7ais/",
@@ -11135,7 +11135,7 @@
       "La Pologne",
       "Le Danemark"
     ],
-    "explanation": "La France partage des frontières terrestres avec la Belgique, le Luxembourg, l'Allemagne, la Suisse, l'Italie, l'Espagne, Andorre et Monaco. Grâce à la Guyane, elle en a aussi avec le Brésil et le Suriname.",
+    "explanation": "L'Espagne partage une frontière terrestre avec la France. C'est aussi le cas de la Belgique, du Luxembourg, de l'Allemagne, de la Suisse, de l'Italie, d'Andorre et de Monaco. Grâce à la Guyane, la France a aussi des frontières avec le Brésil et le Suriname.",
     "group": "frontieres-terrestres",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-frontieres-de-la-france/",
@@ -11162,7 +11162,7 @@
       "Andorre",
       "La Pologne"
     ],
-    "explanation": "La Belgique, le Luxembourg et l'Allemagne partagent une frontière terrestre avec la France métropolitaine. Le Rhin sépare la France et l'Allemagne sur une partie de cette frontière.",
+    "explanation": "La Belgique a une frontière avec la France métropolitaine au nord-est. Le Luxembourg et l'Allemagne aussi. Sur une partie de cette frontière, le Rhin sépare la France et l'Allemagne.",
     "group": "frontieres-terrestres",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-frontieres-de-la-france/",
@@ -11187,7 +11187,7 @@
       "Dans les petites communes agricoles, au milieu des champs",
       "Dans les territoires d'outre-mer, sur les îles"
     ],
-    "explanation": "En France, la population, les principales activités économiques, les emplois, les richesses et les services sont concentrés dans les métropoles, de grandes villes à la tête d'une vaste aire urbaine. Ce phénomène s'appelle la métropolisation.",
+    "explanation": "Les principales activités économiques de la France sont dans les grandes villes, les métropoles. Une métropole est une grande ville, à la tête d'une vaste aire urbaine. La population, les activités économiques, les emplois, les richesses et les services y sont concentrés. Ce phénomène s'appelle la métropolisation.",
     "group": "villes-metropoles",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/la-france-aire-urbaine-et-metropolisation/",
@@ -11212,7 +11212,7 @@
       "Les États-Unis",
       "Le Royaume-Uni"
     ],
-    "explanation": "La France est la première destination touristique au monde : elle attire plus de 100 millions de voyageurs en 2024, grâce à la richesse de son patrimoine et à la diversité de ses paysages.",
+    "explanation": "La France est le pays qui attire le plus de visiteurs : c'est la première destination touristique au monde. En 2024, elle attire plus de 100 millions de voyageurs. Ils viennent pour la richesse de son patrimoine et la diversité de ses paysages.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-france-dans-leurope-et-dans-le-monde/une-puissance-touristique/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11236,7 +11236,7 @@
       "Dans les villages du Massif central",
       "Dans les territoires d'outre-mer"
     ],
-    "explanation": "Environ 81 % de la population française vit en ville. Les zones les plus peuplées sont les grandes agglomérations, comme Paris, Lyon, Marseille, Toulouse, Lille et Bordeaux.",
+    "explanation": "La majorité des Français habite en ville, dans les grandes agglomérations. Environ 81 % de la population française vit en ville. Les zones les plus peuplées sont autour de Paris, Lyon, Marseille, Toulouse, Lille et Bordeaux.",
     "group": "villes-metropoles",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/la-demographie-francaise/",
@@ -11261,7 +11261,7 @@
       "Le Centre-Val de Loire",
       "La Corse"
     ],
-    "explanation": "L'Île-de-France compte environ 12,4 millions d'habitants. C'est la région la plus peuplée de France, avec une forte densité de population et une forte urbanisation.",
+    "explanation": "L'Île-de-France est la région la plus peuplée de France, avec environ 12,4 millions d'habitants. Sa population est très dense : beaucoup de personnes y vivent sur un petit espace. La région est aussi très urbanisée.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/ile-de-france/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11295,7 +11295,7 @@
       "Perpignan",
       "Besançon"
     ],
-    "explanation": "Les 10 plus grandes métropoles françaises sont celles du Grand Paris, d'Aix-Marseille-Provence, du Grand Lyon, de Lille, de Bordeaux, de Toulouse, de Nantes, de Nice Côte d'Azur, de Montpellier et de Strasbourg.",
+    "explanation": "Nantes fait partie des 10 plus grandes métropoles de France. Les autres sont celles du Grand Paris, d'Aix-Marseille-Provence, du Grand Lyon, de Lille et de Bordeaux. Il y a aussi celles de Toulouse, de Nice Côte d'Azur, de Montpellier et de Strasbourg.",
     "group": "villes-metropoles",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/la-france-aire-urbaine-et-metropolisation/",
@@ -11320,7 +11320,7 @@
       "La Haute-Marne",
       "La Meuse"
     ],
-    "explanation": "Paris est le département français qui accueille le plus de touristes : en 2025, on y compte près de 42 millions de nuitées dans les hôtels de tourisme, quatre fois plus que dans les Alpes-Maritimes, deuxièmes.",
+    "explanation": "Paris est le département français qui accueille le plus de touristes. En 2025, on y compte près de 42 millions de nuitées dans les hôtels de tourisme. C'est quatre fois plus que dans les Alpes-Maritimes, qui sont deuxièmes.",
     "source": {
       "url": "https://www.insee.fr/fr/statistiques/2012672",
       "label": "insee.fr"
@@ -11344,7 +11344,7 @@
       "Chaque mercredi après-midi",
       "Le 1er janvier de chaque année"
     ],
-    "explanation": "L'accès aux collections de la plupart des musées nationaux est gratuit le 1er dimanche de chaque mois. Les Journées européennes du patrimoine, en septembre, offrent aussi un accès très souvent gratuit à des lieux culturels habituellement fermés au public.",
+    "explanation": "On peut visiter gratuitement la plupart des musées nationaux le premier dimanche de chaque mois. Les Journées européennes du patrimoine ont lieu en septembre. L'accès à des lieux culturels, habituellement fermés au public, y est très souvent gratuit.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-acces-a-la-culture/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11368,7 +11368,7 @@
       "Environ 650 millions de personnes",
       "Environ 1,1 milliard de personnes"
     ],
-    "explanation": "Le français compte plus de 396 millions de locuteurs. On le parle sur les 5 continents et il est langue officielle de plus de 30 pays.",
+    "explanation": "Environ 400 millions de personnes parlent français dans le monde : plus de 396 millions de locuteurs. On le parle sur les 5 continents. Le français est langue officielle de plus de 30 pays.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-la-langue-francaise-dans-le-monde/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11394,7 +11394,7 @@
       "Une artiste franco-américaine, agent de la Résistance",
       "Une peintre impressionniste, célèbre pour ses scènes de fêtes"
     ],
-    "explanation": "Marguerite Yourcenar (1903-1987) est une écrivaine, connue pour ses romans historiques comme Mémoires d'Hadrien. Elle devient en 1980 la première femme élue à l'Académie française.",
+    "explanation": "Marguerite Yourcenar (1903-1987) était une écrivaine française. Elle est connue pour ses romans historiques, comme Mémoires d'Hadrien. En 1980, elle devient la première femme élue à l'Académie française.",
     "group": "ecrivains-francais",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-auteurs-3/",
@@ -11425,7 +11425,7 @@
       "Salvador Dalí",
       "Johannes Vermeer"
     ],
-    "explanation": "Claude Monet, Eugène Delacroix, Paul Cézanne et Auguste Renoir sont des peintres français. Le courant impressionniste est nommé d'après le tableau Impression, soleil levant de Claude Monet.",
+    "explanation": "Claude Monet est un peintre français, comme Eugène Delacroix, Paul Cézanne et Auguste Renoir. Le courant impressionniste porte le nom d'un tableau de Monet : Impression, soleil levant.",
     "group": "peintres-francais",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-peintres/",
@@ -11452,7 +11452,7 @@
       "Le Rijksmuseum",
       "La galerie des Offices"
     ],
-    "explanation": "Le musée Rodin se trouve à Paris. Il est consacré à l'œuvre d'Auguste Rodin et permet d'en découvrir les pièces majeures.",
+    "explanation": "Le musée Rodin se trouve à Paris. Il est consacré à l'œuvre d'Auguste Rodin, un sculpteur français. On peut y découvrir ses pièces majeures.",
     "group": "musee-rodin",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-sculpteurs/",
@@ -11479,7 +11479,7 @@
       "Un écrivain romantique français",
       "Un architecte français"
     ],
-    "explanation": "Auguste Rodin (1840-1917) est un grand sculpteur français. Son style très expressif et réaliste met en valeur les émotions et les mouvements du corps.",
+    "explanation": "Auguste Rodin (1840-1917) était un grand sculpteur français. Son style est très expressif et réaliste. Il met en valeur les émotions et les mouvements du corps.",
     "group": "musee-rodin",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-sculpteurs/",
@@ -11504,7 +11504,7 @@
       "La septième langue la plus parlée",
       "La dixième langue la plus parlée"
     ],
-    "explanation": "Le français est la 4ème langue la plus parlée au monde. On le parle sur les 5 continents, et c'est une langue de travail dans de grandes organisations internationales.",
+    "explanation": "Le français est la quatrième langue la plus parlée au monde. On le parle sur les 5 continents. C'est aussi une langue de travail dans de grandes organisations internationales.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-la-langue-francaise-dans-le-monde/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11528,7 +11528,7 @@
       "Notre-Dame de Strasbourg",
       "Notre-Dame d'Amiens"
     ],
-    "explanation": "Un incendie touche la cathédrale Notre-Dame de Paris en 2019. Plus de 840 millions d'euros ont été récoltés par des dons privés pour la reconstruire, ce qui montre l'attachement des Français à ce patrimoine.",
+    "explanation": "La cathédrale Notre-Dame de Paris a été en partie détruite par un incendie en 2019. Les dons privés ont récolté plus de 840 millions d'euros pour la reconstruire. Cela montre l'attachement des Français à ce patrimoine.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-le-citoyen-acteur-et-conservateur-de-la-culture-en-france/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11552,7 +11552,7 @@
       "Joséphine Baker",
       "Catherine Deneuve"
     ],
-    "explanation": "George Sand (1804-1876) est une écrivaine importante du XIXe siècle, connue pour son engagement social et la défense des droits des femmes. Ses romans les plus célèbres sont La Mare au Diable, Consuelo et Indiana.",
+    "explanation": "George Sand (1804-1876) était une écrivaine française importante du XIXe siècle. Elle est connue pour son engagement social et pour la défense des droits des femmes. Ses romans les plus célèbres sont La Mare au Diable, Consuelo et Indiana.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-auteurs-2/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11576,7 +11576,7 @@
       "Jean-Sébastien Bach",
       "Giuseppe Verdi"
     ],
-    "explanation": "Claude Debussy (1862-1918) est un compositeur français, considéré comme le père de la musique moderne. On lui doit Clair de Lune, le Prélude à l'après-midi d'un faune et La Mer.",
+    "explanation": "Claude Debussy (1862-1918) était un compositeur français. On le considère comme le père de la musique moderne. On lui doit Clair de Lune, le Prélude à l'après-midi d'un faune et La Mer.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-dans-univers-musique/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -11602,7 +11602,7 @@
       "Un écrivain romantique français",
       "Un architecte français du XIXe siècle"
     ],
-    "explanation": "Auguste Renoir (1841-1919) est un peintre impressionniste français. Il a peint des scènes joyeuses de la vie quotidienne, des portraits lumineux et des fêtes.",
+    "explanation": "Auguste Renoir (1841-1919) était un peintre impressionniste français. Il a peint des scènes joyeuses de la vie de tous les jours, des portraits lumineux et des fêtes.",
     "group": "peintres-francais",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-peintres/",
@@ -11627,7 +11627,7 @@
       "Le 3 octobre",
       "Le 12 octobre"
     ],
-    "explanation": "Le 14 juillet est le jour de la fête nationale depuis 1880. Il commémore la prise de la Bastille (1789) et la fête de la Fédération (1790). C'est à la fois un moment institutionnel, avec le défilé militaire, et une fête populaire avec feux d'artifice et bals.",
+    "explanation": "Le 14 juillet est une fête française : c'est la fête nationale depuis 1880. Il rappelle la prise de la Bastille (1789) et la fête de la Fédération (1790). C'est un moment officiel, avec le défilé militaire. C'est aussi une fête populaire, avec feux d'artifice et bals.",
     "group": "symboles-republique",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/principes-et-valeurs-de-la-republique/les-symboles-de-la-republique/la-fete-nationale/",
@@ -14680,7 +14680,7 @@
       "Les lois scolaires de Jules Ferry",
       "La Convention européenne des droits de l'homme"
     ],
-    "explanation": "Le Code civil est le grand héritage du 1er Empire de Napoléon Ier. Il fixe des règles communes à tous, notamment sur la famille, la propriété et les contrats, et garantit encore aujourd'hui l'égalité devant la loi.",
+    "explanation": "Le Code civil a été adopté sous Napoléon Ier. C'est le grand héritage du Premier Empire. Il fixe des règles communes à tous, notamment sur la famille, la propriété et les contrats. Aujourd'hui encore, il garantit l'égalité devant la loi.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/le-1er-empire-1804-1815/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -14712,7 +14712,7 @@
       "Philippe Pétain",
       "Georges Clemenceau"
     ],
-    "explanation": "Depuis la fondation de la Ve République, huit personnes ont été présidents de la République : Charles de Gaulle, Georges Pompidou, Valéry Giscard d'Estaing, François Mitterrand, Jacques Chirac, Nicolas Sarkozy, François Hollande et Emmanuel Macron.",
+    "explanation": "Charles de Gaulle a été président de la Ve République. Depuis la fondation de la Ve République, huit personnes ont été présidents. Ce sont Charles de Gaulle, Georges Pompidou, Valéry Giscard d'Estaing, François Mitterrand, Jacques Chirac, Nicolas Sarkozy, François Hollande et Emmanuel Macron.",
     "group": "ve-republique",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-cinquieme-republique/les-presidents-de-la-cinquieme-republique/",
@@ -14738,7 +14738,7 @@
       "Faire payer l'école à tous les élèves",
       "Supprimer l'école pour les filles, dès 1882"
     ],
-    "explanation": "Les lois de Jules Ferry généralisent l'école publique gratuite en 1881, puis l'école laïque et obligatoire en 1882. Elles comptent parmi les grandes réalisations de la IIIe République.",
+    "explanation": "Les lois scolaires de la IIIe République visent à rendre l'école gratuite, laïque et obligatoire. Ce sont les lois de Jules Ferry. En 1881, l'école publique devient gratuite. En 1882, elle devient laïque et obligatoire. Ces lois comptent parmi les grandes réalisations de la IIIe République.",
     "group": "ecole-jules-ferry",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/la-troisieme-republique-1870-1940/",
@@ -14764,7 +14764,7 @@
       "Le premier jour de la nouvelle année",
       "La fin de la guerre d'Algérie en 1962"
     ],
-    "explanation": "Le 14 juillet est la fête nationale française, qui célèbre la République. On assiste ce jour-là à des feux d'artifice, à des bals populaires et au défilé militaire.",
+    "explanation": "Le 14 juillet est la fête nationale de la République française. Ce jour-là, il y a des feux d'artifice, des bals populaires et un défilé militaire.",
     "group": "fete-nationale",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/patrimoine-francais-les-jours-feries/",
@@ -14796,7 +14796,7 @@
       "La Slovénie",
       "La Finlande"
     ],
-    "explanation": "Les 6 pays fondateurs sont la France, l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg : ils créent la CECA en 1951, puis la Communauté économique européenne (CEE) en 1957. Les autres pays ont rejoint l'Union plus tard.",
+    "explanation": "La France est l'un des 6 pays fondateurs de l'Union européenne. Les cinq autres sont l'Allemagne, l'Italie, la Belgique, les Pays-Bas et le Luxembourg. Ils créent la CECA en 1951, puis la Communauté économique européenne (CEE) en 1957. Les autres pays ont rejoint l'Union plus tard.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-construction-europeenne/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -14822,7 +14822,7 @@
       "fondé la Ve République",
       "signé le traité de Rome"
     ],
-    "explanation": "Simone Veil, alors ministre de la Santé, présente et soutient la loi du 17 janvier 1975 : l'avortement (IVG) n'est plus condamnable par la loi. Cette loi est une grande avancée pour les droits des femmes.",
+    "explanation": "Simone Veil a présenté la loi sur l'avortement. Elle était alors ministre de la Santé. Elle présente et soutient la loi du 17 janvier 1975 : l'avortement (IVG) n'est plus puni par la loi. C'est une grande avancée pour les droits des femmes.",
     "group": "ivg",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-cinquieme-republique/focus-sur-la-cinquieme-republique-le-droit-a-l-avortement/",
@@ -14848,7 +14848,7 @@
       "Les Pays de la Loire",
       "Le Grand Est"
     ],
-    "explanation": "La libération de la France s'accélère en 1944 avec le débarquement allié en Normandie, en juin, auquel participent aussi les résistants. Le reste du territoire est ensuite peu à peu libéré.",
+    "explanation": "Les plages du débarquement se trouvent en partie en Normandie. En juin 1944, les Alliés y débarquent, avec l'aide des résistants. La libération de la France s'accélère alors. Le reste du territoire est ensuite libéré peu à peu.",
     "group": "normandie",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/focus-sur-la-seconde-guerre-mondiale-la-resistance-et-la-lib%C3%A9ration/",
@@ -14874,7 +14874,7 @@
       "Tours",
       "Rouen"
     ],
-    "explanation": "Reims est la ville du sacre des rois de France : à partir d'Henri Ier, en 1027, 33 rois de France sur 37 y sont sacrés, dans la cathédrale Notre-Dame.",
+    "explanation": "Les rois de France étaient couronnés à Reims, dans la cathédrale Notre-Dame. Ce couronnement s'appelle le sacre. À partir d'Henri Ier, en 1027, 33 rois de France sur 37 y sont sacrés.",
     "source": {
       "url": "https://histoiredesarts.culture.gouv.fr/Toutes-les-ressources/Panorama-de-l-art/Cathedrale-Notre-Dame-de-Reims",
       "label": "culture.gouv.fr"
@@ -14899,7 +14899,7 @@
       "Charles X",
       "Louis-Philippe Ier"
     ],
-    "explanation": "Le roi Louis XVI est exécuté en 1793, sous la Ière République. Pendant la Révolution, le gouvernement utilise la guillotine contre ceux qu'il considère comme des traîtres.",
+    "explanation": "Louis XVI est le roi de France qui a été guillotiné pendant la Révolution. Il est exécuté en 1793, sous la Ire République. Pendant la Révolution, le gouvernement utilise la guillotine contre ceux qu'il considère comme des traîtres.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/la-premiere-republique-1792-1804/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -14924,7 +14924,7 @@
       "Cuba",
       "Singapour"
     ],
-    "explanation": "La France a possédé un vaste empire colonial. Madagascar, indépendant en 1960, et le Vietnam, qui faisait partie de l'Indochine française jusqu'en 1954, en ont fait partie. Les autres pays proposés n'ont jamais été des colonies françaises.",
+    "explanation": "Madagascar a été une colonie française. Le Vietnam aussi, car il faisait partie de l'Indochine française, jusqu'en 1954. Madagascar est devenu indépendant en 1960. La France a possédé un vaste empire colonial. Les autres pays proposés n'ont jamais été des colonies françaises.",
     "group": "colonisation-decolonisation",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-decolonisation/",
@@ -14950,7 +14950,7 @@
       "En 2002",
       "En 1985"
     ],
-    "explanation": "Le traité de Maastricht, en 1992, transforme la Communauté économique européenne (CEE) en Union européenne (UE) : la citoyenneté européenne est créée et une monnaie unique est prévue.",
+    "explanation": "L'Union européenne a été fondée en 1992. Cette année-là, le traité de Maastricht transforme la Communauté économique européenne (CEE) en Union européenne (UE). Il crée la citoyenneté européenne. Il prévoit aussi une monnaie unique.",
     "group": "traite-maastricht",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-construction-europeenne/",
@@ -14976,7 +14976,7 @@
       "Jacques Chirac",
       "Nicolas Sarkozy"
     ],
-    "explanation": "La peine de mort est définitivement abolie par la loi du 9 octobre 1981, sous la présidence de François Mitterrand, avec le soutien de son ministre de la Justice, Robert Badinter.",
+    "explanation": "La peine de mort a été abolie sous la présidence de François Mitterrand. La loi du 9 octobre 1981 l'abolit définitivement. Robert Badinter, ministre de la Justice de Mitterrand, a soutenu cette loi.",
     "group": "ve-republique",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/la-cinquieme-republique/focus-sur-la-cinquieme-republique-5/",
@@ -15002,7 +15002,7 @@
       "La fin de la guerre d'Algérie",
       "La signature du traité de Rome"
     ],
-    "explanation": "Le 8 mai est un jour férié qui commémore la victoire de 1945, c'est-à-dire la fin de la Seconde Guerre mondiale en Europe. Des cérémonies ont lieu partout en France.",
+    "explanation": "Le 8 mai, on célèbre la fin de la Seconde Guerre mondiale en Europe. Ce jour férié rappelle la victoire de 1945. Des cérémonies ont lieu partout en France.",
     "group": "8-mai",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/patrimoine-francais-les-jours-feries/",
@@ -15028,7 +15028,7 @@
       "Depuis 1905",
       "Depuis 1946"
     ],
-    "explanation": "L'esclavage est aboli une première fois en 1794, rétabli par Napoléon en 1802, puis définitivement aboli en 1848, sous la IIe République, par le décret du 27 avril 1848.",
+    "explanation": "L'esclavage est aboli définitivement depuis 1848, sous la IIe République, par le décret du 27 avril 1848. Il avait été aboli une première fois en 1794. Napoléon l'a rétabli en 1802.",
     "group": "esclavage",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/le-territoire-francais-dans-le-temps-2/",
@@ -15054,7 +15054,7 @@
       "Charles de Gaulle",
       "Léon Gambetta"
     ],
-    "explanation": "Le décret du 27 avril 1848, qui abolit définitivement l'esclavage dans les colonies françaises, est rédigé par Victor Schœlcher, sous-secrétaire d'État chargé des colonies sous la IIe République.",
+    "explanation": "Victor Schœlcher a rédigé le décret du 27 avril 1848 qui abolit définitivement l'esclavage dans les colonies françaises. Il était sous-secrétaire d'État chargé des colonies, sous la IIe République.",
     "group": "esclavage",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regimes-politiques-depuis-1789/la-deuxieme-republique-1848-1851/",
@@ -15079,7 +15079,7 @@
       "L'Organisation mondiale du commerce (OMC)",
       "La Communauté européenne du charbon et de l'acier (CECA)"
     ],
-    "explanation": "L'Organisation des Nations unies (ONU) est créée en 1945, à la fin de la Seconde Guerre mondiale, pour maintenir la paix.",
+    "explanation": "L'Organisation des Nations unies (ONU) a été créée en 1945, à la fin de la Seconde Guerre mondiale. Elle a pour but de maintenir la paix dans le monde.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/les-conflits-mondiaux-la-seconde-guerre-mondiale-1939-1945-les-consequences/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -15103,7 +15103,7 @@
       "En 1992",
       "En 2007"
     ],
-    "explanation": "En 2002, l'euro devient la monnaie officielle de plusieurs pays membres de l'Union européenne, dont la France.",
+    "explanation": "L'euro est devenu la monnaie officielle de la France en 2002. Cette année-là, il devient la monnaie officielle de plusieurs pays membres de l'Union européenne. La France en fait partie.",
     "group": "euro-2002",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-conflits-mondiaux-et-le-nouvel-ordre-mondial/la-construction-europeenne/",
@@ -15128,7 +15128,7 @@
       "Le 8 mai 1945",
       "Le 11 novembre 1944"
     ],
-    "explanation": "Paris est libérée le 25 août 1944, quelques semaines après le débarquement allié de juin 1944. Le reste du territoire est ensuite peu à peu libéré.",
+    "explanation": "Paris a été libérée le 25 août 1944. Cela s'est passé quelques semaines après le débarquement allié de juin 1944. Le reste du territoire a ensuite été libéré peu à peu.",
     "source": {
       "url": "https://www.defense.gouv.fr/actualites/25-aout-1944-paris-libere",
       "label": "defense.gouv.fr"
@@ -15153,7 +15153,7 @@
       "Calais",
       "Toulon"
     ],
-    "explanation": "Au XVIIIe siècle, Nantes est le premier port négrier français, devant Bordeaux. Des ports comme Nantes, Bordeaux et La Rochelle s'enrichissent grâce au commerce « triangulaire » entre l'Europe, l'Afrique et les Amériques, qui permet la traite négrière et l'esclavage.",
+    "explanation": "Au XVIIIe siècle, Nantes est le premier port négrier français, devant Bordeaux. Nantes, Bordeaux et La Rochelle s'enrichissent grâce au commerce « triangulaire » entre l'Europe, l'Afrique et les Amériques. Ce commerce permet l'esclavage et la traite négrière, c'est-à-dire le commerce d'Africains vendus comme esclaves.",
     "group": "esclavage",
     "source": {
       "url": "https://www.senat.fr/rap/r11-609/r11-609_mono.html",
@@ -15180,7 +15180,7 @@
       "Auguste Comte",
       "Jacques-Bénigne Bossuet"
     ],
-    "explanation": "Au XVIIIe siècle, des philosophes des Lumières dénoncent l'esclavage : dès 1748, Montesquieu choisit l'ironie dans De l'esprit des lois pour en montrer l'horreur, puis Voltaire le dénonce dans Candide.",
+    "explanation": "Montesquieu a dénoncé l'esclavage dès 1748 dans De l'esprit des lois. Il choisit l'ironie pour en montrer l'horreur. Au XVIIIe siècle, d'autres philosophes des Lumières le dénoncent aussi. Voltaire le fait, par exemple, dans Candide.",
     "group": "separation-pouvoirs",
     "source": {
       "url": "https://www.senat.fr/rap/l99-262/l99-2621.html",
@@ -15206,7 +15206,7 @@
       "Les Fleurs du Mal",
       "Tartuffe"
     ],
-    "explanation": "Victor Hugo (1802-1885), écrivain majeur du romantisme français, est notamment l'auteur des Misérables, de Notre-Dame de Paris et du Dernier Jour d'un condamné.",
+    "explanation": "Victor Hugo (1802-1885) a écrit Les Misérables. C'est un écrivain majeur du romantisme français. Il est aussi l'auteur de Notre-Dame de Paris et du Dernier Jour d'un condamné.",
     "group": "ecrivains-francais",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-auteurs-2/",
@@ -15235,7 +15235,7 @@
       "Le chili con carne",
       "Le pad thaï aux crevettes"
     ],
-    "explanation": "Le cassoulet (Languedoc), la choucroute alsacienne et la bouillabaisse, plat méditerranéen, sont des plats traditionnels de la gastronomie française, qui est inscrite au patrimoine mondial de l'UNESCO.",
+    "explanation": "Le cassoulet est une spécialité de la cuisine française, venue du Languedoc. La choucroute alsacienne et la bouillabaisse, un plat méditerranéen, sont aussi des plats traditionnels. La gastronomie française est inscrite au patrimoine mondial de l'UNESCO.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-sites-emblematiques-et-gastronomie/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -15259,7 +15259,7 @@
       "Une femme politique, ministre de la Santé",
       "Une peintre impressionniste du XIXe siècle"
     ],
-    "explanation": "Marie Curie est une grande scientifique : avec Pierre Curie, elle découvre en 1898 le polonium et le radium. Elle reçoit le prix Nobel de physique en 1903, puis celui de chimie en 1911.",
+    "explanation": "Marie Curie est une grande scientifique, deux fois lauréate du prix Nobel. Avec Pierre Curie, elle découvre en 1898 le polonium et le radium. Elle reçoit le prix Nobel de physique en 1903, puis celui de chimie en 1911.",
     "group": "ecrivains-francais",
     "source": {
       "url": "https://www.culture.gouv.fr/regions/drac-ile-de-france/actualites/actualite-a-la-une/Exposition-Marie-Curie-une-femme-au-Pantheon",
@@ -15284,7 +15284,7 @@
       "Auguste Renoir",
       "Gustave Courbet"
     ],
-    "explanation": "La Liberté guidant le peuple est un tableau d'Eugène Delacroix (1798-1863), peintre majeur du romantisme français, qui met en avant le mouvement, la liberté et la passion.",
+    "explanation": "Eugène Delacroix (1798-1863) a peint La Liberté guidant le peuple. C'est un peintre majeur du romantisme français. Son tableau met en avant le mouvement, la liberté et la passion.",
     "group": "peintres-francais",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-peintres/",
@@ -15309,7 +15309,7 @@
       "Le centre Pompidou",
       "Le musée de l'Orangerie"
     ],
-    "explanation": "La Joconde, peinte par Léonard de Vinci, est conservée au musée du Louvre, à Paris.",
+    "explanation": "La Joconde, peinte par Léonard de Vinci, est exposée au musée du Louvre, à Paris. Elle y est conservée. Le Louvre est l'un des plus grands musées de la capitale.",
     "group": "louvre",
     "source": {
       "url": "https://histoiredesarts.culture.gouv.fr/Toutes-les-ressources/Musee-du-Louvre/La-Joconde",
@@ -15334,7 +15334,7 @@
       "Le château d'Amboise",
       "Le château d'Azay-le-Rideau"
     ],
-    "explanation": "Transformé et agrandi sous Louis XIV, le château de Versailles remplace Paris en 1682 comme résidence de la monarchie française. Il reste étroitement associé au règne de Louis XIV.",
+    "explanation": "Le château de Versailles, près de Paris, symbolise le pouvoir royal de Louis XIV. Louis XIV l'a transformé et agrandi. En 1682, il remplace Paris comme résidence de la monarchie française. Aujourd'hui encore, on l'associe étroitement au règne de Louis XIV.",
     "source": {
       "url": "https://pop.culture.gouv.fr/notice/museo/M5077",
       "label": "culture.gouv.fr"
@@ -15359,7 +15359,7 @@
       "Au musée d'Orsay",
       "À la tour Eiffel"
     ],
-    "explanation": "La grotte de Lascaux, en Dordogne, découverte en 1940, abrite des peintures et des gravures préhistoriques vieilles de 18 000 à 20 000 ans. Fermée au public depuis 1963 pour la protéger, elle se découvre grâce à ses fac-similés, dont Lascaux IV, le Centre international d'art pariétal.",
+    "explanation": "On peut voir des peintures préhistoriques à Lascaux, en Dordogne. La grotte, découverte en 1940, abrite des peintures et des gravures vieilles de 18 000 à 20 000 ans. Elle est fermée au public depuis 1963, pour la protéger. On la découvre grâce à ses copies, dont Lascaux IV, le Centre international d'art pariétal.",
     "source": {
       "url": "https://www.culture.gouv.fr/actualites/Lascaux-Chauvet-Cosquer-comment-ces-decouvertes-ont-change-notre-regard-sur-la-prehistoire",
       "label": "culture.gouv.fr"
@@ -15383,7 +15383,7 @@
       "Eugène Delacroix",
       "Pablo Picasso"
     ],
-    "explanation": "Claude Monet (1840-1926), peintre impressionniste français, représente la lumière, les reflets, les saisons et les paysages. Les Nymphéas comptent parmi ses tableaux incontournables.",
+    "explanation": "Claude Monet (1840-1926) a peint les Nymphéas. C'est un peintre impressionniste français. Il peint la lumière, les reflets, les saisons et les paysages. Les Nymphéas comptent parmi ses tableaux incontournables.",
     "group": "peintres-francais",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-parmi-les-peintres/",
@@ -15408,7 +15408,7 @@
       "Les Journées du Tour de France",
       "Les Journées de la rentrée scolaire"
     ],
-    "explanation": "Les Journées européennes du patrimoine ont lieu chaque année en septembre, partout sur le territoire. Elles offrent un accès, très souvent gratuit, à des lieux culturels habituellement fermés au public : bâtiments historiques, institutions publiques, coulisses d'opéras…",
+    "explanation": "Les Journées européennes du patrimoine permettent de visiter gratuitement des lieux culturels. Elles ont lieu chaque année en septembre, partout sur le territoire. L'accès est très souvent gratuit à des lieux habituellement fermés au public : bâtiments historiques, institutions publiques, coulisses d'opéras…",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-acces-a-la-culture/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -15432,7 +15432,7 @@
       "La fête nationale",
       "La fin de la guerre de 1945"
     ],
-    "explanation": "Le 1er mai est la Fête du travail, la fête des travailleurs. Son symbole est le muguet, qui porte bonheur, et des manifestations sont organisées ce jour-là.",
+    "explanation": "Le 1er mai est la Fête du travail, la fête des travailleurs. Son symbole est le muguet, qui porte bonheur. Des manifestations sont organisées ce jour-là.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/zoom-sur/patrimoine-francais-les-jours-feries/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -15456,7 +15456,7 @@
       "Le dessinateur du drapeau français",
       "Le premier président de la IIIe République"
     ],
-    "explanation": "Claude Joseph Rouget de Lisle est l'auteur de La Marseillaise, composée en avril 1792 sous le nom de « Chant de guerre pour l'armée du Rhin ». Elle devient l'hymne national en 1879.",
+    "explanation": "Claude Joseph Rouget de Lisle est l'auteur de La Marseillaise. Il la compose en avril 1792, sous le nom de « Chant de guerre pour l'armée du Rhin ». La Marseillaise devient l'hymne national en 1879.",
     "group": "marseillaise",
     "source": {
       "url": "https://www.elysee.fr/la-presidence/la-marseillaise-de-rouget-de-lisle",
@@ -15481,7 +15481,7 @@
       "L'inauguration du canal de Suez en 1869",
       "Les Jeux olympiques de Paris en 1900"
     ],
-    "explanation": "La tour Eiffel est construite en 2 ans par l'ingénieur Gustave Eiffel pour l'Exposition universelle de 1889, qui fêtait les 100 ans de la Révolution française. D'abord critiquée, elle est aujourd'hui un symbole de la France.",
+    "explanation": "La tour Eiffel a été construite pour l'Exposition universelle de 1889. Cette exposition fêtait les 100 ans de la Révolution française. L'ingénieur Gustave Eiffel l'a construite en 2 ans. D'abord critiquée, la tour est aujourd'hui un symbole de la France.",
     "group": "tour-eiffel",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-sites-emblematiques-et-gastronomie-d-ile-de-france/",
@@ -15506,7 +15506,7 @@
       "Jean-Sébastien Bach",
       "Giuseppe Verdi"
     ],
-    "explanation": "Claude Debussy (1862-1918) est un compositeur français, considéré comme le père de la musique moderne. On lui doit Clair de Lune, le Prélude à l'après-midi d'un faune et La Mer.",
+    "explanation": "Claude Debussy (1862-1918) était un compositeur français. On le considère comme le père de la musique moderne. On lui doit Clair de Lune, le Prélude à l'après-midi d'un faune et La Mer.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-artistes-emblematiques-dans-univers-musique/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -15530,7 +15530,7 @@
       "Le pont du Gard",
       "La cité de Carcassonne"
     ],
-    "explanation": "Le Mont Saint-Michel est une île rocheuse située sur la côte normande, célèbre pour son abbaye construite au sommet des rochers. Il est classé au patrimoine mondial de l'UNESCO.",
+    "explanation": "Le Mont Saint-Michel est un monument historique sur une île rocheuse, au bord de la côte normande. Il est célèbre pour son abbaye, construite au sommet des rochers. Il est classé au patrimoine mondial de l'UNESCO.",
     "group": "normandie",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-sites-emblematiques-et-gastronomie-de-normandie/",
@@ -15557,7 +15557,7 @@
       "Saint-Pierre-et-Miquelon",
       "La Nouvelle-Calédonie"
     ],
-    "explanation": "La Guadeloupe et la Martinique sont des îles des Petites Antilles, dans les Caraïbes. Ce sont des départements et régions d'outre-mer (DROM).",
+    "explanation": "La Guadeloupe est une île des Antilles françaises. Elle fait partie des Petites Antilles, dans les Caraïbes, comme la Martinique. Ce sont des départements et régions d'outre-mer (DROM).",
     "group": "iles-francaises",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/guadeloupe/",
@@ -15585,7 +15585,7 @@
       "Cuba",
       "Trinité-et-Tobago"
     ],
-    "explanation": "La Martinique, la Guadeloupe, La Réunion et Mayotte sont des îles qui forment, avec la Guyane, les départements et régions d'outre-mer (DROM) de la France. La Sicile, la Sardaigne, la Crète, Madère, Malte et Cuba appartiennent à d'autres pays.",
+    "explanation": "La Martinique est une île française. Avec la Guadeloupe, La Réunion et Mayotte, elle forme, avec la Guyane, les départements et régions d'outre-mer (DROM). La Sicile, la Sardaigne, la Crète, Madère, Malte et Cuba appartiennent à d'autres pays.",
     "group": "iles-francaises",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/le-territoire-de-la-france/",
@@ -15611,7 +15611,7 @@
       "La Guadeloupe",
       "Tahiti"
     ],
-    "explanation": "La Réunion et Mayotte sont des îles françaises de l'océan Indien. La Martinique et la Guadeloupe se trouvent dans les Caraïbes.",
+    "explanation": "La Réunion est une île française de l'océan Indien. Mayotte l'est aussi. La Martinique et la Guadeloupe, elles, se trouvent dans les Caraïbes.",
     "group": "iles-francaises",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/la-reunion/",
@@ -15637,7 +15637,7 @@
       "Le Canigou",
       "Le Ballon d'Alsace"
     ],
-    "explanation": "Le Mont Blanc, dans le massif des Alpes, en Haute-Savoie, à la frontière avec l'Italie, est la plus haute montagne de France.",
+    "explanation": "Le mont Blanc est la plus haute montagne de France. Il se trouve dans le massif des Alpes, en Haute-Savoie, à la frontière avec l'Italie.",
     "group": "frontieres-terrestres",
     "source": {
       "url": "https://cnig.gouv.fr/IMG/pdf/cnt-culminants-du-monde_maj2021ok.pdf",
@@ -15662,7 +15662,7 @@
       "La Réunion",
       "Mayotte"
     ],
-    "explanation": "Grâce à la Guyane, située en Amérique du Sud, la France possède des frontières avec le Brésil et le Suriname.",
+    "explanation": "La Guyane, en Amérique du Sud, a une frontière avec le Brésil. Grâce à elle, la France a des frontières terrestres avec le Brésil et le Suriname.",
     "group": "guyane",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/atlas-de-la-france/les-frontieres-de-la-france/",
@@ -15688,7 +15688,7 @@
       "Brest",
       "Lille"
     ],
-    "explanation": "Le centre spatial de Kourou, en Guyane, sur la côte atlantique, est l'une des bases de lancement de fusées parmi les plus importantes au monde. Il est utilisé par l'Agence spatiale européenne pour envoyer des satellites.",
+    "explanation": "La fusée Ariane décolle de Kourou, en Guyane, sur la côte atlantique. Le centre spatial de Kourou est l'une des bases de lancement de fusées les plus importantes au monde. L'Agence spatiale européenne l'utilise pour envoyer des satellites.",
     "group": "guyane",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/culture/patrimoine-francais-sites-emblematiques-et-gastronomie-de-guyane/",
@@ -15714,10 +15714,10 @@
       "Saint-Malo",
       "Cherbourg"
     ],
-    "explanation": "Marseille est le premier port français pour le trafic de marchandises (80,4 millions de tonnes en 2017), devant Le Havre. C'est l'un des grands ports maritimes de France, gérés par l'État.",
+    "explanation": "Marseille est l'un des deux plus grands ports maritimes de France, avec Haropa (Le Havre, Rouen et Paris). L'État gère ces grands ports. En 2025, Marseille a traité 74,0 millions de tonnes de marchandises, et Haropa 84,4 millions.",
     "group": "marseille",
     "source": {
-      "url": "https://www.statistiques.developpement-durable.gouv.fr/transport-maritime-de-marchandises",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025",
       "label": "statistiques.developpement-durable.gouv.fr"
     }
   },
@@ -15739,7 +15739,7 @@
       "La Guadeloupe",
       "Tahiti"
     ],
-    "explanation": "La Réunion est une île volcanique de l'océan Indien, à l'est de Madagascar et au sud-ouest de l'île Maurice. C'est un département et une région d'outre-mer (DROM).",
+    "explanation": "La Réunion est une île française au sud-est du continent africain. C'est une île volcanique de l'océan Indien, à l'est de Madagascar et au sud-ouest de l'île Maurice. C'est un département et une région d'outre-mer (DROM).",
     "group": "iles-francaises",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/la-reunion/",
@@ -15764,7 +15764,7 @@
       "Saint-Étienne",
       "Annecy"
     ],
-    "explanation": "Lyon est la préfecture, c'est-à-dire le chef-lieu, de la région Auvergne-Rhône-Alpes, qui compte 12 départements.",
+    "explanation": "Lyon est le chef-lieu de la région Auvergne-Rhône-Alpes, c'est-à-dire sa préfecture. C'est la ville où siège le préfet de région, qui représente l'État. Cette région compte 12 départements.",
     "group": "regions",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/auvergne-rhone-alpes/",
@@ -15790,7 +15790,7 @@
       "Vannes",
       "Saint-Malo"
     ],
-    "explanation": "Rennes est la préfecture, c'est-à-dire le chef-lieu, de la région Bretagne, qui compte 4 départements.",
+    "explanation": "Rennes est le chef-lieu de la région Bretagne, c'est-à-dire sa préfecture. C'est la ville où siège le préfet de région, qui représente l'État. Cette région compte 4 départements.",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/bretagne/",
       "label": "formation-civique.interieur.gouv.fr"
@@ -15815,7 +15815,7 @@
       "Aix-en-Provence",
       "Digne-les-Bains"
     ],
-    "explanation": "Marseille est la préfecture, c'est-à-dire le chef-lieu, de la région Provence-Alpes-Côte d'Azur, qui compte 6 départements.",
+    "explanation": "Marseille est le chef-lieu de la région Provence-Alpes-Côte d'Azur, c'est-à-dire sa préfecture. C'est la ville où siège le préfet de région, qui représente l'État. Cette région compte 6 départements.",
     "group": "marseille",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/provence-alpes-cote-d-azur/",
@@ -15840,7 +15840,7 @@
       "La Martinique",
       "Wallis-et-Futuna"
     ],
-    "explanation": "Mayotte, île de l'océan Indien, devient le 101e département français le 31 mars 2011. Elle est à la fois un département et une région d'outre-mer.",
+    "explanation": "Mayotte est devenue le 101e département français le 31 mars 2011. C'est une île de l'océan Indien. Elle est à la fois un département et une région d'outre-mer.",
     "group": "iles-francaises",
     "source": {
       "url": "https://www.senat.fr/rap/r11-675/r11-675_mono.html",
@@ -15866,7 +15866,7 @@
       "Pays de la Loire",
       "Normandie"
     ],
-    "explanation": "L'Auvergne-Rhône-Alpes s'étend des Alpes au Massif central. Le tourisme, notamment les stations de ski, fait partie de ses secteurs économiques clés.",
+    "explanation": "L'Auvergne-Rhône-Alpes est réputée pour ses stations de ski. Cette région s'étend des Alpes au Massif central. Le tourisme, notamment les stations de ski, est l'un de ses secteurs économiques clés.",
     "group": "regions",
     "source": {
       "url": "https://formation-civique.interieur.gouv.fr/fiches-par-thematiques/histoire-geographie-et-culture/les-regions-fran%C3%A7aises/auvergne-rhone-alpes/",
