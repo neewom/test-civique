@@ -103,7 +103,7 @@ describe('Page « Mentions légales et confidentialité »', () => {
     renderPage()
     expect(screen.getByRole('link', { name: '01 85 42 06 08' })).toHaveAttribute('href', 'tel:+33185420608')
     const mails = screen.getAllByRole('link', { name: CONTACT_EMAIL })
-    expect(mails).toHaveLength(2)
+    expect(mails).toHaveLength(3)
     for (const mail of mails) expect(mail).toHaveAttribute('href', 'mailto:contact@futurcitoyen.fr')
   })
 
@@ -113,6 +113,13 @@ describe('Page « Mentions légales et confidentialité »', () => {
     const contact = screen.getByRole('link', { name: 'netlify.com/contact' })
     expect(contact).toHaveAttribute('href', 'https://www.netlify.com/contact/')
     expect(contact).toHaveAttribute('target', '_blank')
+  })
+
+  it('précise que le contenu a été rédigé avec l\'aide de l\'IA puis vérifié', () => {
+    renderPage()
+    expect(screen.getByRole('heading', { level: 2, name: 'Contenu des questions' })).toBeInTheDocument()
+    expect(screen.getByText(/rédigées avec l'aide d'outils d'intelligence artificielle/)).toBeInTheDocument()
+    expect(screen.getByText(/en cas de différence, la source officielle fait foi/)).toBeInTheDocument()
   })
 
   it('renvoie vers la CNIL dans un nouvel onglet', () => {
