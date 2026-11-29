@@ -368,14 +368,17 @@ function RevisionContent({ title, pack }: { title: TitleKey; pack: ListedQuestio
                   Cet examen ({examCount})
                 </button>
               )}
-              <button
-                type="button"
-                aria-pressed={isPressed({ kind: 'review' })}
-                onClick={() => setFilter({ kind: 'review' })}
-                className={pillClass(isPressed({ kind: 'review' }), 'coral')}
-              >
-                À revoir ({reviewCount})
-              </button>
+              {/* Hidden while nothing is to review (still shown when only the filters empty it) */}
+              {reviewIds.length > 0 && (
+                <button
+                  type="button"
+                  aria-pressed={isPressed({ kind: 'review' })}
+                  onClick={() => setFilter({ kind: 'review' })}
+                  className={pillClass(isPressed({ kind: 'review' }), 'coral')}
+                >
+                  À revoir ({reviewCount})
+                </button>
+              )}
               <button
                 type="button"
                 aria-pressed={isPressed({ kind: 'all' })}

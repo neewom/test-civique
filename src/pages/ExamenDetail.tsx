@@ -45,14 +45,17 @@ interface Reviewed {
   question: Question
 }
 
-const toggleClass = (pressed: boolean) =>
+// « À revoir » is coral when not pressed, as in the revision
+const toggleClass = (pressed: boolean, tone: 'surface' | 'coral' = 'surface') =>
   cn(
     'inline-flex min-h-11 items-center rounded-[1.375rem] px-4 py-1.5 text-[0.9375rem] font-bold transition-colors',
     'focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ring focus-visible:outline-solid',
     // Forced colours (Windows high contrast) drop the backgrounds: the pressed filter shows as the system highlight
     pressed
       ? 'bg-primary text-primary-foreground forced-colors:bg-[Highlight] forced-colors:text-[HighlightText] forced-colors:[forced-color-adjust:none]'
-      : 'bg-card text-card-foreground hover:bg-muted forced-colors:border forced-colors:border-[ButtonText]',
+      : tone === 'coral'
+        ? 'bg-coral text-coral-foreground hover:bg-coral/85 forced-colors:border forced-colors:border-[ButtonText]'
+        : 'bg-card text-card-foreground hover:bg-muted forced-colors:border forced-colors:border-[ButtonText]',
   )
 
 function QuestionReview({ answer, number, question }: Reviewed) {
@@ -217,7 +220,7 @@ function ExamenDetailContent({ record, questions }: { record: ExamRecord | null;
                 type="button"
                 aria-pressed={filter === 'mistakes'}
                 onClick={() => setFilter('mistakes')}
-                className={toggleClass(filter === 'mistakes')}
+                className={toggleClass(filter === 'mistakes', 'coral')}
               >
                 À revoir ({errors.length})
               </button>
