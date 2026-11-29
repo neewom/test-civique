@@ -17,3 +17,7 @@
 # /examen/<id> (the detail of an exam) is the app page without a file of its own: kept out of the index
 /examen/*
   X-Robots-Tag: noindex
+# Files of /assets/ carry a hash of their content in their name: a new version gets a new name, so
+# browsers can keep them for a year without asking again
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
