@@ -128,7 +128,18 @@ export default function MentionsLegales() {
           </p>
         </InfoCard>
 
-        <InfoCard title="Éditeur du site" level={2} className="mt-[1.125rem]">
+        <InfoCard title="Contenu des questions" level={2} className="mt-[1.125rem]">
+          <p>
+            Les réponses, les explications et les mises en situation ont été rédigées avec l'aide d'outils
+            d'intelligence artificielle, puis vérifiées sur les sources officielles indiquées sous chaque question.
+          </p>
+          <p>
+            Une erreur reste possible : en cas de différence, la source officielle fait foi. Signalez-la-nous à{' '}
+            <ContactLink />.
+          </p>
+        </InfoCard>
+
+        <InfoCard title="Éditeur du site" level={2}>
           <p>
             Site indépendant, non officiel. Informations officielles sur{' '}
             <a href={OFFICIAL_SITE_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>
