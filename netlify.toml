@@ -1,0 +1,4 @@
+# Only the "ignore" command lives here: the build command and the publish folder stay in the
+# Netlify settings. See scripts/netlify-ignore.sh.
+[build]
+  ignore = "sh scripts/netlify-ignore.sh"

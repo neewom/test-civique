@@ -30,6 +30,10 @@ function cspDirectives(): Map<string, string> {
 }
 
 describe('public/_headers', () => {
+  it('garde les fichiers à empreinte de /assets/ un an dans le navigateur', () => {
+    expect(headersFile).toMatch(/^\/assets\/\*\n\s+Cache-Control: public, max-age=31536000, immutable$/m)
+  })
+
   it('s\'applique à toutes les pages', () => {
     expect(headersFile).toMatch(/^\/\*$/m)
   })
