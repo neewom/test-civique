@@ -7,7 +7,7 @@ import { OFFICIAL_SITE_URL } from '@/lib/official-site'
 import { useRouteTitle } from '@/lib/use-document-title'
 
 // To keep up to date whenever the data collected by the site changes (ads, payment, new events)
-export const LAST_UPDATED = '29 novembre 2026'
+export const LAST_UPDATED = '3 décembre 2026'
 export const CONTACT_EMAIL = 'contact@futurcitoyen.fr'
 const NETLIFY_CONTACT_URL = 'https://www.netlify.com/contact/'
 export const CNIL_URL = 'https://www.cnil.fr'
@@ -88,7 +88,8 @@ export default function MentionsLegales() {
             Pour savoir combien de personnes utilisent le site, nous comptons les pages vues et deux actions : examen
             commencé, examen terminé (réussi ou pas encore). Le nom de ces actions indique le titre que vous préparez. Pour chaque page vue, la page consultée (les adresses
             d'examen sont regroupées, sans identifiant d'examen) et la largeur de votre écran sont transmises ; à la
-            première page de la visite, le site d'où vous arrivez l'est aussi.
+            première page de la visite, le site d'où vous arrivez l'est aussi. Si vous arrivez par le QR code d'une de
+            nos affichettes, cette origine (« affiche ») est transmise de la même façon.
           </p>
           <p>
             Ce comptage passe par GoatCounter : sans cookie, sans identifiant, sans suivi d'une visite à l'autre.

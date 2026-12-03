@@ -282,3 +282,59 @@ describe('analytics — page 404 (src/not-found.ts)', () => {
     vi.unstubAllGlobals()
   })
 })
+
+describe('analytics — source de campagne (?src=)', () => {
+  function setSearch(search: string) {
+    window.history.replaceState(null, '', `/${search}`)
+    resetAnalyticsForTests()
+  }
+  afterEach(() => {
+    window.history.replaceState(null, '', '/')
+  })
+
+  it('envoie q=src=affiche avec la première page vue, sans toucher au chemin', () => {
+    setSearch('?src=affiche')
+    trackPageView('/')
+    const [url] = sentUrls()
+    expect(url.searchParams.get('q')).toBe('src=affiche')
+    expect(url.searchParams.get('p')).toBe('/')
+  })
+
+  it.each(['?src=autre', '?src=Affiche', '?src=', '?src=affiche%20', '?source=affiche', '?x=1&src=a&src=b', ''])(
+    'ignore une source inconnue, absente ou illisible (%s)',
+    (search) => {
+      setSearch(search)
+      trackPageView('/')
+      expect(sentUrls()[0].searchParams.has('q')).toBe(false)
+    },
+  )
+
+  it("n'envoie jamais le reste de la chaîne de recherche", () => {
+    setSearch('?theme=1&src=affiche&email=a@b.fr')
+    trackPageView('/')
+    const [url] = sentUrls()
+    expect(url.searchParams.get('q')).toBe('src=affiche')
+    expect(url.search).not.toContain('email')
+    expect(url.search).not.toContain('theme')
+  })
+
+  it('ne la joint qu’à la première page vue, jamais aux suivantes ni aux événements', () => {
+    setSearch('?src=affiche')
+    trackPageView('/')
+    trackPageView('/revision')
+    trackEvent(EXAM_STARTED)
+    const urls = sentUrls()
+    expect(urls[0].searchParams.get('q')).toBe('src=affiche')
+    expect(urls[1].searchParams.has('q')).toBe(false)
+    expect(urls[2].searchParams.has('q')).toBe(false)
+  })
+
+  it("ne stocke rien et n'envoie rien hors production", () => {
+    setSearch('?src=affiche')
+    setHostname('deploy-preview-1--test-civique.netlify.app')
+    trackPageView('/')
+    expect(beacon).not.toHaveBeenCalled()
+    expect(window.localStorage.length).toBe(0)
+    expect(document.cookie).toBe('')
+  })
+})
