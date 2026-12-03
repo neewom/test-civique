@@ -92,6 +92,24 @@ const REDIRECTED_PATHS: ReadonlySet<string> = new Set(['/regles'])
 let firstPageView = true
 let lastPath: string | null = null
 
+// Campaign sources accepted in `?src=` (closed list, exact match). To add one: add it here, to the
+// daily GoatCounter check and to AGENTS.md. Anything else in the query string is never read or sent.
+export const KNOWN_SOURCES: readonly string[] = ['affiche']
+
+function readSource(): string | null {
+  try {
+    const value = new URLSearchParams(window.location.search).get('src')
+    return value !== null && KNOWN_SOURCES.includes(value) ? value : null
+  } catch {
+    return null
+  }
+}
+
+// Read when this module loads, i.e. before the first render: on a first visit the home page
+// redirects to /titre at once, which would drop `?src=` before the tracker's effect runs.
+// Kept in memory only (no storage); sent with the first page view and then forgotten.
+let pendingSource: string | null = readSource()
+
 function shouldCount(): boolean {
   return typeof window !== 'undefined' && window.location.hostname === PRODUCTION_HOSTNAME
 }
@@ -131,6 +149,9 @@ export function trackPageView(pathname: string): void {
   const params: Record<string, string> = { p: countedPath(pathname) }
   if (firstPageView) {
     firstPageView = false
+    // GoatCounter reads `q` as the search string and turns its `src` into the visit source
+    if (pendingSource) params.q = new URLSearchParams({ src: pendingSource }).toString()
+    pendingSource = null
     try {
       if (document.referrer) params.r = document.referrer
     } catch {
@@ -149,4 +170,5 @@ export function trackEvent(name: AnalyticsEvent): void {
 export function resetAnalyticsForTests(): void {
   firstPageView = true
   lastPath = null
+  pendingSource = readSource()
 }
