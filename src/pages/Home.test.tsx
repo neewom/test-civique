@@ -105,12 +105,14 @@ describe('Accueil — contenu épuré', () => {
     expect(screen.queryByRole('link', { name: /Comment se passe l'examen \?/ })).toBeNull()
   })
 
-  it('annonce que tout est gratuit pendant le lancement, sur deux lignes, dans le pied de page', () => {
+  it('annonce que l\'appli est gratuite et le restera, sur deux lignes, dans le pied de page', () => {
     renderHome()
     const notice = screen.getByTestId('launch-notice')
-    expect(notice).toHaveTextContent("Tout est gratuit pendant le lancement. L'examen blanc restera toujours gratuit.")
+    expect(notice).toHaveTextContent(
+      'Futur Citoyen est gratuit, et le restera. Examens blancs, révision et corrections : tout est ouvert, sans compte et sans publicité.',
+    )
     expect(notice.querySelector('svg')).toHaveAttribute('aria-hidden', 'true')
-    expect(notice.querySelector('strong')).toHaveTextContent('Tout est gratuit pendant le lancement.')
+    expect(notice.querySelector('strong')).toHaveTextContent('Futur Citoyen est gratuit, et le restera.')
     expect(screen.getByRole('contentinfo')).toContainElement(notice)
     const mentions = screen.getByRole('link', { name: 'Mentions légales' })
     expect(notice.compareDocumentPosition(mentions) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()

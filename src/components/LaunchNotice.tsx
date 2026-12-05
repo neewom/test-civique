@@ -2,7 +2,7 @@ import { GiftSymbol } from '@/components/BrandLogo'
 import { LAUNCH_FREE_DETAIL, LAUNCH_FREE_HEADLINE } from '@/lib/launch-message'
 import { cn } from '@/lib/utils'
 
-/** The « free during the launch » message: gift symbol, headline and detail on two lines (home, above the legal link). */
+/** The permanent « free » message: gift symbol, headline and detail on two lines (home, above the legal link). */
 export function LaunchNotice({ className }: { className?: string }) {
   return (
     <p
