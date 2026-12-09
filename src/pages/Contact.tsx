@@ -54,7 +54,7 @@ export default function Contact() {
         <h1 className="mt-4 text-[2.125rem] leading-none font-bold tracking-[-0.04em] text-balance md:text-[3rem]">
           Nous contacter
         </h1>
-        <p className="mt-[5.5rem] text-base leading-snug md:text-[1.0625rem]">{CONTACT_INTRO}</p>
+        <p className="mt-[max(5.5rem,calc(70vw_-_160px))] md:mt-[7rem] text-base leading-snug md:text-[1.0625rem]">{CONTACT_INTRO}</p>
 
         <ul className="flex flex-col gap-3.5">
           {CONTACT_TOPICS.map((t) => (
