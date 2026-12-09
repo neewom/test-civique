@@ -50,6 +50,12 @@ export const PUBLIC_ROUTES = [
       "Les deux organismes agréés par le ministère de l'Intérieur pour passer l'examen civique, et comment trouver une session près de chez vous.",
   },
   {
+    path: '/contact',
+    title: `Nous contacter${SUFFIX}`,
+    description:
+      "Contactez Futur Citoyen : formateurs et associations, signalement d'une erreur dans une question, idées et retours sur le site d'entraînement à l'examen civique.",
+  },
+  {
     path: '/titres/carte-de-sejour-pluriannuelle',
     title: `Carte de séjour pluriannuelle et examen civique${SUFFIX}`,
     description:

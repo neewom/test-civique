@@ -202,6 +202,7 @@ describe('analytics — chemins regroupés (countedPath)', () => {
     '/revision',
     '/examen-civique',
     '/centres',
+    '/contact',
     '/titre',
     '/mentions-legales',
     '/titres/carte-de-sejour-pluriannuelle',

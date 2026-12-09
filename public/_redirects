@@ -18,6 +18,7 @@ http://test-civique.netlify.app/* https://futurcitoyen.fr/:splat 301!
 /revision /revision.html 200
 /examen-civique /examen-civique.html 200
 /centres /centres.html 200
+/contact /contact.html 200
 /titres/carte-de-sejour-pluriannuelle /titres/carte-de-sejour-pluriannuelle.html 200
 /titres/carte-de-resident /titres/carte-de-resident.html 200
 /titres/naturalisation /titres/naturalisation.html 200

@@ -49,6 +49,10 @@ export default function Home() {
         <footer className="relative mx-auto mt-3 flex w-full max-w-[30rem] flex-col gap-1 px-[22px] pb-6 md:max-w-[36rem] md:px-8 md:pb-10 lg:max-w-[62rem] lg:px-10">
           <LaunchNotice />
           <p className="text-xs leading-relaxed">
+            <Link to="/contact" className="inline-flex min-h-11 items-center rounded-sm underline underline-offset-4">
+              Contact
+            </Link>{' '}
+            ·{' '}
             <Link
               to="/mentions-legales"
               className="inline-flex min-h-11 items-center rounded-sm underline underline-offset-4"

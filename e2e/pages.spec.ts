@@ -26,6 +26,22 @@ test('page « Trouver un centre d\'examen », liens externes non suivis', async 
   await expect(page).toHaveURL(/\/$/)
 })
 
+test('page « Nous contacter », liens mailto et officiels', async ({ page }) => {
+  await page.goto('/contact')
+  await expect(page.getByRole('heading', { level: 1, name: 'Nous contacter' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Signaler une erreur' })).toHaveAttribute(
+    'href',
+    'mailto:contact@futurcitoyen.fr?subject=Erreur%20dans%20une%20question',
+  )
+  await expect(page.getByRole('link', { name: /Service-public\.gouv\.fr/ })).toHaveAttribute('target', '_blank')
+  await expectPage(page, 'Nous contacter · Futur Citoyen')
+  if (!isLocal) {
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://futurcitoyen.fr/contact')
+  }
+  await page.getByRole('link', { name: /Mon parcours/ }).click()
+  await expect(page).toHaveURL(/\/$/)
+})
+
 test('le pied de l\'accueil mène aux mentions légales, qui renvoient au site officiel', async ({ page }) => {
   await page.goto('/')
   await expectPage(page, 'Examen civique : entraînement gratuit · Futur Citoyen')
@@ -123,6 +139,7 @@ test('chaque page publique annonce son titre, sa description et son canonical da
     ['/revision', "Questions de l'examen civique à réviser · Futur Citoyen", 'https://futurcitoyen.fr/revision'],
     ['/titres/carte-de-resident', 'Carte de résident et examen civique · Futur Citoyen', 'https://futurcitoyen.fr/titres/carte-de-resident'],
     ['/centres', "Où passer l'examen civique · Futur Citoyen", 'https://futurcitoyen.fr/centres'],
+    ['/contact', 'Nous contacter · Futur Citoyen', 'https://futurcitoyen.fr/contact'],
     ['/examen-civique', "L'examen civique 2026 : format et préparation · Futur Citoyen", 'https://futurcitoyen.fr/examen-civique'],
   ]) {
     const html = await (await page.request.get(path)).text()

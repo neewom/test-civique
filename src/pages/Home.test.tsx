@@ -84,7 +84,7 @@ describe('Accueil — contenu épuré', () => {
     // Nothing else than the 4 steps in the page, and the legal link in the footer
     const hrefs = (el: HTMLElement) => within(el).getAllByRole('link').map((l) => l.getAttribute('href'))
     expect(hrefs(screen.getByRole('main'))).toEqual(['/revision', '/examen-blanc', '/centres', '/examen-civique'])
-    expect(hrefs(screen.getByRole('contentinfo'))).toEqual(['/mentions-legales'])
+    expect(hrefs(screen.getByRole('contentinfo'))).toEqual(['/contact', '/mentions-legales'])
   })
 
   it('n\'affiche plus ce qui a été déplacé', () => {
@@ -117,6 +117,16 @@ describe('Accueil — contenu épuré', () => {
     const mentions = screen.getByRole('link', { name: 'Mentions légales' })
     expect(notice.compareDocumentPosition(mentions) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
     expect(screen.getByRole('contentinfo')).toHaveTextContent('Site indépendant, non officiel')
+  })
+
+  it('mène à la page Nous contacter depuis le pied de page, avant les mentions légales', () => {
+    renderHome()
+    const contact = screen.getByRole('link', { name: 'Contact' })
+    expect(screen.getByRole('contentinfo')).toContainElement(contact)
+    const mentions = screen.getByRole('link', { name: 'Mentions légales' })
+    expect(contact.compareDocumentPosition(mentions) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+    fireEvent.click(contact)
+    expect(screen.getByTestId('location')).toHaveTextContent('/contact|')
   })
 
   it('mène aux mentions légales depuis le pied de page', () => {

@@ -1,14 +1,15 @@
 import type { ReactNode } from 'react'
+import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import { PageFrame } from '@/components/PageFrame'
 import { BackLink } from '@/components/BackLink'
 import { OrganicBackground } from '@/components/OrganicBackground'
+import { CONTACT_EMAIL } from '@/lib/contact'
 import { OFFICIAL_SITE_URL } from '@/lib/official-site'
 import { useRouteTitle } from '@/lib/use-document-title'
 
 // To keep up to date whenever the data collected by the site changes (ads, payment, new events)
 export const LAST_UPDATED = '3 décembre 2026'
-export const CONTACT_EMAIL = 'contact@futurcitoyen.fr'
 const NETLIFY_CONTACT_URL = 'https://www.netlify.com/contact/'
 export const CNIL_URL = 'https://www.cnil.fr'
 
@@ -162,6 +163,13 @@ export default function MentionsLegales() {
             </p>
             <p>
               Contact : <ContactLink />
+            </p>
+            <p>
+              Vous pouvez aussi passer par la page{' '}
+              <Link to="/contact" className={linkClass}>
+                Nous contacter
+              </Link>
+              .
             </p>
           </div>
         </InfoCard>

@@ -2,7 +2,8 @@ import { render, screen, fireEvent } from '@testing-library/react'
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { describe, it, expect } from 'vitest'
 import { OFFICIAL_SITE_URL } from '@/lib/official-site'
-import MentionsLegales, { CNIL_URL, CONTACT_EMAIL, LAST_UPDATED } from './MentionsLegales'
+import MentionsLegales, { CNIL_URL, LAST_UPDATED } from './MentionsLegales'
+import { CONTACT_EMAIL } from '@/lib/contact'
 
 function LocationProbe() {
   return <p data-testid="location">{useLocation().pathname}</p>
@@ -105,6 +106,11 @@ describe('Page « Mentions légales et confidentialité »', () => {
     const mails = screen.getAllByRole('link', { name: CONTACT_EMAIL })
     expect(mails).toHaveLength(3)
     for (const mail of mails) expect(mail).toHaveAttribute('href', 'mailto:contact@futurcitoyen.fr')
+  })
+
+  it('renvoie vers la page Nous contacter', () => {
+    renderPage()
+    expect(screen.getByRole('link', { name: 'Nous contacter' })).toHaveAttribute('href', '/contact')
   })
 
   it('donne l\'adresse, le téléphone et la page de contact de l\'hébergeur', () => {
