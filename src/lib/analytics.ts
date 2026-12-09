@@ -67,6 +67,7 @@ const KNOWN_PATHS: ReadonlySet<string> = new Set([
   '/revision',
   '/examen-civique',
   '/centres',
+  '/contact',
   '/titre',
   '/mentions-legales',
 ])

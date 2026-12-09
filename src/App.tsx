@@ -6,6 +6,7 @@ import ExamenDetail from '@/pages/ExamenDetail'
 import ExamenBlanc from '@/pages/ExamenBlanc'
 import ExamenCivique from '@/pages/ExamenCivique'
 import Centres from '@/pages/Centres'
+import Contact from '@/pages/Contact'
 import FicheTitre from '@/pages/FicheTitre'
 import TitreVise from '@/pages/TitreVise'
 import MentionsLegales from '@/pages/MentionsLegales'
@@ -32,6 +33,7 @@ export default function App() {
                   <Route path="/examen-civique" element={<ExamenCivique />} />
                   <Route path="/regles" element={<Navigate to="/examen-civique" replace />} />
                   <Route path="/centres" element={<Centres />} />
+                  <Route path="/contact" element={<Contact />} />
                   <Route path="/titre" element={<TitreVise />} />
                   <Route path="/titres/:slug" element={<FicheTitre />} />
                   <Route path="/mentions-legales" element={<MentionsLegales />} />
