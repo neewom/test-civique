@@ -11,9 +11,9 @@ function supported(): boolean {
   return typeof navigator !== 'undefined' && 'serviceWorker' in navigator
 }
 
-// Where the worker is registered: the site, its deploy previews, and the local machine. Never the
+// Where the worker is registered: the site, the demo site, its deploy previews, and the local machine. Never the
 // Tailscale host or any other server that may serve other builds from the same origin.
-const WORKER_HOSTS = [/^futurcitoyen\.fr$/, /^deploy-preview-\d+--test-civique\.netlify\.app$/, /^localhost$/, /^127\.0\.0\.1$/]
+const WORKER_HOSTS = [/^futurcitoyen\.fr$/, /^demo\.futurcitoyen\.fr$/, /^deploy-preview-\d+--test-civique\.netlify\.app$/, /^localhost$/, /^127\.0\.0\.1$/]
 
 export function isWorkerHost(hostname: string): boolean {
   return WORKER_HOSTS.some((re) => re.test(hostname))
