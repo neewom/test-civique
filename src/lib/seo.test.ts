@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { pageFor, seoFiles } from '../../vite-seo'
+import { isDemoSite, pageFor, seoFiles } from '../../vite-seo'
 import { buildManifest } from '../../vite-service-worker'
 import { FICHE_SLUGS, ficheUrl } from '@/lib/fiches'
 import {
@@ -120,7 +120,7 @@ describe('données structurées', () => {
 })
 
 describe('HTML généré au build', () => {
-  const files = seoFiles(BUILT_INDEX)
+  const files = seoFiles(BUILT_INDEX, false)
 
   it('une page par adresse publique (hors accueil) et par adresse noindex, avec ses propres balises', () => {
     for (const r of PUBLIC_ROUTES.filter((r) => r.path !== '/')) {
@@ -168,6 +168,42 @@ describe('HTML généré au build', () => {
     expect(locs).toEqual(PUBLIC_ROUTES.map((r) => canonicalUrl(r.path)))
     expect(sitemap).not.toMatch(/\/examen<|\/titre<|404/)
     expect(sitemap).toMatch(/^<\?xml version="1.0" encoding="UTF-8"\?>\n<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/)
+  })
+})
+
+describe('site de démo (SITE_MODE=demo)', () => {
+  it('isDemoSite : seulement SITE_MODE=demo', () => {
+    expect(isDemoSite({})).toBe(false)
+    expect(isDemoSite({ SITE_MODE: '' })).toBe(false)
+    expect(isDemoSite({ SITE_MODE: 'Demo' })).toBe(false)
+    expect(isDemoSite({ SITE_MODE: 'demo' })).toBe(true)
+  })
+
+  it('sans mode démo, la sortie est celle de la production : sitemap, pas de noindex sur les pages publiques', () => {
+    const files = seoFiles(BUILT_INDEX, false)
+    expect(files['sitemap.xml']).toBe(renderSitemap())
+    for (const r of PUBLIC_ROUTES.filter((r) => r.path !== '/')) expect(files[htmlFileOf(r.path)], r.path).not.toContain('noindex')
+  })
+
+  it('en mode démo : toutes les pages noindex, canonical vers la production, pas de sitemap', () => {
+    const files = seoFiles(BUILT_INDEX, true)
+    expect(files['sitemap.xml']).toBeUndefined()
+    for (const r of PUBLIC_ROUTES.filter((r) => r.path !== '/')) {
+      const html = files[htmlFileOf(r.path)]
+      expect(html, r.path).toContain('<meta name="robots" content="noindex" />')
+      expect(canonicalOf(html), r.path).toBe(`https://futurcitoyen.fr${r.path}`)
+    }
+    for (const r of NOINDEX_ROUTES) {
+      const html = files[htmlFileOf(r.path)]
+      expect(html, r.path).toContain('<meta name="robots" content="noindex" />')
+      expect(canonicalOf(html), r.path).toBe('https://futurcitoyen.fr/')
+    }
+  })
+
+  it('le bloc de l\'accueil en mode démo : noindex et canonical vers la production', () => {
+    const block = renderSeoBlock(PUBLIC_ROUTES[0], { noindex: true })
+    expect(block).toContain('<meta name="robots" content="noindex" />')
+    expect(block).toContain('<link rel="canonical" href="https://futurcitoyen.fr/" />')
   })
 })
 

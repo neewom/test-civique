@@ -48,7 +48,7 @@ describe('dialogue avec le service worker', () => {
 })
 
 describe('hôtes où le service worker est enregistré', () => {
-  it.each(['futurcitoyen.fr', 'deploy-preview-158--test-civique.netlify.app', 'localhost', '127.0.0.1'])('%s : oui', (host) => {
+  it.each(['futurcitoyen.fr', 'demo.futurcitoyen.fr', 'deploy-preview-158--test-civique.netlify.app', 'localhost', '127.0.0.1'])('%s : oui', (host) => {
     expect(isWorkerHost(host)).toBe(true)
   })
   it.each([
@@ -60,6 +60,8 @@ describe('hôtes où le service worker est enregistré', () => {
     'evilfuturcitoyen.fr',
     'futurcitoyen.fr.evil.com',
     'www.futurcitoyen.fr',
+    'demo.futurcitoyen.fr.evil.com',
+    'xdemo.futurcitoyen.fr',
     '192.168.1.20',
   ])('%s : non', (host) => {
     expect(isWorkerHost(host)).toBe(false)
